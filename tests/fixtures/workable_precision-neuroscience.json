@@ -1,0 +1,21 @@
+{
+ "name": "Precision",
+ "jobs": [
+  {
+   "title": "Postdoctoral Fellow, Neural Decoding",
+   "shortcode": "AB12CD",
+   "url": "https://apply.workable.com/precision-neuroscience/j/AB12CD/",
+   "published_on": "2026-11-15",
+   "department": "R&D",
+   "telecommuting": false,
+   "locations": [
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States"
+    }
+   ],
+   "description": "<p>Decode speech from ECoG.</p>"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "jobs": [
+  {
+   "id": "ab-1",
+   "title": "New Grad Software Engineer",
+   "location": "San Francisco, CA",
+   "department": "Engineering",
+   "team": "Platform",
+   "isListed": true,
+   "isRemote": false,
+   "publishedAt": "2026-11-24T00:00:00.000Z",
+   "jobUrl": "https://jobs.ashbyhq.com/forestneurotech/ab-1",
+   "descriptionPlain": "For recent graduates. U.S. citizenship required.",
+   "secondaryLocations": [
+    {
+     "location": "Remote"
+    }
+   ]
+  },
+  {
+   "id": "ab-2",
+   "title": "Hidden role",
+   "location": "SF",
+   "isListed": false,
+   "jobUrl": "https://x"
+  }
+ ]
+}

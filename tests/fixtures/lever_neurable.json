@@ -1,0 +1,27 @@
+[
+ {
+  "id": "lv-1",
+  "text": "Neuroscience Research Intern",
+  "hostedUrl": "https://jobs.lever.co/neurable/lv-1",
+  "createdAt": 1764000000000,
+  "categories": {
+   "location": "Boston, MA",
+   "team": "Research",
+   "commitment": "Intern"
+  },
+  "workplaceType": "onsite",
+  "descriptionPlain": "Summer internship on EEG decoding."
+ },
+ {
+  "id": "lv-2",
+  "text": "Senior Firmware Engineer",
+  "hostedUrl": "https://jobs.lever.co/neurable/lv-2",
+  "createdAt": 1762000000000,
+  "categories": {
+   "location": "Remote",
+   "team": "Hardware"
+  },
+  "workplaceType": "remote",
+  "descriptionPlain": "7+ years embedded C."
+ }
+]

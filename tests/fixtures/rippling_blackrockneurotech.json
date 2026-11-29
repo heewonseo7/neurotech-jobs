@@ -1,0 +1,35 @@
+[
+ {
+  "uuid": "rp-1",
+  "name": "BCI Software Team Lead",
+  "url": "https://ats.rippling.com/blackrockneurotech/jobs/rp-1",
+  "department": {
+   "label": "Engineering"
+  },
+  "workLocation": {
+   "label": "Salt Lake City, UT"
+  }
+ },
+ {
+  "uuid": "rp-1",
+  "name": "BCI Software Team Lead",
+  "url": "https://ats.rippling.com/blackrockneurotech/jobs/rp-1",
+  "department": {
+   "label": "Engineering"
+  },
+  "workLocation": {
+   "label": "Plymouth, MN"
+  }
+ },
+ {
+  "uuid": "rp-2",
+  "name": "Data Science Intern",
+  "url": "https://ats.rippling.com/blackrockneurotech/jobs/rp-2",
+  "department": {
+   "label": "R&D"
+  },
+  "workLocation": {
+   "label": "Salt Lake City, UT"
+  }
+ }
+]

@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  pull_request: {}
+  push:
+    branches: [main]
+    paths: [src/**, tests/**]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q
+      - name: Check companies.yaml parses
+        run: python -c "import yaml; d = yaml.safe_load(open('companies.yaml')); assert all('name' in c and 'ats' in c for c in d['companies'])"

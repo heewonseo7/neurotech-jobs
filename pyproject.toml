@@ -1,0 +1,10 @@
+[project]
+name = "neurotech-jobs"
+version = "0.1.0"
+description = "A self-updating list of neurotech and BCI jobs"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,71 @@
+name: Turn submissions into PRs
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  submission:
+    if: contains(github.event.issue.labels.*.name, 'new-job') || contains(github.event.issue.labels.*.name, 'new-company')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Apply submission
+        id: apply
+        env:
+          PYTHONPATH: src
+          # Passed through env, never interpolated into the script, so issue
+          # text cannot inject shell commands.
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          SUBMITTER: ${{ github.event.issue.user.login }}
+          KIND: ${{ contains(github.event.issue.labels.*.name, 'new-company') && 'company' || 'job' }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/body.md"
+          python -m ntj issue "$KIND" "$RUNNER_TEMP/body.md" --submitter "$SUBMITTER" || echo "rejected=true" >> "$GITHUB_OUTPUT"
+
+      - name: Explain rejection
+        if: steps.apply.outputs.rejected == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REASON: ${{ steps.apply.outputs.error }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --body "Thanks for the submission! The bot couldn't add it automatically: $REASON
+
+          You can edit the issue to fix it and the bot will try again."
+
+      - name: Open pull request
+        if: steps.apply.outputs.rejected != 'true'
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: submission/issue-${{ github.event.issue.number }}
+          title: ${{ steps.apply.outputs.pr_title }}
+          commit-message: ${{ steps.apply.outputs.pr_title }}
+          body: |
+            Submitted by @${{ github.event.issue.user.login }} in #${{ github.event.issue.number }}.
+
+            Closes #${{ github.event.issue.number }}
+          labels: submission
+          delete-branch: true
+
+      - name: Link the PR
+        if: steps.pr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: |
+          gh issue comment "$NUMBER" --body "Thanks! I opened $PR_URL. It goes live once a maintainer merges it."

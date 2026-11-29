@@ -1,0 +1,75 @@
+name: Submit a job
+description: Add a role the bot doesn't pick up (lab positions, postdocs, smaller companies, etc.)
+title: "[Job] "
+labels: [new-job]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! A bot turns this into a pull request automatically.
+        Roles at companies we already track appear on their own within a day, so there's no need to submit those.
+  - type: input
+    id: company
+    attributes:
+      label: Company
+      description: Company, lab, or university
+      placeholder: e.g. BrainGate Consortium, Brown University
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Role title
+      placeholder: e.g. Research Assistant, Neural Decoding
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to posting
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: e.g. Providence, RI or Remote
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Intern
+        - Entry
+        - Mid
+        - Senior
+        - Postdoc
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Software
+        - ML & Data
+        - Hardware & Embedded
+        - Mechanical & Manufacturing
+        - Neuroscience & Research
+        - Clinical & Regulatory
+        - Product & Design
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Application deadline (optional)
+      description: YYYY-MM-DD. If left blank, the listing stays up for 90 days.
+      placeholder: "2027-01-15"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

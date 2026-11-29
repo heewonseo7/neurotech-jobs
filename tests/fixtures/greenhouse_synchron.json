@@ -1,0 +1,34 @@
+{
+ "jobs": [
+  {
+   "id": 2001,
+   "title": "Research Scientist, BCI",
+   "absolute_url": "https://job-boards.greenhouse.io/synchron/jobs/2001",
+   "location": {
+    "name": "Brooklyn, New York, United States"
+   },
+   "first_published": "2026-11-10T10:00:00Z",
+   "content": "PhD required in neuroscience or related field."
+  },
+  {
+   "id": 2002,
+   "title": "Field BCI Specialist - Buffalo, NY",
+   "absolute_url": "https://job-boards.greenhouse.io/synchron/jobs/2002",
+   "location": {
+    "name": "Remote worker located in the USA"
+   },
+   "first_published": "2026-11-26T10:00:00Z",
+   "content": ""
+  },
+  {
+   "id": 2003,
+   "title": "General Application",
+   "absolute_url": "https://job-boards.greenhouse.io/synchron/jobs/2003",
+   "location": {
+    "name": "Brooklyn, New York, United States"
+   },
+   "first_published": "2026-01-01T10:00:00Z",
+   "content": ""
+  }
+ ]
+}

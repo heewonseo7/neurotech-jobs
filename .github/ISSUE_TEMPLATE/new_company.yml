@@ -1,0 +1,28 @@
+name: Suggest a company
+description: Add a neurotech company so the bot tracks all of its openings automatically
+title: "[Company] "
+labels: [new-company]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the careers page is hosted on Greenhouse, Lever, Ashby, Workable, or Rippling, the bot can track it automatically.
+        Tip: click "Apply" on any of their jobs and paste the link to that job board (e.g. `https://jobs.lever.co/acme`).
+  - type: input
+    id: name
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: careers
+    attributes:
+      label: Careers page
+      placeholder: https://job-boards.greenhouse.io/acme
+    validations:
+      required: true
+  - type: input
+    id: focus
+    attributes:
+      label: What they work on
+      placeholder: e.g. EEG wearables, DBS, ultrasound neuromodulation

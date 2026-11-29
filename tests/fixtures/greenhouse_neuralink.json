@@ -1,0 +1,71 @@
+{
+ "jobs": [
+  {
+   "id": 1001,
+   "title": "Software Engineer Intern, BCI Applications",
+   "absolute_url": "https://job-boards.greenhouse.io/neuralink/jobs/1001",
+   "location": {
+    "name": "Fremont, California, United States"
+   },
+   "first_published": "2026-11-25T10:00:00-05:00",
+   "departments": [
+    {
+     "name": "BCI Applications"
+    }
+   ],
+   "content": "&lt;p&gt;Summer 2027 internship. Must be currently enrolled.&lt;/p&gt;"
+  },
+  {
+   "id": 1002,
+   "title": "Machine Learning Engineer",
+   "absolute_url": "https://job-boards.greenhouse.io/neuralink/jobs/1002",
+   "location": {
+    "name": "Fremont, California, United States; Austin, Texas, United States"
+   },
+   "first_published": "2026-10-01T10:00:00Z",
+   "departments": [
+    {
+     "name": "BCI Applications"
+    }
+   ],
+   "content": "&lt;p&gt;3+ years of experience with PyTorch. We are unable to sponsor visas for this role.&lt;/p&gt;"
+  },
+  {
+   "id": 1003,
+   "title": "Animal Care Specialist",
+   "absolute_url": "https://job-boards.greenhouse.io/neuralink/jobs/1003",
+   "location": {
+    "name": "Austin, Texas, United States"
+   },
+   "first_published": "2026-11-20T10:00:00Z",
+   "departments": [
+    {
+     "name": "Preclinical"
+    }
+   ],
+   "content": ""
+  },
+  {
+   "id": 1004,
+   "title": "Manager, Workplace Experience",
+   "absolute_url": "https://job-boards.greenhouse.io/neuralink/jobs/1004",
+   "location": {
+    "name": "Fremont, California, United States"
+   },
+   "first_published": "2026-11-01T10:00:00Z",
+   "departments": [],
+   "content": ""
+  },
+  {
+   "id": 1005,
+   "title": "Electrical Engineer, Implant Embedded Systems",
+   "absolute_url": "https://job-boards.greenhouse.io/neuralink/jobs/1005",
+   "location": {
+    "name": "Austin, Texas, United States"
+   },
+   "first_published": "2026-11-27T10:00:00Z",
+   "departments": [],
+   "content": "&lt;p&gt;Recent graduates welcome. 0-2 years experience.&lt;/p&gt;"
+  }
+ ]
+}

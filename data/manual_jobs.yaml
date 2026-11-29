@@ -1,0 +1,3 @@
+# Jobs added by hand or through the 'Submit a job' issue form.
+# Each entry is shown until its `expires` date (default: 90 days).
+jobs: []
