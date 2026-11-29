@@ -310,10 +310,17 @@ def _table(sites: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def render_section(data: dict, skip: set[str] = frozenset()) -> str:
-    sites = [s for s in data["sites"] if s["id"] not in skip]
+def listed_sites(root: Path, data: dict) -> list[dict]:
+    """The sites to publish: hand fixes applied, curated duplicates left out."""
+    skip = curated_ids(root / CURATED_PATH)
+    return [s for s in apply_overrides(data["sites"], root / OVERRIDES_PATH)
+            if s["id"] not in skip]
+
+
+def render_section(data: dict, sites: list[dict],
+                   title: str = "Auto-discovered NSF REU Sites") -> str:
     parts = [
-        "## Auto-discovered NSF REU Sites\n",
+        f"## {title}\n",
         "Found automatically by searching the NSF Award Search API for active "
         "\"REU Site\" awards and keeping those about neuroscience, neuroengineering "
         f"or brain-computer interfaces. Last searched {data['updated']}. Most NSF "
@@ -328,8 +335,7 @@ def render_section(data: dict, skip: set[str] = frozenset()) -> str:
 
 
 def write_page(root: Path, data: dict) -> Path:
-    data = {**data, "sites": apply_overrides(data["sites"], root / OVERRIDES_PATH)}
-    section = render_section(data, curated_ids(root / CURATED_PATH))
+    section = render_section(data, listed_sites(root, data))
     block = f"{START_MARK}\n{section}{END_MARK}\n"
     shared = root / SHARED_PAGE
     if not shared.exists():

@@ -115,8 +115,8 @@ def cmd_update(args) -> int:
                 stats["closed"] += 1
 
     state.save(JOBS, merged, today)
+    update_reu(get if args.fixtures else nsf_get, today)  # the README includes it
     render.write_all(ROOT, list(merged.values()), today, companies)
-    update_reu(get if args.fixtures else nsf_get, today)
 
     active = [j for j in merged.values() if j.active]
     hidden = sum(1 for j in active if not render.is_recent(j, today))
@@ -158,6 +158,7 @@ def cmd_reu(args) -> int:
         print(f"NSF REU search failed, previous results kept: {e}", file=sys.stderr)
         return 1
     page = reu.write_page(ROOT, data)
+    render.write_all(ROOT, list(state.load(JOBS).values()), today, load_companies())
     sites = reu.apply_overrides(data["sites"], ROOT / reu.OVERRIDES_PATH)
     print(f"paged through {stats['awards']} awards ({stats['pages']} pages) in "
           f"{time.monotonic() - start:.0f}s; kept {len(data['sites'])}, "
@@ -168,7 +169,7 @@ def cmd_reu(args) -> int:
         for s in rows:
             print(f"  {s['id']} {'[bci] ' if s['bci'] else ''}{s['title']} | "
                   f"{s['host']} | {s['location']}")
-    print(f"\nwrote {page.name}")
+    print(f"\nwrote {page.name} and README.md")
     return 0
 
 

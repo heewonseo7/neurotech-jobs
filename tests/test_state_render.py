@@ -1,3 +1,4 @@
+import json
 from datetime import date
 from pathlib import Path
 
@@ -132,3 +133,25 @@ def test_missing_date_keeps_the_known_one():
                        date(2026, 11, 2))
     s, _ = state.merge(s, [mk("A", source="rippling")], ok, date(2026, 11, 3))
     assert next(iter(s.values())).posted_at == "2026-11-01"
+
+
+def test_readme_includes_research_sites(tmp_path):
+    (tmp_path / "templates").mkdir()
+    (tmp_path / "templates" / "README.template.md").write_text(TEMPLATE)
+    today = date(2026, 11, 28)
+
+    # no search yet: no section and no contents entry
+    render.write_all(tmp_path, [], today, [])
+    out = (tmp_path / "README.md").read_text()
+    assert "{{" not in out and "Research Opportunities" not in out
+
+    site = {"id": "1", "title": "Neural Science", "host": "Test U", "location": "Boston, MA",
+            "start": "2025-01-01", "end": "2028-01-01", "website": "",
+            "award_url": "https://x/1", "relevance": "strong", "bci": False}
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "nsf_reu_sites.json").write_text(
+        json.dumps({"updated": "2026-11-28", "sites": [site]}))
+    render.write_all(tmp_path, [], today, [])
+    out = (tmp_path / "README.md").read_text()
+    assert "[Research Opportunities (NSF REU)](#research) (1)" in out
+    assert "## Research Opportunities (NSF REU)" in out and "[Neural Science](https://x/1)" in out

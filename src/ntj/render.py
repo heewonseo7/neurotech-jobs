@@ -5,6 +5,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
+from . import reu
 from .classify import TRACKS, is_listed
 from .models import Job
 
@@ -160,8 +161,19 @@ SECTIONS = [
 ]
 
 
+def research_block(root: Path) -> tuple[str, int]:
+    """The README's research section and how many sites it lists, from the
+    saved NSF search. Empty if there has been no successful search yet."""
+    data = reu.load_cache(root / reu.CACHE_PATH)
+    if not data:
+        return "", 0
+    sites = reu.listed_sites(root, data)
+    section = reu.render_section(data, sites, "Research Opportunities (NSF REU)")
+    return f'<a id="research"></a>\n\n{section}', len(sites)
+
+
 def render_readme(jobs: list[Job], today: date, companies: list[dict],
-                  template: str) -> str:
+                  template: str, research: tuple[str, int] = ("", 0)) -> str:
     websites = {c["name"]: c.get("website", "") for c in companies}
     include_all = {c["name"] for c in companies if c.get("include_all")}
     shown = visible(jobs, today, include_all)
@@ -177,6 +189,9 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
 
     experienced = [j for j in open_jobs if j.level in {"Mid", "Senior"}]
     toc.append(f"- [Experienced roles](EXPERIENCED.md) ({len(experienced)})")
+    section, n_sites = research
+    if section:
+        toc.append(f"- [Research Opportunities (NSF REU)](#research) ({n_sites})")
 
     by_track = {t: 0 for t in TRACKS}
     for j in open_jobs:
@@ -191,7 +206,8 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
             .replace("{{COMPANIES}}", str(n_companies))
             .replace("{{TRACKS}}", track_line or "none yet")
             .replace("{{TOC}}", "\n".join(toc))
-            .replace("{{TABLES}}", "\n".join(body)))
+            .replace("{{TABLES}}", "\n".join(body))
+            .replace("{{RESEARCH}}", section))
 
 
 def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> str:
@@ -220,5 +236,6 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
 
 def write_all(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> None:
     template = (root / "templates" / "README.template.md").read_text()
-    (root / "README.md").write_text(render_readme(jobs, today, companies, template))
+    (root / "README.md").write_text(
+        render_readme(jobs, today, companies, template, research_block(root)))
     (root / "EXPERIENCED.md").write_text(render_experienced(jobs, today, companies))
