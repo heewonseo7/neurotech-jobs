@@ -6,7 +6,7 @@ A self-updating list of internships, new grad roles, and research positions in *
 
 <sub>{{TRACKS}}</sub>
 
-Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
+Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Only postings from the last {{MAX_AGE}} days are shown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
 > 🙌 **Know of a role or a company we're missing?** [Submit a job](../../issues/new?template=new_job.yml) or [suggest a company](../../issues/new?template=new_company.yml). It takes 30 seconds, and a bot turns it into a PR.
 
@@ -33,6 +33,6 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 ## How this works
 
-A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board (Greenhouse, Lever, Ashby, Workable, Rippling), tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json) if you want to build something on top of it.
+A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json) if you want to build something on top of it.
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).

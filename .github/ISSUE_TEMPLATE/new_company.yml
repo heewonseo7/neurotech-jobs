@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        If the careers page is hosted on Greenhouse, Lever, Ashby, Workable, or Rippling, the bot can track it automatically.
+        If the careers page is hosted on Greenhouse, Lever, Ashby, Workable, Rippling, Personio, BambooHR, JazzHR, Polymer, or Recruitee, the bot can track it automatically.
         Tip: click "Apply" on any of their jobs and paste the link to that job board (e.g. `https://jobs.lever.co/acme`).
   - type: input
     id: name

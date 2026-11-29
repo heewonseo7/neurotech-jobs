@@ -110,3 +110,25 @@ def test_pipes_escaped():
     today = date(2026, 11, 28)
     out = render.table([mk("Intern | Neural", posted_at="2026-11-27")], today, {})
     assert "Intern \\| Neural" in out
+
+
+def test_old_and_undated_postings_are_hidden():
+    today = date(2026, 11, 28)
+    jobs = [
+        mk("Edge Intern", sid="1", posted_at="2026-09-29"),    # exactly 60 days
+        mk("Stale Intern", sid="2", posted_at="2026-09-28"),   # 61 days
+        mk("Undated Intern", sid="3", baseline=True, first_seen="2026-11-28"),
+        mk("Appeared Intern", sid="4", first_seen="2026-11-20"),
+    ]
+    out = render.render_readme(jobs, today, [{"name": "Acme"}], TEMPLATE)
+    assert "Edge Intern" in out and "Appeared Intern" in out
+    assert "Stale Intern" not in out and "Undated Intern" not in out
+    assert "**2 open roles" in out and "last 60 days" in out
+
+
+def test_missing_date_keeps_the_known_one():
+    ok = {"Acme|rippling"}
+    s, _ = state.merge({}, [mk("A", source="rippling", posted_at="2026-11-01")], ok,
+                       date(2026, 11, 2))
+    s, _ = state.merge(s, [mk("A", source="rippling")], ok, date(2026, 11, 3))
+    assert next(iter(s.values())).posted_at == "2026-11-01"

@@ -1,16 +1,19 @@
 """Fetchers for public ATS job-board APIs.
 
-Each fetcher takes a company config dict and a getter (url -> parsed JSON)
-and returns a list of Job objects. All of these endpoints are the public,
-unauthenticated feeds that the companies' own career pages use.
+Each fetcher takes a company config dict and a getter (url -> parsed JSON, or
+the raw body with text=True) and returns a list of Job objects. All of these are
+the public, unauthenticated pages and feeds behind the companies' own careers
+pages.
 """
 from __future__ import annotations
 
 import html
 import re
+import json
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from typing import Any, Callable
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 
 from .http import Getter
 from .models import Job
@@ -21,7 +24,17 @@ ENDPOINTS = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true",
     "workable": "https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true",
     "rippling": "https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs",
+    "personio": "https://{slug}.jobs.personio.com/xml?language=en",
+    "bamboohr": "https://{slug}.bamboohr.com/careers/list",
+    "jazzhr": "https://{slug}.applytojob.com/apply",
+    "polymer": "https://api.polymer.co/v1/hire/organizations/{slug}/jobs",
+    "recruitee": "https://{slug}.recruitee.com/api/offers/",
 }
+
+ADP_API = ("https://workforcenow.adp.com/mascsr/default/careercenter/public/events/"
+           "staffing/v1/job-requisitions?cid={cid}&ccId={cc}&lang=en_US&$top=100")
+ADP_PAGE = ("https://workforcenow.adp.com/mascsr/default/mdf/recruitment/"
+            "recruitment.html?cid={cid}&ccId={cc}&lang=en_US&jobId={job}")
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
@@ -152,9 +165,10 @@ def fetch_workable(company: dict, get: Getter) -> list[Job]:
 def fetch_rippling(company: dict, get: Getter) -> list[Job]:
     """Rippling's board feed lists one row per job x location, so merge by id.
 
-    The feed has no descriptions, so classification relies on titles only.
+    The feed has no dates or descriptions, so each job's own record is fetched.
     """
-    data = get(ENDPOINTS["rippling"].format(slug=quote(company["slug"])))
+    board = ENDPOINTS["rippling"].format(slug=quote(company["slug"]))
+    data = get(board)
     rows = data if isinstance(data, list) else data.get("items") or data.get("jobs") or []
     merged: dict[str, Job] = {}
     for j in rows:
@@ -176,7 +190,232 @@ def fetch_rippling(company: dict, get: Getter) -> list[Job]:
             source="rippling",
             source_id=jid,
         )
+    for jid, job in merged.items():
+        d = _detail(get, f"{board}/{quote(jid)}")
+        job.posted_at = to_iso_date(d.get("createdOn"))
+        desc = d.get("description")
+        if isinstance(desc, dict):
+            desc = desc.get("role")  # skip the company boilerplate
+        job.description = strip_html(desc)
     return list(merged.values())
+
+
+def _detail(get: Getter, url: str) -> dict:
+    """A per-job record. If it fails the job is still listed, just without it."""
+    try:
+        d = get(url)
+    except Exception:
+        return {}
+    return d if isinstance(d, dict) else {}
+
+
+# --- Personio -------------------------------------------------------------------
+def fetch_personio(company: dict, get: Getter) -> list[Job]:
+    slug = quote(company["slug"])
+    root = ET.fromstring(get(ENDPOINTS["personio"].format(slug=slug), text=True).strip())
+    jobs = []
+    for p in root.findall("position"):
+        pid = p.findtext("id", "").strip()
+        jobs.append(Job(
+            company=company["name"],
+            title=p.findtext("name", "").strip(),
+            url=f"https://{slug}.jobs.personio.com/job/{pid}",
+            location=p.findtext("office", ""),
+            department=p.findtext("department", ""),
+            description=strip_html(" ".join(
+                v.text or "" for v in p.findall("jobDescriptions/jobDescription/value"))),
+            posted_at=to_iso_date(p.findtext("createdAt")),
+            source="personio",
+            source_id=pid,
+        ))
+    return jobs
+
+
+# --- BambooHR -------------------------------------------------------------------
+def fetch_bamboohr(company: dict, get: Getter) -> list[Job]:
+    slug = quote(company["slug"])
+    data = get(ENDPOINTS["bamboohr"].format(slug=slug))
+    jobs = []
+    for j in data.get("result", []):
+        jid = str(j.get("id", ""))
+        page = f"https://{slug}.bamboohr.com/careers/{jid}"
+        d = (_detail(get, f"{page}/detail").get("result") or {}).get("jobOpening") or {}
+        loc = j.get("atsLocation") or {}
+        jobs.append(Job(
+            company=company["name"],
+            title=(j.get("jobOpeningName") or "").strip(),
+            url=page,
+            location=_join(loc.get("city"), loc.get("state") or loc.get("province"),
+                           loc.get("country")),
+            department=j.get("departmentLabel") or "",
+            description=strip_html(d.get("description")),
+            posted_at=to_iso_date(d.get("datePosted")),
+            remote=bool(j.get("isRemote")),
+            source="bamboohr",
+            source_id=jid,
+        ))
+    return jobs
+
+
+# --- JazzHR ---------------------------------------------------------------------
+_JAZZ_ROW = re.compile(
+    r"list-group-item-heading['\"]>\s*<a href=['\"]([^'\"]+)['\"]>(.*?)</a>"
+    r"(.*?)</ul>", re.S)
+_JAZZ_LOC = re.compile(r"fa-map-marker['\"]></i>(.*?)</li>", re.S)
+_LD_JSON = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+
+def _job_posting(page: str) -> dict:
+    """The schema.org JobPosting block of a job page, if it has one."""
+    for block in _LD_JSON.findall(page):
+        try:
+            d = json.loads(block, strict=False)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(d, dict) and d.get("@type") == "JobPosting":
+            return d
+    return {}
+
+
+def fetch_jazzhr(company: dict, get: Getter) -> list[Job]:
+    board = ENDPOINTS["jazzhr"].format(slug=quote(company["slug"]))
+    jobs = []
+    for url, title, rest in _JAZZ_ROW.findall(get(board, text=True)):
+        url = urljoin(board, url)
+        loc = _JAZZ_LOC.search(rest)
+        try:
+            d = _job_posting(get(url, text=True))
+        except Exception:
+            d = {}
+        jobs.append(Job(
+            company=company["name"],
+            title=strip_html(title),
+            url=url,
+            location=strip_html(loc.group(1)) if loc else "",
+            description=strip_html(d.get("description")),
+            posted_at=to_iso_date(d.get("datePosted")),
+            source="jazzhr",
+            source_id=url.rstrip("/").split("/")[-2],
+        ))
+    return jobs
+
+
+# --- Polymer --------------------------------------------------------------------
+def fetch_polymer(company: dict, get: Getter) -> list[Job]:
+    board = ENDPOINTS["polymer"].format(slug=quote(company["slug"]))
+    rows, page = [], 1
+    while page and page <= 20:
+        data = get(board if page == 1 else f"{board}?page={page}")
+        rows += data.get("items", [])
+        page = (data.get("meta") or {}).get("next_page")
+    jobs = []
+    for j in rows:
+        d = _detail(get, f"{board}/{j.get('id')}")
+        jobs.append(Job(
+            company=company["name"],
+            title=html.unescape(j.get("title", "")).strip(),
+            url=j.get("job_post_url", ""),
+            location=j.get("display_location") or "",
+            department=html.unescape(j.get("job_category_name") or ""),
+            description=strip_html(d.get("description")),
+            posted_at=to_iso_date(j.get("published_at")),
+            source="polymer",
+            source_id=str(j.get("id", "")),
+        ))
+    return jobs
+
+
+# --- Recruitee ------------------------------------------------------------------
+def fetch_recruitee(company: dict, get: Getter) -> list[Job]:
+    data = get(ENDPOINTS["recruitee"].format(slug=quote(company["slug"])))
+    return [Job(
+        company=company["name"],
+        title=(j.get("title") or "").strip(),
+        url=j.get("careers_url", ""),
+        location=j.get("location") or "",
+        department=j.get("department") or "",
+        description=strip_html(f"{j.get('description') or ''} {j.get('requirements') or ''}"),
+        posted_at=to_iso_date(str(j.get("published_at") or "")[:10]),
+        remote=bool(j.get("remote")),
+        source="recruitee",
+        source_id=str(j.get("id", "")),
+    ) for j in data.get("offers", [])]
+
+
+# --- ADP Workforce Now ----------------------------------------------------------
+def fetch_adp(company: dict, get: Getter) -> list[Job]:
+    """slug is the board's `cid`, cc_id its `ccId`, both from the careers link."""
+    cid, cc = quote(company["slug"]), quote(company["cc_id"])
+    data = get(ADP_API.format(cid=cid, cc=cc))
+    jobs = []
+    for j in data.get("jobRequisitions", []):
+        jid = str(j.get("itemID", ""))
+        locs = [((l or {}).get("nameCode") or {}).get("shortName", "").strip()
+                for l in j.get("requisitionLocations") or []]
+        jobs.append(Job(
+            company=company["name"],
+            title=(j.get("requisitionTitle") or "").strip(),
+            url=ADP_PAGE.format(cid=cid, cc=cc, job=quote(jid)),
+            location=" / ".join(l for l in locs if l),
+            posted_at=to_iso_date(str(j.get("postDate") or "")[:10]),
+            source="adp",
+            source_id=jid,
+        ))
+    return jobs
+
+
+# --- Kula -------------------------------------------------------------------------
+def fetch_kula(company: dict, get: Getter) -> list[Job]:
+    """For Kula boards that the company republishes as JSON on its own site.
+
+    `feed` is that URL (Precision: /api/job-listings).
+    """
+    data = get(company["feed"])
+    jobs = []
+    for j in data.get("data", []):
+        offices = j.get("offices") or []
+        jobs.append(Job(
+            company=company["name"],
+            title=(j.get("title") or "").strip(),
+            url=j.get("job_board_url", ""),
+            location=" / ".join(
+                _join(o.get("city"), o.get("state"), o.get("country")) for o in offices),
+            department=(j.get("department") or {}).get("name", ""),
+            posted_at=to_iso_date(j.get("posted_at")),
+            remote=(j.get("workplace") == "remote"),
+            source="kula",
+            source_id=str(j.get("id", "")),
+        ))
+    return jobs
+
+
+# --- Science Corp -----------------------------------------------------------------
+_SCIENCE_URL = "https://science.xyz/careers/open-positions/"
+_SCIENCE_SECTION = re.compile(r"<article id=.*?<h3[^>]*>(.*?)</h3>(.*?)</article>", re.S)
+_SCIENCE_ROW = re.compile(
+    r'<a class="arrow" href="(/careers/[^"]+)".*?<h4[^>]*>(.*?)</h4>\s*'
+    r'<div class="job-list__description"[^>]*>(.*?)</div>', re.S)
+
+
+def fetch_science(company: dict, get: Getter) -> list[Job]:
+    """Science Corp's own careers page. It publishes no posting dates."""
+    page = get(_SCIENCE_URL, text=True)
+    jobs = []
+    for dept, body in _SCIENCE_SECTION.findall(page):
+        for path, title, loc in _SCIENCE_ROW.findall(body):
+            jobs.append(Job(
+                company=company["name"],
+                title=strip_html(title),
+                url=urljoin(_SCIENCE_URL, path),
+                location=strip_html(loc),
+                department=strip_html(dept),
+                source="science",
+                source_id=path.rsplit("/", 1)[-1],
+            ))
+    if not jobs:
+        # a redesign must not look like every role closing at once
+        raise ValueError("no jobs found on the Science careers page; layout changed?")
+    return jobs
 
 
 FETCHERS: dict[str, Callable[[dict, Getter], list[Job]]] = {
@@ -185,6 +424,14 @@ FETCHERS: dict[str, Callable[[dict, Getter], list[Job]]] = {
     "ashby": fetch_ashby,
     "workable": fetch_workable,
     "rippling": fetch_rippling,
+    "personio": fetch_personio,
+    "bamboohr": fetch_bamboohr,
+    "jazzhr": fetch_jazzhr,
+    "polymer": fetch_polymer,
+    "recruitee": fetch_recruitee,
+    "adp": fetch_adp,
+    "kula": fetch_kula,
+    "science": fetch_science,
 }
 
 
@@ -194,4 +441,10 @@ def fetch_company(company: dict, get: Getter) -> list[Job]:
         return []
     if ats not in FETCHERS:
         raise ValueError(f"unknown ats '{ats}' for {company.get('name')}")
-    return [j for j in FETCHERS[ats](company, get) if j.title and j.url]
+    jobs = [j for j in FETCHERS[ats](company, get) if j.title and j.url]
+    if company.get("only"):
+        # for boards shared by several organisations
+        rx = re.compile(company["only"], re.I)
+        jobs = [j for j in jobs
+                if rx.search(f"{j.title} | {j.department} | {j.description[:300]}")]
+    return jobs

@@ -9,23 +9,27 @@ from typing import Any, Callable
 
 USER_AGENT = "neurotech-jobs-bot/0.1 (+https://github.com/; job list updater)"
 
-# A getter takes a URL and returns parsed JSON. Tests swap in a fake one.
-Getter = Callable[[str], Any]
+# A getter takes a URL and returns parsed JSON, or the raw body when called with
+# text=True. Tests swap in a fake one.
+Getter = Callable[..., Any]
 
 
 class FetchError(Exception):
     pass
 
 
-def get_json(url: str, retries: int = 3, timeout: float = 20.0) -> Any:
+def get_url(url: str, retries: int = 3, timeout: float = 20.0,
+            text: bool = False) -> Any:
     last: Exception | None = None
     for attempt in range(retries):
+        accept = "text/html,application/xml" if text else "application/json"
         req = urllib.request.Request(
-            url, headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
+            url, headers={"User-Agent": USER_AGENT, "Accept": accept}
         )
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                body = resp.read().decode("utf-8")
+                return body if text else json.loads(body)
         except urllib.error.HTTPError as e:
             # 404 means the board does not exist, retrying will not help
             if e.code == 404:

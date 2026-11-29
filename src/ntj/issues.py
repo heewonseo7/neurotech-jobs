@@ -30,6 +30,11 @@ ATS_URL_PATTERNS = [
     ("ashby", re.compile(r"jobs\.ashbyhq\.com/([\w.-]+)", re.I)),
     ("workable", re.compile(r"apply\.workable\.com/([\w-]+)", re.I)),
     ("rippling", re.compile(r"ats\.rippling\.com/([\w-]+)", re.I)),
+    ("personio", re.compile(r"//([\w-]+)\.jobs\.personio\.(?:com|de)", re.I)),
+    ("bamboohr", re.compile(r"//([\w-]+)\.bamboohr\.com", re.I)),
+    ("jazzhr", re.compile(r"//([\w-]+)\.applytojob\.com", re.I)),
+    ("polymer", re.compile(r"jobs\.polymer\.co/([\w-]+)", re.I)),
+    ("recruitee", re.compile(r"//([\w-]+)\.recruitee\.com", re.I)),
 ]
 
 

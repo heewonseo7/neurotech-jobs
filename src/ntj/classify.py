@@ -34,6 +34,9 @@ def _rx(*words: str) -> re.Pattern:
 
 # Order matters: the first match on the title wins.
 TRACK_RULES: list[tuple[str, re.Pattern]] = [
+    # sales and finance titles that would otherwise match a technical word below
+    ("Business & Ops", _rx(r"territory manager", r"account (?:manager|executive)",
+                           r"sales", r"bookkeep\w*")),
     ("ML & Data", _rx(r"machine learning", r"ml", r"ai", r"deep learning",
                       r"data scien\w*", r"data engineer\w*", r"decod\w*",
                       r"computational", r"applied scientist", r"applied ai",
@@ -70,7 +73,8 @@ TRACK_RULES: list[tuple[str, re.Pattern]] = [
                            r"facilities", r"workplace", r"office", r"executive assistant",
                            r"administrative", r"it", r"cybersecurity", r"security",
                            r"ehs", r"operations", r"logistics", r"procurement",
-                           r"purchasing", r"buyer", r"construction", r"epc", r"chef",
+                           r"purchasing", r"buyer", r"territory manager",
+                           r"account (?:manager|executive)", r"bookkeep\w*", r"construction", r"epc", r"chef",
                            r"janitor\w*", r"receptionist", r"payroll")),
 ]
 
@@ -94,7 +98,8 @@ YEARS_RX = re.compile(r"\b(\d{1,2})\s*\+?\s*(?:-\s*\d{1,2}\s*)?years?", re.I)
 
 GENERAL_RX = re.compile(
     r"general application|expression of interest|talent (?:pool|community)|"
-    r"don.?t see (?:a|the) role|future opportunities|open application", re.I)
+    r"don.?t see (?:a|the|a direct) (?:role|fit)|future opportunities|open application|"
+    r"pitch us a role|good fit for", re.I)
 
 FLAG_RULES: dict[str, re.Pattern] = {
     "no_sponsorship": re.compile(

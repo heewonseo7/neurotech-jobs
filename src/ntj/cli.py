@@ -21,7 +21,7 @@ import yaml
 
 from . import classify, issues, llm, render, state
 from .fetchers import ENDPOINTS, fetch_company
-from .http import FetchError, get_json, url_alive
+from .http import FetchError, get_url, url_alive
 from .models import Job
 
 ROOT = Path(os.environ.get("NTJ_ROOT", Path.cwd()))
@@ -37,16 +37,17 @@ def load_companies() -> list[dict]:
 
 
 def fixture_getter(fixtures: Path):
-    """Serve <fixtures>/<ats>_<slug>.json instead of hitting the network."""
-    def get(url: str):
+    """Serve <fixtures>/<ats>_<slug>.<ext> instead of hitting the network."""
+    def get(url: str, text: bool = False):
         for ats, pattern in ENDPOINTS.items():
-            prefix = pattern.split("{slug}")[0]
-            if url.startswith(prefix):
-                slug = re.split(r"[/?]", url[len(prefix):])[0]
-                f = fixtures / f"{ats}_{slug}.json"
+            head, tail = (re.escape(p) for p in pattern.split("{slug}"))
+            m = re.fullmatch(head + r"([^/?.]+)" + tail, url)
+            if m:
+                ext = {"personio": "xml", "jazzhr": "html"}.get(ats, "json")
+                f = fixtures / f"{ats}_{m.group(1)}.{ext}"
                 if not f.exists():
                     raise FetchError(f"no fixture {f.name}")
-                return json.loads(f.read_text())
+                return f.read_text() if text else json.loads(f.read_text())
         raise FetchError(f"no fixture for {url}")
     return get
 
@@ -72,7 +73,7 @@ def manual_jobs(today: date) -> list[Job]:
 def cmd_update(args) -> int:
     today = date.fromisoformat(args.today) if args.today else date.today()
     companies = load_companies()
-    get = fixture_getter(Path(args.fixtures)) if args.fixtures else get_json
+    get = fixture_getter(Path(args.fixtures)) if args.fixtures else get_url
 
     fetched: list[Job] = []
     ok: set[str] = {"manual"}
@@ -114,9 +115,12 @@ def cmd_update(args) -> int:
     state.save(JOBS, merged, today)
     render.write_all(ROOT, list(merged.values()), today, companies)
 
+    active = [j for j in merged.values() if j.active]
+    hidden = sum(1 for j in active if not render.is_recent(j, today))
     summary = (f"new {stats['new']} · closed {stats['closed']} · "
                f"reopened {stats['reopened']} · pruned {stats['pruned']} · "
-               f"open {sum(1 for j in merged.values() if j.active)}")
+               f"open {len(active)} ({hidden} hidden: older than "
+               f"{render.MAX_AGE_DAYS} days or undated)")
     print(summary)
     write_step_summary(report, summary)
     # Exit 0 even with failed boards: the README should still update.
@@ -148,7 +152,7 @@ def cmd_check(args) -> int:
             print(f"  · {c['name']}: manual")
             continue
         try:
-            n = len(fetch_company(c, get_json))
+            n = len(fetch_company(c, get_url))
             print(f"  ✓ {c['name']} ({c['ats']}/{c['slug']}): {n} jobs")
         except Exception as e:
             bad += 1
@@ -180,7 +184,7 @@ def cmd_detect(args) -> int:
     for slug in slug_candidates(args.name):
         for ats in ENDPOINTS:
             try:
-                n = len(fetch_company({"name": args.name, "ats": ats, "slug": slug}, get_json))
+                n = len(fetch_company({"name": args.name, "ats": ats, "slug": slug}, get_url))
             except Exception:
                 continue
             print(f"found: ats={ats} slug={slug} ({n} jobs)")

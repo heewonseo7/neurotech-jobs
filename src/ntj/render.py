@@ -8,6 +8,8 @@ from pathlib import Path
 from .classify import TRACKS, is_listed
 from .models import Job
 
+# Postings older than this are hidden from the lists (they stay in jobs.json).
+MAX_AGE_DAYS = 60
 SHOW_CLOSED_DAYS = 7
 NEW_DAYS = 7
 
@@ -80,11 +82,20 @@ def _esc(s: str) -> str:
     return s.replace("|", "\\|").replace("\n", " ").strip()
 
 
+def is_recent(job: Job, today: date) -> bool:
+    """Posted within MAX_AGE_DAYS. A job whose age we cannot know (no date from
+    the source, and already open when first fetched) does not count."""
+    d = job_date(job)
+    return bool(d) and d >= (today - timedelta(days=MAX_AGE_DAYS)).isoformat()
+
+
 def visible(jobs, today: date, include_all_for: set[str]) -> list[Job]:
     cutoff = (today - timedelta(days=SHOW_CLOSED_DAYS)).isoformat()
     out = []
     for j in jobs:
         if not is_listed(j, include_all=j.company in include_all_for):
+            continue
+        if not is_recent(j, today):
             continue
         if j.active or (j.closed_at and j.closed_at >= cutoff):
             out.append(j)
@@ -175,6 +186,7 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
     n_companies = len({j.company for j in open_jobs})
     return (template
             .replace("{{UPDATED}}", today.isoformat())
+            .replace("{{MAX_AGE}}", str(MAX_AGE_DAYS))
             .replace("{{COUNT}}", str(len(open_jobs)))
             .replace("{{COMPANIES}}", str(n_companies))
             .replace("{{TRACKS}}", track_line or "none yet")
@@ -189,7 +201,8 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
     parts = [
         "# 💼 Experienced Neurotech Roles\n",
         f"Mid-level and senior roles, grouped by track. Updated {today.isoformat()}. "
-        "Internships and new grad roles are in the [README](README.md).\n",
+        "Internships and new grad roles are in the [README](README.md). "
+        f"Only postings from the last {MAX_AGE_DAYS} days are shown.\n",
     ]
     toc = []
     sections = []

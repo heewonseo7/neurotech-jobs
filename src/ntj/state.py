@@ -68,6 +68,7 @@ def merge(
         else:
             job.first_seen = old.first_seen or t
             job.baseline = old.baseline
+            job.posted_at = job.posted_at or old.posted_at
             if not old.active:
                 stats["reopened"] += 1
         job.last_seen = t

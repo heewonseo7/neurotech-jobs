@@ -1,15 +1,15 @@
 # 💼 Experienced Neurotech Roles
 
-Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships and new grad roles are in the [README](README.md).
+Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships and new grad roles are in the [README](README.md). Only postings from the last 60 days are shown.
 
-- [Software](#software) (17)
-- [ML & Data](#ml-data) (7)
-- [Hardware & Embedded](#hardware-embedded) (12)
-- [Mechanical & Manufacturing](#mechanical-manufacturing) (21)
-- [Neuroscience & Research](#neuroscience-research) (2)
-- [Clinical & Regulatory](#clinical-regulatory) (14)
-- [Product & Design](#product-design) (5)
-- [Other](#other) (5)
+- [Software](#software) (20)
+- [ML & Data](#ml-data) (11)
+- [Hardware & Embedded](#hardware-embedded) (18)
+- [Mechanical & Manufacturing](#mechanical-manufacturing) (23)
+- [Neuroscience & Research](#neuroscience-research) (15)
+- [Clinical & Regulatory](#clinical-regulatory) (31)
+- [Product & Design](#product-design) (12)
+- [Other](#other) (17)
 
 <a id="software"></a>
 
@@ -17,23 +17,26 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Orbit](https://jobs.ashbyhq.com/orbit)** | [Senior Software Engineer - Generalist](https://jobs.ashbyhq.com/orbit/a9664b2d-72c0-423c-b4c6-8eb9a10bb32b) | Software | San Francisco | 20d |
+| ↳ | [Senior IoT Software Engineer](https://jobs.ashbyhq.com/orbit/cef94f9e-1be4-424f-8277-8408b4f5b110) | Software | San Francisco | 20d |
+| ↳ | [Senior Embedded Software Engineer](https://jobs.ashbyhq.com/orbit/dab0a5ba-4f6a-4344-bf4a-a717f053ddc3) | Software | San Francisco | 20d |
+| ↳ | [Senior Desktop Software Engineer](https://jobs.ashbyhq.com/orbit/32bbbf3f-0714-48ec-900b-6012e23013d1) | Software | San Francisco | 20d |
+| ↳ | [Senior Cloud & Backend Software Engineer](https://jobs.ashbyhq.com/orbit/ce3ebc6d-f6d6-4c19-92d4-fdcbbd87bead) | Software | San Francisco | 20d |
+| **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Software Product Manager](https://inbrain-neuroelectronics.jobs.personio.com/job/2876904) | Software | Barcelona | 24d |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Data Platform and Infrastructure Engineer](https://jobs.ashbyhq.com/cognito-therapeutics/408f4f3c-fe18-4c07-b55e-8a9f4b17864c) 🏠 | Software | United States - Remote | 24d |
+| **[Ampa Health](https://www.ampahealth.com/careers)** | [Fullstack Software Engineer (Frontend Focused)](https://ats.rippling.com/ampa/jobs/d9cffce7-49f8-45fb-8ab6-72d502e16bcb) 🏠 | Software | Remote (United States) | 27d |
+| **[CoMind](https://www.comind.io/careers)** | [Senior Product Manager, Software](https://jobs.ashbyhq.com/comind/21cfbc00-cbb5-4506-9a07-b00c5c4c6357) | Software | London, UK | 1mo |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Senior Software Engineer, Production Pipelines](https://ats.rippling.com/mindspan-institute/jobs/58725d0d-e71b-4446-89fc-67f499b3733a) | Software | Cambridge, MA | 1mo |
 | **[Neuralink](https://neuralink.com/careers)** | [Infrastructure Engineer, Mechanical Tooling](https://boards.greenhouse.io/neuralink/jobs/8044955003?gh_jid=8044955003) | Software | Austin, TX +1 | 1mo |
 | ↳ | [Network Engineer](https://boards.greenhouse.io/neuralink/jobs/8027924003?gh_jid=8027924003) | Software | South San Francisco, CA | 1mo |
 | ↳ | [Software Engineer, Medical Imaging](https://boards.greenhouse.io/neuralink/jobs/8014659003?gh_jid=8014659003) | Software | Austin, TX | 1mo |
-| ↳ | [Software Engineer - HIL](https://boards.greenhouse.io/neuralink/jobs/8005730003?gh_jid=8005730003) | Software | Austin, TX +1 | 2mo |
-| ↳ | [Quality Engineer, Software Design Controls](https://boards.greenhouse.io/neuralink/jobs/7931610003?gh_jid=7931610003) | Software | Austin, TX | 3mo |
-| ↳ | [Software Engineer, BCI Applications](https://boards.greenhouse.io/neuralink/jobs/6596365003?gh_jid=6596365003) | Software | Austin, TX +1 | 18mo |
-| ↳ | [Software Engineer, Implant](https://boards.greenhouse.io/neuralink/jobs/6569010003?gh_jid=6569010003) | Software | Austin, TX +1 | 19mo |
 | **[Echo Neurotechnologies](https://echoneurotech.com)** | [Senior Full Stack Software Engineer](https://job-boards.greenhouse.io/echo/jobs/4452515009) | Software | San Francisco, CA | 1mo |
 | ↳ | [Full Stack Software Engineer](https://job-boards.greenhouse.io/echo/jobs/4452483009) | Software | San Francisco, CA | 1mo |
 | ↳ | [IT Manager, Corporate Infrastructure & Security](https://job-boards.greenhouse.io/echo/jobs/4431948009) | Software | San Francisco | 1mo |
-| ↳ | [Senior Software Technical Program Manager](https://job-boards.greenhouse.io/echo/jobs/4390082009) | Software | San Francisco | 2mo |
-| ↳ | [Software Engineering Manager, Applications](https://job-boards.greenhouse.io/echo/jobs/4320956009) | Software | San Francisco | 4mo |
-| ↳ | [Software Design Control Engineer](https://job-boards.greenhouse.io/echo/jobs/4320962009) | Software | San Francisco | 4mo |
-| ↳ | [Senior Software Quality Engineer](https://job-boards.greenhouse.io/echo/jobs/4315102009) | Software | San Francisco | 4mo |
 | **[Beacon Biosignals](https://beacon.bio)** | [Staff Software Engineer, PostgreSQL](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4452081009) 🏠 | Software | Boston, MA +1 | 1mo |
-| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | [Neural Data Infrastructure Engineer](https://ats.rippling.com/blackrockneurotech/jobs/91ebe665-8784-4195-aae8-03031f7c3f6e) | Software | Salt Lake City, UT |  |
-| ↳ | [Director, Software Engineering](https://ats.rippling.com/blackrockneurotech/jobs/955c62ae-f68c-4644-9060-3fe0f8c24ae5) | Software | Salt Lake City, UT |  |
+| **[Piramidal](https://job-boards.greenhouse.io/piramidalinc)** | [Senior Backend Engineer](https://job-boards.greenhouse.io/piramidalinc/jobs/4443102009) | Software | New York | 1mo |
+| **[Merge Labs](https://www.merge.io/careers)** | [Software Engineer, Applications & Systems](https://jobs.ashbyhq.com/Merge%20Labs/b1281e16-92fb-4eb5-a39f-090c5cf8089d) | Software | Brisbane, CA | 1mo |
+| ↳ | [Senior/Staff Software Engineer, Tech Lead](https://jobs.ashbyhq.com/Merge%20Labs/bcb14f93-eef5-4c93-b80d-215c04e8edc1) | Software | Brisbane, CA | 1mo |
 
 <a id="ml-data"></a>
 
@@ -41,13 +44,17 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Echo Neurotechnologies](https://echoneurotech.com)** | [Machine Learning Engineering Lead](https://job-boards.greenhouse.io/echo/jobs/4368052009) | ML & Data | San Francisco | 3mo |
-| ↳ | [ML Infrastructure Engineer](https://job-boards.greenhouse.io/echo/jobs/4320966009) | ML & Data | San Francisco | 4mo |
-| ↳ | [Applied AI Scientist, Language + Context](https://job-boards.greenhouse.io/echo/jobs/4320972009) | ML & Data | San Francisco | 4mo |
-| ↳ | [Applied AI Scientist](https://job-boards.greenhouse.io/echo/jobs/4320979009) | ML & Data | San Francisco | 4mo |
-| **[Beacon Biosignals](https://beacon.bio)** | [Senior Algorithm Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4314636009) 🏠 | ML & Data | Boston, MA +1 | 4mo |
-| **[Neuralink](https://neuralink.com/careers)** | [Machine Learning Engineer](https://boards.greenhouse.io/neuralink/jobs/5663271003?gh_jid=5663271003) | ML & Data | Austin, TX +1 | 41mo |
-| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | [AI/ML Training Performance Engineer](https://ats.rippling.com/blackrockneurotech/jobs/25f3fc2a-b77e-430b-9144-8cc3bb1531c9) | ML & Data | Salt Lake City, UT |  |
+| **[Merge Labs](https://www.merge.io/careers)** | 🔥 [Computational Imaging and Signal Processing Engineer](https://jobs.ashbyhq.com/Merge%20Labs/7916a51d-e875-4d70-9da0-59e71336befe) | ML & Data | Brisbane, CA | 5d |
+| ↳ | [ML Research Scientist - Computational Biophysics](https://jobs.ashbyhq.com/Merge%20Labs/be78d50e-48cf-4aca-9d76-2c4bebae8932) | ML & Data | Brisbane, CA | 1mo |
+| ↳ | [ML Research Scientist - Computational Biologist/Bioinformatics](https://jobs.ashbyhq.com/Merge%20Labs/e08271bb-aee9-4155-a390-8c6aab2c5ddb) | ML & Data | Brisbane, CA | 2mo |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Clinical Data Scientist](https://jobs.ashbyhq.com/cognito-therapeutics/0bd7f94e-63e5-4602-a8ec-8794af10fbcf) 🏠 | ML & Data | Cambridge, MA - Hybrid | 9d |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Senior Scientist, Computational Neuroscience](https://ats.rippling.com/mindspan-institute/jobs/a247fba8-a832-496a-8f45-e47921a10b97) | ML & Data | Cambridge, MA | 10d |
+| ↳ | [Research Scientist, Deep Learning Models](https://ats.rippling.com/mindspan-institute/jobs/33b64c52-f3af-45e4-9929-44f8ee336847) | ML & Data | Cambridge, MA | 1mo |
+| **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Senior Data Engineer](https://inbrain-neuroelectronics.jobs.personio.com/job/2888830) | ML & Data | Barcelona | 16d |
+| **[E11 Bio](https://jobs.lever.co/convergentresearch)** | [E11 Bio - Associate Computational Scientist](https://jobs.lever.co/convergentresearch/cb348584-c619-427e-8a17-30e9ea4750a2) | ML & Data | Alameda, CA | 20d |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [Senior Product Manager, Machine Learning](https://careers.kula.ai/precision-neuroscience/66523) | ML & Data | New York, NY +1 | 25d |
+| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Senior Data Scientist](https://jobs.ashbyhq.com/epianeuro/214708a3-8ffc-40e1-9c3f-50df6c743fcf) | ML & Data | Alameda HQ | 29d |
+| **[CoMind](https://www.comind.io/careers)** | [Principal Data Scientist](https://jobs.ashbyhq.com/comind/1e738996-f3ba-4a92-9af4-8e01f55febd1) | ML & Data | London, UK | 1mo |
 
 <a id="hardware-embedded"></a>
 
@@ -55,18 +62,24 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[CoMind](https://www.comind.io/careers)** | 🔥 [Director of Hardware](https://jobs.ashbyhq.com/comind/57bc05a3-256f-4e2f-98b0-6d08c1f90991) | Hardware & Embedded | London, UK | 6d |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Scientist, Optical Systems Engineer](https://ats.rippling.com/mindspan-institute/jobs/a3542805-9ee3-481b-a194-7149b3f7fa95) | Hardware & Embedded | Cambridge, MA | 10d |
+| ↳ | [Scientist, Optical Systems Engineer](https://ats.rippling.com/mindspan-institute/jobs/6bb279ca-da7b-4e62-99cf-89700638cbb4) | Hardware & Embedded | Cambridge, MA | 11d |
+| **[Cala Health](https://job-boards.greenhouse.io/calahealth)** | [Electrical Manufacturing Engineer, Supplier Operations (Medical Device)](https://job-boards.greenhouse.io/calahealth/jobs/6264612004) | Hardware & Embedded | Watertown, SD | 12d |
+| **[Synchron](https://synchron.com/careers)** | [ASIC Design & Development Director](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935827_51) | Hardware & Embedded | San Diego, CA | 16d |
+| ↳ | [Senior R&D Engineer, RF & Implant Power](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201690432752_1) | Hardware & Embedded | San Diego, CA | 23d |
+| ↳ | [Senior R&D Engineer, Electrical & FPGA Design](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201679924538_3) | Hardware & Embedded | San Diego, CA | 1mo |
+| **[Subsense](https://jobs.lever.co/subsense)** | [Electrical Engineer, Hardware](https://jobs.lever.co/subsense/5d721ba5-6aa5-4a62-8ae2-c938c836d7a1) | Hardware & Embedded | 319 N Bernardo Ave, Mountain View, CA 94043 | 22d |
+| ↳ | [Electrical Engineer, Bioengineering](https://jobs.lever.co/subsense/4882f638-2fde-4be7-82cb-bf8c44926d8b) | Hardware & Embedded | 319 N Bernardo Ave, Mountain View, CA 94043 | 1mo |
+| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Firmware Engineer II](https://jobs.ashbyhq.com/epianeuro/76794c70-f323-4e85-8f7c-7a4953b1220f) | Hardware & Embedded | Alameda HQ | 29d |
 | **[Beacon Biosignals](https://beacon.bio)** | [Hardware Test Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4469269009) | Hardware & Embedded | Boston, MA | 1mo |
+| **[Cadwell](https://www.cadwell.com/careers/)** | [Senior Electrical Engineer](https://job-boards.greenhouse.io/cadwell/jobs/4464677009) | Hardware & Embedded | Kennewick, WA | 1mo |
+| ↳ | [Senior Laboratory Engineer](https://job-boards.greenhouse.io/cadwell/jobs/4460057009) | Hardware & Embedded | Kennewick, WA | 1mo |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Senior Systems Engineer](https://jobs.ashbyhq.com/cognito-therapeutics/7a92f71d-8457-4bdb-a52e-049eb77a2d77) 🏠 | Hardware & Embedded | Cambridge, MA - Hybrid +1 | 1mo |
 | **[Neuralink](https://neuralink.com/careers)** | [Systems Engineer - Compute](https://boards.greenhouse.io/neuralink/jobs/8027961003?gh_jid=8027961003) | Hardware & Embedded | Austin, TX +1 | 1mo |
-| ↳ | [Electrical Engineer, Robotics](https://boards.greenhouse.io/neuralink/jobs/7813024003?gh_jid=7813024003) | Hardware & Embedded | Austin, TX +1 | 4mo |
-| ↳ | [Electrical Engineer, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702524003?gh_jid=7702524003) | Hardware & Embedded | Austin, TX +1 | 7mo |
-| ↳ | [Analog IC Design and Verification Engineer](https://boards.greenhouse.io/neuralink/jobs/6644300003?gh_jid=6644300003) | Hardware & Embedded | Austin - ATX1 +2 | 16mo |
-| ↳ | [Optical Engineer](https://boards.greenhouse.io/neuralink/jobs/6510680003?gh_jid=6510680003) | Hardware & Embedded | Austin, TX | 20mo |
-| ↳ | [Firmware Engineer, Robotics and Surgery Engineering](https://boards.greenhouse.io/neuralink/jobs/6021322003?gh_jid=6021322003) | Hardware & Embedded | Austin, TX +1 | 30mo |
 | **[Echo Neurotechnologies](https://echoneurotech.com)** | [Senior Electrical Engineer](https://job-boards.greenhouse.io/echo/jobs/4434053009) | Hardware & Embedded | San Francisco | 1mo |
 | ↳ | [Senior Electrical Engineer](https://job-boards.greenhouse.io/echo/jobs/4438137009) | Hardware & Embedded | San Francisco | 1mo |
 | ↳ | [Firmware Test Engineer](https://job-boards.greenhouse.io/echo/jobs/4438170009) | Hardware & Embedded | San Francisco, CA | 1mo |
-| ↳ | [Senior Electronics Technical Program Manager](https://job-boards.greenhouse.io/echo/jobs/4389809009) | Hardware & Embedded | San Francisco | 2mo |
-| ↳ | [Senior Systems Engineer](https://job-boards.greenhouse.io/echo/jobs/4321118009) | Hardware & Embedded | San Francisco | 4mo |
 
 <a id="mechanical-manufacturing"></a>
 
@@ -74,27 +87,29 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Cadwell](https://www.cadwell.com/careers/)** | 🔥 [Supplier Quality Engineer](https://job-boards.greenhouse.io/cadwell/jobs/4518110009) | Mechanical & Manufacturing | Kennewick, WA | 6d |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Director, Supplier Quality](https://jobs.ashbyhq.com/cognito-therapeutics/19c16c9f-a75e-464d-bfb1-50d2e2c8a50c) 🏠 | Mechanical & Manufacturing | Cambridge, MA - Hybrid | 9d |
+| **[Cala Health](https://job-boards.greenhouse.io/calahealth)** | [Supplier Quality Engineer](https://job-boards.greenhouse.io/calahealth/jobs/6268159004) | Mechanical & Manufacturing | San Mateo, CA | 9d |
 | **[Neuralink](https://neuralink.com/careers)** | [Equipment Engineer](https://boards.greenhouse.io/neuralink/jobs/8208457003?gh_jid=8208457003) | Mechanical & Manufacturing | Fremont, CA | 11d |
 | ↳ | [Process Engineer](https://boards.greenhouse.io/neuralink/jobs/8205723003?gh_jid=8205723003) | Mechanical & Manufacturing | Fremont, CA | 13d |
 | ↳ | [Veterinary Technician](https://boards.greenhouse.io/neuralink/jobs/8197226003?gh_jid=8197226003) | Mechanical & Manufacturing | Austin, TX | 24d |
 | ↳ | [Mechanical Design Engineer](https://boards.greenhouse.io/neuralink/jobs/8196930003?gh_jid=8196930003) | Mechanical & Manufacturing | Austin, TX | 24d |
 | ↳ | [Manufacturing Material Coordinator](https://boards.greenhouse.io/neuralink/jobs/8107986003?gh_jid=8107986003) | Mechanical & Manufacturing | Austin, TX | 1mo |
 | ↳ | [Senior Accountant, Cost and Manufacturing Accounting](https://boards.greenhouse.io/neuralink/jobs/8042285003?gh_jid=8042285003) | Mechanical & Manufacturing | Austin, TX | 1mo |
-| ↳ | [Robotics Engineer](https://boards.greenhouse.io/neuralink/jobs/8005705003?gh_jid=8005705003) | Mechanical & Manufacturing | Austin, TX +1 | 2mo |
-| ↳ | [CNC Machinist](https://boards.greenhouse.io/neuralink/jobs/7821933003?gh_jid=7821933003) | Mechanical & Manufacturing | South San Francisco, CA | 4mo |
-| ↳ | [Facilities Mechanical Specialist](https://boards.greenhouse.io/neuralink/jobs/7780708003?gh_jid=7780708003) | Mechanical & Manufacturing | South San Francisco, CA | 5mo |
-| ↳ | [Mechanical Engineer, Surgery & Robotics](https://boards.greenhouse.io/neuralink/jobs/7751605003?gh_jid=7751605003) | Mechanical & Manufacturing | Austin, TX +1 | 6mo |
-| ↳ | [Facilities Technician](https://boards.greenhouse.io/neuralink/jobs/7725256003?gh_jid=7725256003) | Mechanical & Manufacturing | Austin, TX | 6mo |
-| ↳ | [Microfabrication Engineer (R&D)](https://boards.greenhouse.io/neuralink/jobs/7689641003?gh_jid=7689641003) | Mechanical & Manufacturing | Fremont, CA | 8mo |
-| ↳ | [Manufacturing Engineer](https://boards.greenhouse.io/neuralink/jobs/7668502003?gh_jid=7668502003) | Mechanical & Manufacturing | Austin, TX | 8mo |
-| ↳ | [Manufacturing Technician](https://boards.greenhouse.io/neuralink/jobs/6258222003?gh_jid=6258222003) | Mechanical & Manufacturing | Austin, TX | 12mo |
-| ↳ | [Prototyping Lab Engineer & Manager](https://boards.greenhouse.io/neuralink/jobs/7493547003?gh_jid=7493547003) | Mechanical & Manufacturing | Austin, TX | 13mo |
-| ↳ | [Mechanical Engineer, Robotics (CONVOY)](https://boards.greenhouse.io/neuralink/jobs/6587719003?gh_jid=6587719003) | Mechanical & Manufacturing | Austin, TX +1 | 18mo |
-| ↳ | [Microfabrication Technician](https://boards.greenhouse.io/neuralink/jobs/6563685003?gh_jid=6563685003) | Mechanical & Manufacturing | Fremont, CA | 19mo |
-| ↳ | [Mechanical Engineer, Implant](https://boards.greenhouse.io/neuralink/jobs/6304285003?gh_jid=6304285003) | Mechanical & Manufacturing | Austin, TX | 23mo |
+| **[Synchron](https://synchron.com/careers)** | [Mechanical & Implant Principal Packaging Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201696168708_9) | Mechanical & Manufacturing | San Diego, CA | 14d |
+| ↳ | [Mechanical Engineer, Adv Neural Interface](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935827_15) | Mechanical & Manufacturing | San Diego, CA | 18d |
+| ↳ | [Manufacturing Technician - Lead Assembly](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201692117383_52) | Mechanical & Manufacturing | San Diego, CA | 18d |
+| ↳ | [Mechanical Engineering Manager - Advanced Medical Devices](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201691935781_2) | Mechanical & Manufacturing | San Diego, CA | 19d |
+| ↳ | [Microfabrication Engineering Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201692117383_5) | Mechanical & Manufacturing | San Diego, CA | 20d |
 | **[Echo Neurotechnologies](https://echoneurotech.com)** | [Senior R&D Engineer](https://job-boards.greenhouse.io/echo/jobs/4504190009) | Mechanical & Manufacturing | San Francisco, CA | 16d |
 | ↳ | [Supplier Quality Manager](https://job-boards.greenhouse.io/echo/jobs/4452115009) | Mechanical & Manufacturing | San Francisco, CA | 1mo |
-| ↳ | [(Senior) Histopathology Technician](https://job-boards.greenhouse.io/echo/jobs/4310359009) | Mechanical & Manufacturing | San Francisco | 4mo |
+| **[Paradromics](https://paradromics.com/careers)** | [Manufacturing Coordinator](https://paradromicsinc.applytojob.com/apply/FNoYo3DlEg/Manufacturing-Coordinator) | Mechanical & Manufacturing | Austin, TX | 1mo |
+| ↳ | [Mechanical Design Engineer](https://paradromicsinc.applytojob.com/apply/jESnsPpHaL/Mechanical-Design-Engineer) | Mechanical & Manufacturing | Austin, TX | 1mo |
+| ↳ | [Equipment Engineer](https://paradromicsinc.applytojob.com/apply/Wt272nJ1yy/Equipment-Engineer) | Mechanical & Manufacturing | Austin, TX | 2mo |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Mechanical Engineer, Precision Machinery](https://ats.rippling.com/mindspan-institute/jobs/69319b09-bd06-4e7d-b676-343dba145f32) | Mechanical & Manufacturing | Cambridge, MA | 1mo |
+| ↳ | [Makerspace Engineer, Prototyping and Fabrication](https://ats.rippling.com/mindspan-institute/jobs/35460340-582a-437f-831e-2a6824917e98) | Mechanical & Manufacturing | Cambridge, MA | 1mo |
+| **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Equipment & Automation Engineer](https://inbrain-neuroelectronics.jobs.personio.com/job/2845296) | Mechanical & Manufacturing | Barcelona | 1mo |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [Senior Director, Mechanical Engineering and Surgical](https://careers.kula.ai/precision-neuroscience/60122) | Mechanical & Manufacturing | New York, NY | 1mo |
 
 <a id="neuroscience-research"></a>
 
@@ -102,8 +117,21 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Neuralink](https://neuralink.com/careers)** | [Neuroengineer, Next Gen](https://boards.greenhouse.io/neuralink/jobs/7571489003?gh_jid=7571489003) | Neuroscience & Research | Austin, TX +1 | 11mo |
-| ↳ | [Engineering Lab Manager](https://boards.greenhouse.io/neuralink/jobs/6819467003?gh_jid=6819467003) | Neuroscience & Research | Austin, TX | 15mo |
+| **[Merge Labs](https://www.merge.io/careers)** | 🔥 [Scientist – Histology](https://jobs.ashbyhq.com/Merge%20Labs/e4b0605b-650e-4808-ada6-2d6078e6b77f) | Neuroscience & Research | Brisbane, CA | 6d |
+| ↳ | [Research Associate – Expression (Cell Bio)](https://jobs.ashbyhq.com/Merge%20Labs/ba3f3bd7-2435-4cb0-87ef-d873786dd884) | Neuroscience & Research | Brisbane, CA | 9d |
+| ↳ | [Research Associate - In Vivo Molecular Neurotechnology](https://jobs.ashbyhq.com/Merge%20Labs/595dfbf0-a15b-478b-9e87-f8bb2a644a61) | Neuroscience & Research | Brisbane, CA | 22d |
+| ↳ | [Research Associate - In Vitro Molecular Neurotechnology](https://jobs.ashbyhq.com/Merge%20Labs/60df3e86-e316-46a5-a81c-93ea9aa9b231) | Neuroscience & Research | Brisbane, CA | 22d |
+| ↳ | [Scientist - Non-Viral Gene Delivery](https://jobs.ashbyhq.com/Merge%20Labs/18b721e8-847d-43fb-83fe-5f69416c9943) | Neuroscience & Research | Brisbane, CA | 25d |
+| ↳ | [Research Associate – Expression (Biochemistry)](https://jobs.ashbyhq.com/Merge%20Labs/d807b604-c08a-4bab-a7af-b77e6c7a5976) | Neuroscience & Research | Brisbane, CA | 26d |
+| ↳ | [Research Associate - Automation & High Throughput Screening](https://jobs.ashbyhq.com/Merge%20Labs/ddb6c9b0-a711-45fd-ad12-099864cd894a) | Neuroscience & Research | Brisbane, CA | 1mo |
+| ↳ | [Scientist - Viral Gene Delivery](https://jobs.ashbyhq.com/Merge%20Labs/302ac6a1-df45-4064-866b-db2d7155f257) | Neuroscience & Research | Brisbane, CA | 1mo |
+| ↳ | [Research Associate - Neuron Models](https://jobs.ashbyhq.com/Merge%20Labs/3ad2398d-ad9d-4df5-b997-db25bac8183d) | Neuroscience & Research | Brisbane, CA | 1mo |
+| ↳ | [Research Associate  - In Vivo Biosensor Development](https://jobs.ashbyhq.com/Merge%20Labs/a505155e-a16f-4f62-8f32-61d1f2437ee7) | Neuroscience & Research | Brisbane, CA | 1mo |
+| **[E11 Bio](https://jobs.lever.co/convergentresearch)** | [E11 Bio - Research Associate, In Vivo](https://jobs.lever.co/convergentresearch/1363aeba-5a42-419c-9d25-f31f9ae9b7f4) | Neuroscience & Research | Alameda, CA | 16d |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Scientist II/Sr. Scientist, Expansion Microscopy Labeling and Multiplexing](https://ats.rippling.com/mindspan-institute/jobs/a08b90f9-45ff-4572-a473-debf14c13005) | Neuroscience & Research | Cambridge, MA | 17d |
+| ↳ | [Research Associate/Sr. Research Associate, Expansion Microscopy Labeling and Multiplexing](https://ats.rippling.com/mindspan-institute/jobs/201b9434-3486-4c6d-9ca4-d9643c93ff63) | Neuroscience & Research | Cambridge, MA | 17d |
+| **[Axoft](https://axoft.us/about#careers)** | [Neuroscientist, Preclinical Electrophysiology](https://jobs.polymer.co/axoft/41811) | Neuroscience & Research | Cambridge, MA | 17d |
+| **[Subsense](https://jobs.lever.co/subsense)** | [Large Animal Neuroscience Lead](https://jobs.lever.co/subsense/38850186-4560-4d08-8e25-bec6805272d4) | Neuroscience & Research | 319 N Bernardo Ave, Mountain View, CA 94043 | 1mo |
 
 <a id="clinical-regulatory"></a>
 
@@ -113,18 +141,35 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 | --- | --- | --- | --- | --- |
 | **[Neuralink](https://neuralink.com/careers)** | [Study Director](https://boards.greenhouse.io/neuralink/jobs/8211097003?gh_jid=8211097003) | Clinical & Regulatory | Austin, TX | 9d |
 | ↳ | [Physical Design and Verification Engineer](https://boards.greenhouse.io/neuralink/jobs/8197036003?gh_jid=8197036003) | Clinical & Regulatory | South San Francisco, CA | 24d |
-| ↳ | [EMC Compliance Engineer](https://boards.greenhouse.io/neuralink/jobs/7987219003?gh_jid=7987219003) | Clinical & Regulatory | Austin, TX | 2mo |
-| ↳ | [Dimensional Quality Engineer, Metrology](https://boards.greenhouse.io/neuralink/jobs/7984011003?gh_jid=7984011003) | Clinical & Regulatory | Austin, TX +1 | 2mo |
-| ↳ | [Digital Verification Engineer](https://boards.greenhouse.io/neuralink/jobs/7823342003?gh_jid=7823342003) | Clinical & Regulatory | South San Francisco, CA | 3mo |
+| **[Mobia Medical](https://www.mobia.com/careers/)** | [Vice President, Clinical & Medical Affairs](https://ats.rippling.com/mobiamedical/jobs/c4bf9c76-bba6-4c1c-8fe5-45e1663ccb04) | Clinical & Regulatory | Fridley, MN | 9d |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Senior Biostatistician](https://jobs.ashbyhq.com/cognito-therapeutics/55e8b134-ac78-4c9d-955e-972aec9d1e66) 🏠 | Clinical & Regulatory | United States - Remote | 9d |
+| ↳ | [Quality Engineer](https://jobs.ashbyhq.com/cognito-therapeutics/8fc7439b-0161-476e-a1a7-0eab4e96a4e9) 🏠 | Clinical & Regulatory | United States - Remote | 9d |
+| ↳ | [Director, Quality Systems](https://jobs.ashbyhq.com/cognito-therapeutics/5469e35f-dfbd-44d4-a9af-c33e48ed97a0) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 9d |
+| ↳ | [Director, Design Quality](https://jobs.ashbyhq.com/cognito-therapeutics/e98150df-7b38-4da6-bbd6-b7b56ce1498a) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 9d |
+| ↳ | [Senior Vice President, Clinical Operations & Development](https://jobs.ashbyhq.com/cognito-therapeutics/f77cec0e-7ed9-4e05-aca4-d276917f9ad9) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 12d |
+| ↳ | [Sr. Manager, Clinical Quality Assurance](https://jobs.ashbyhq.com/cognito-therapeutics/59831623-e797-4466-984c-5dffdf119194) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 13d |
+| ↳ | [Clinical Support Manager](https://jobs.ashbyhq.com/cognito-therapeutics/06efd57c-7f9f-4e23-900b-71a96d89a7f8) 🏠 | Clinical & Regulatory | United States - Remote | 13d |
+| ↳ | [Senior Vice President, Regulatory Affairs & Quality Assurance](https://jobs.ashbyhq.com/cognito-therapeutics/aa81b661-4fed-4f85-b80e-f5f33452ab2c) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid +1 | 19d |
+| ↳ | [Senior Clinical Trial Associate](https://jobs.ashbyhq.com/cognito-therapeutics/6fb42afc-ff39-4012-9502-4cf6583fef2b) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid +1 | 1mo |
+| ↳ | [Clinical Trial Manager](https://jobs.ashbyhq.com/cognito-therapeutics/21385d10-6fa9-4c78-b17f-6c4c8a86bad5) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid +1 | 1mo |
 | **[Beacon Biosignals](https://beacon.bio)** | [Quality Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4517831009) 🏠 | Clinical & Regulatory | Boston, MA +1 | 9d |
 | ↳ | [Clinical Study Operations Associate](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4506754009) 🏠 | Clinical & Regulatory | Remote | 16d |
 | ↳ | [Senior Clinical Implementation Manager (West)](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4431711009) 🏠 | Clinical & Regulatory | Denver, CO +1 | 1mo |
-| ↳ | [Trial Site Solutions Director](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4354125009) 🏠 | Clinical & Regulatory | Boston, MA +1 | 3mo |
+| **[Cadwell](https://www.cadwell.com/careers/)** | [Senior Regulatory Affairs Specialist](https://job-boards.greenhouse.io/cadwell/jobs/4483386009) | Clinical & Regulatory | Kennewick, WA | 13d |
+| **[NeuroPace](https://www.neuropace.com/about-neuropace/neuropace-careers/)** | [Senior Manager, Risk & Post Market Surveillance (TPLC)](https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6240351004) | Clinical & Regulatory | Mountain View, CA | 19d |
+| **[Ceribell](https://job-boards.greenhouse.io/ceribell)** | [Head of Medical Affairs (Hybrid/Remote)](https://job-boards.greenhouse.io/ceribell/jobs/6253722004) | Clinical & Regulatory | Sunnyvale, CA | 19d |
+| ↳ | [Vice President, Market Access (Hybrid/Remote)](https://job-boards.greenhouse.io/ceribell/jobs/6238600004) | Clinical & Regulatory | Sunnyvale, CA | 25d |
+| ↳ | [Manager, Strategic Clinical Research](https://job-boards.greenhouse.io/ceribell/jobs/6234994004) | Clinical & Regulatory | Sunnyvale, CA | 1mo |
+| **[Saluda Medical](https://saludamedical.bamboohr.com/careers)** | [Manager Clinical Affairs](https://saludamedical.bamboohr.com/careers/961) | Clinical & Regulatory | USA | 26d |
+| ↳ | [Principal Quality Design Assurance Engineer](https://saludamedical.bamboohr.com/careers/954) | Clinical & Regulatory |  | 1mo |
+| **[Kandu (Neurolutions)](https://kandu.com)** | [Field Clinical Specialist PT Washington DC/Baltimore, MD (Client Success)](https://kandu.com/listing/?gh_jid=4470759009) 🏠 | Clinical & Regulatory | Remote | 1mo |
+| ↳ | [Field Clinical Specialist PT Chicago, IL (Client Success)](https://kandu.com/listing/?gh_jid=4470744009) 🏠 | Clinical & Regulatory | Remote | 1mo |
+| ↳ | [Field Clinical Specialist PT  Los Angeles, CA (Client Success)](https://kandu.com/listing/?gh_jid=4470733009) 🏠 | Clinical & Regulatory | Remote | 1mo |
+| ↳ | [Field Clinical Specialist- Detroit, Michigan (Part Time)](https://kandu.com/listing/?gh_jid=4434518009) 🏠 | Clinical & Regulatory | Remote | 1mo |
 | **[Echo Neurotechnologies](https://echoneurotech.com)** | [Director, Clinical Operations](https://job-boards.greenhouse.io/echo/jobs/4470284009) | Clinical & Regulatory | San Francisco, CA | 1mo |
 | ↳ | [Quality Engineering Lead](https://job-boards.greenhouse.io/echo/jobs/4450984009) | Clinical & Regulatory | San Francisco, CA | 1mo |
-| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | [VP Quality Assurance, Regulatory and Clinical Affairs](https://ats.rippling.com/blackrockneurotech/jobs/4f9f1eaa-8c99-43e7-a0fc-22ad83470c0f) | Clinical & Regulatory | Salt Lake City, UT |  |
-| ↳ | [Senior Design Quality Engineer](https://ats.rippling.com/blackrockneurotech/jobs/55cfc1a6-3686-4a63-bed2-5be7ec6276d0) | Clinical & Regulatory | Salt Lake City, UT |  |
-| ↳ | [Director, Clinical Affairs](https://ats.rippling.com/blackrockneurotech/jobs/c3ca660d-7890-4dea-b7ba-e6d1b387ac73) | Clinical & Regulatory | Salt Lake City, UT |  |
+| **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [Senior Manager, Clinical Operations: People & Functional Leadership](https://ats.rippling.com/alto-neuroscience-inc/jobs/aec80759-717c-4587-808f-6dea288bb2b3) | Clinical & Regulatory | Mountain View, CA | 1mo |
+| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | [VP Quality Assurance, Regulatory and Clinical Affairs](https://ats.rippling.com/blackrockneurotech/jobs/4f9f1eaa-8c99-43e7-a0fc-22ad83470c0f) | Clinical & Regulatory | Salt Lake City, UT | 1mo |
 
 <a id="product-design"></a>
 
@@ -132,11 +177,18 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Artinis (NIRx, TMSi)](https://nirx.jobs.personio.com)** | 🔥 [Interim Senior R&D Project Manager (Freelance / ZZP)](https://nirx.jobs.personio.com/job/2909901) | Product & Design | Elst (NL) | 2d |
+| **[Mobia Medical](https://www.mobia.com/careers/)** | 🔥 [Product Manager](https://ats.rippling.com/mobiamedical/jobs/9271528c-a76f-4fb7-8877-5f28c4ee7dc5) | Product & Design | Newport Beach, CA | 6d |
+| **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Senior Project Manager - SCI/CI](https://inbrain-neuroelectronics.jobs.personio.com/job/2898830) | Product & Design | Barcelona | 9d |
+| ↳ | [Project Manager – Testing & Reliability](https://inbrain-neuroelectronics.jobs.personio.com/job/2898811) | Product & Design | Barcelona | 9d |
 | **[Echo Neurotechnologies](https://echoneurotech.com)** | [Product Manager](https://job-boards.greenhouse.io/echo/jobs/4504538009) | Product & Design | San Francisco, CA | 13d |
-| ↳ | [Brand and Visual Designer](https://job-boards.greenhouse.io/echo/jobs/4320977009) | Product & Design | San Francisco | 4mo |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Sr. Project Manager](https://jobs.ashbyhq.com/cognito-therapeutics/e5075ed1-de18-4d72-98f1-4f22722eee9a) 🏠 | Product & Design | United States - Remote +1 | 19d |
+| ↳ | [Product Security Program Manager](https://jobs.ashbyhq.com/cognito-therapeutics/40598351-6520-405c-a108-6f3914a70aa5) 🏠 | Product & Design | Cambridge, MA - Hybrid +1 | 1mo |
 | **[Neuralink](https://neuralink.com/careers)** | [Designer](https://boards.greenhouse.io/neuralink/jobs/8197788003?gh_jid=8197788003) | Product & Design | Austin, TX +1 | 23d |
-| ↳ | [Project Manager, Construction Management](https://boards.greenhouse.io/neuralink/jobs/7784040003?gh_jid=7784040003) | Product & Design | Austin, TX | 5mo |
+| **[CoMind](https://www.comind.io/careers)** | [Product Manager](https://jobs.ashbyhq.com/comind/1bdb1056-fc47-4ecc-a322-b9272c6102e9) | Product & Design | London, UK | 24d |
 | **[Beacon Biosignals](https://beacon.bio)** | [Director of Product Design](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4465824009) 🏠 | Product & Design | Boston, MA +1 | 1mo |
+| **[Saluda Medical](https://saludamedical.bamboohr.com/careers)** | [Design Assurance Engineer](https://saludamedical.bamboohr.com/careers/956) | Product & Design |  | 1mo |
+| **[Subsense](https://jobs.lever.co/subsense)** | [Brand Designer](https://jobs.lever.co/subsense/f2c44cb9-7868-4438-9c62-9a9e99e67432) 🏠 | Product & Design | Remote | 1mo |
 
 <a id="other"></a>
 
@@ -144,8 +196,20 @@ Mid-level and senior roles, grouped by track. Updated 2026-11-29. Internships an
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Test Automation Engineer](https://inbrain-neuroelectronics.jobs.personio.com/job/2898694) | Other | Barcelona | 9d |
 | **[Beacon Biosignals](https://beacon.bio)** | [Director, Alliance Management](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4517874009) | Other | New York, NY | 9d |
 | ↳ | [Senior Mobile App Engineer (React Native)](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4513771009) 🏠 | Other | Boston, MA +1 | 11d |
 | ↳ | [Fulfillment Automation Solutions Engineer](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4506739009) 🏠 | Other | Boston, MA +1 | 16d |
 | ↳ | [Academic Partnerships Director](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4459526009) 🏠 | Other | Boston, MA +1 | 1mo |
+| **[Mindspan Institute](https://www.mindspan.org/jobs)** | [Engineer II, Optical Systems](https://ats.rippling.com/mindspan-institute/jobs/1270e8f7-84f2-4e20-ba69-96a2ad8f6350) | Other | Cambridge, MA | 10d |
+| ↳ | [Technical Associate, Annotation and Proofreading](https://ats.rippling.com/mindspan-institute/jobs/ddd86638-327e-41b2-b2f3-66a127cf9cf7) | Other | Cambridge, MA | 1mo |
 | **[Neuralink](https://neuralink.com/careers)** | [MRI Technologist](https://boards.greenhouse.io/neuralink/jobs/8205801003?gh_jid=8205801003) | Other | Austin, TX | 13d |
+| **[Merge Labs](https://www.merge.io/careers)** | [Automation and Agentic Science Engineer](https://jobs.ashbyhq.com/Merge%20Labs/da9a8fb2-2986-4013-8b96-9b51691c472b) | Other | Brisbane, CA | 20d |
+| **[Ampa Health](https://www.ampahealth.com/careers)** | [Events & Client Onboarding Coordinator](https://ats.rippling.com/ampa/jobs/70c2c7b9-d2d6-416b-bb6c-d3a7f00aa92f) 🏠 | Other | Remote (United States) | 20d |
+| **[Cala Health](https://job-boards.greenhouse.io/calahealth)** | [Therapy Access Specialist](https://job-boards.greenhouse.io/calahealth/jobs/6249877004) 🏠 | Other | Remote | 24d |
+| ↳ | [Customer Success Specialist](https://job-boards.greenhouse.io/calahealth/jobs/6233641004) 🏠 | Other | Remote | 1mo |
+| **[Paradromics](https://paradromics.com/careers)** | [Field Application Engineer](https://paradromicsinc.applytojob.com/apply/JxRYpVwKEH/Field-Application-Engineer) | Other | Oakland, CA | 1mo |
+| ↳ | [Product Development Engineer](https://paradromicsinc.applytojob.com/apply/Hy3ccReMPN/Product-Development-Engineer) | Other | Austin, TX | 1mo |
+| **[Cadwell](https://www.cadwell.com/careers/)** | [Product Support Engineer](https://job-boards.greenhouse.io/cadwell/jobs/4456577009) 🏠 | Other | Remote | 1mo |
+| **[Subsense](https://jobs.lever.co/subsense)** | [Head of Partnerships](https://jobs.lever.co/subsense/9000817c-976a-4a9b-ad2d-4e05e9819cab) | Other | 2445 Faber Pl, Ste 101, Palo Alto, CA 94303 | 1mo |
+| **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [VP, Commercial Planning](https://ats.rippling.com/alto-neuroscience-inc/jobs/bf437149-eafb-4d17-9aef-434f48b67f88) | Other | Mountain View, CA | 1mo |

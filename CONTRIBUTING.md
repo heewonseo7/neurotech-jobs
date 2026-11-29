@@ -10,7 +10,7 @@ This is the best way to add roles the bot can't see, like lab positions, postdoc
 
 ## Add a company
 
-Use the [Suggest a company](../../issues/new?template=new_company.yml) form. If the careers page is on Greenhouse, Lever, Ashby, Workable, or Rippling, paste a link to that job board and the bot will track every opening automatically from then on.
+Use the [Suggest a company](../../issues/new?template=new_company.yml) form. If the careers page is on Greenhouse, Lever, Ashby, Workable, Rippling, Personio, BambooHR, JazzHR, Polymer, or Recruitee, paste a link to that job board and the bot will track every opening automatically from then on.
 
 To find the job board, click "Apply" on any of the company's postings and look at the URL:
 
@@ -21,6 +21,13 @@ To find the job board, click "Apply" on any of the company's postings and look a
 | `jobs.ashbyhq.com/acme` | Ashby |
 | `apply.workable.com/acme` | Workable |
 | `ats.rippling.com/acme` | Rippling |
+| `acme.jobs.personio.com` | Personio |
+| `acme.bamboohr.com/careers` | BambooHR |
+| `acme.applytojob.com` | JazzHR |
+| `jobs.polymer.co/acme` | Polymer |
+| `acme.recruitee.com` | Recruitee |
+
+Only postings from the last 60 days appear in the lists (`MAX_AGE_DAYS` in `src/ntj/render.py`). That includes submitted jobs, and roles whose source gives no posting date appear only if they show up after the bot first reads that company.
 
 ## Report a problem
 

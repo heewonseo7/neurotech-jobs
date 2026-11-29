@@ -2,21 +2,26 @@
 #
 # Each entry needs:
 #   name:    display name
-#   ats:     greenhouse | lever | ashby | workable | rippling | manual
+#   ats:     greenhouse | lever | ashby | workable | rippling | personio |
+#            bamboohr | jazzhr | polymer | recruitee | adp | kula | science |
+#            manual
 #   slug:    the board id in that ATS (e.g. boards.greenhouse.io/<slug>)
-#   website: careers page, shown when ats is manual
-#   focus:   short tag shown in the README (invasive BCI, EEG, neuromod, ...)
+#   website: careers page, linked from the company name in the README
+#   focus:   short tag describing the company (invasive BCI, EEG, ...)
 #
 # Optional:
 #   include_all: true   keep every role, even business/ops roles (default false)
-#   verified: false     slug not confirmed yet; the updater still tries it and
-#                       reports failures in the run summary
+#   only: <regex>       for shared boards, keep matching roles only (checked
+#                       against title, department and start of the description)
+#   cc_id: "<id>"       adp only, the ccId from the careers link (keep quotes)
+#   feed:               kula only, the company's JSON job feed
 #
 # Not sure which ATS a company uses? Run:
 #   python -m ntj detect "Company Name" --careers-url https://example.com/careers
 
 companies:
-  # --- Implantable / invasive BCI -------------------------------------------
+
+  # --- Implantable / invasive BCI --------------------------------------------
   - name: Neuralink
     ats: greenhouse
     slug: neuralink
@@ -24,28 +29,24 @@ companies:
     focus: Invasive BCI
 
   - name: Synchron
-    ats: greenhouse
-    slug: synchron
+    ats: adp
+    slug: d290c04e-0230-4cd9-8bf0-f116bfab1405
+    cc_id: "19000101_000003"
     website: https://synchron.com/careers
     focus: Endovascular BCI
 
-  - name: Echo Neurotechnologies
-    ats: greenhouse
-    slug: echo
-    website: https://echoneurotech.com
-    focus: Invasive BCI
-
-  - name: Science Corp
-    ats: greenhouse
-    slug: science
-    website: https://science.xyz
-    focus: BCI / Neural engineering
-
   - name: Precision Neuroscience
-    ats: workable
+    ats: kula
     slug: precision-neuroscience
-    website: https://precisionneuro.io
+    feed: https://www.precisionneuro.io/api/job-listings
+    website: https://www.precisionneuro.io/careers
     focus: Minimally invasive BCI
+
+  - name: Paradromics
+    ats: jazzhr
+    slug: paradromicsinc
+    website: https://paradromics.com/careers
+    focus: Invasive BCI
 
   - name: Blackrock Neurotech
     ats: rippling
@@ -53,17 +54,160 @@ companies:
     website: https://blackrockneurotech.com/careers/
     focus: Invasive BCI
 
-  - name: Paradromics
-    ats: manual
-    website: https://paradromics.com/careers
+  - name: Science Corp
+    ats: science
+    slug: science
+    website: https://science.xyz/careers/open-positions/
+    focus: BCI / Neural engineering
+
+  - name: Axoft
+    ats: polymer
+    slug: axoft
+    website: https://axoft.us/about#careers
+    focus: Soft neural implants
+
+  - name: Echo Neurotechnologies
+    ats: greenhouse
+    slug: echo
+    website: https://echoneurotech.com
     focus: Invasive BCI
 
-  # --- Neuromodulation / neural data ------------------------------------------
+  - name: INBRAIN Neuroelectronics
+    ats: personio
+    slug: inbrain-neuroelectronics
+    website: https://inbrain-neuroelectronics.jobs.personio.com
+    focus: Graphene neural interfaces
+
+  - name: Epia Neuro
+    ats: ashby
+    slug: epianeuro
+    website: https://jobs.ashbyhq.com/epianeuro
+    focus: BCI
+
+  - name: Subsense
+    ats: lever
+    slug: subsense
+    website: https://jobs.lever.co/subsense
+    focus: Nanoparticle BCI
+
+  # --- Non-invasive / ultrasound / optical interfaces ------------------------
+  - name: Merge Labs
+    ats: ashby
+    slug: Merge Labs
+    website: https://www.merge.io/careers
+    focus: BCI
+
+  - name: Nudge
+    ats: ashby
+    slug: nudge
+    website: https://jobs.ashbyhq.com/nudge
+    focus: Ultrasound neurotech
+
+  - name: Arbor Neuroscience
+    ats: lever
+    slug: convergentresearch
+    only: Arbor Neuroscience
+    website: https://www.arborneuroscience.org
+    focus: Ultrasound neurotech
+
+  - name: CoMind
+    ats: ashby
+    slug: comind
+    website: https://www.comind.io/careers
+    focus: Optical brain monitoring
+
+  - name: Sabi
+    ats: ashby
+    slug: sabi
+    website: https://jobs.ashbyhq.com/sabi
+    focus: Wearable BCI
+
+  - name: Alljoined
+    ats: ashby
+    slug: alljoined
+    website: https://jobs.ashbyhq.com/alljoined
+    focus: EEG decoding
+
+  - name: Orbit
+    ats: ashby
+    slug: orbit
+    website: https://jobs.ashbyhq.com/orbit
+    focus: Neurotech
+
+  # --- Neuromodulation -------------------------------------------------------
   - name: Motif Neurotech
     ats: greenhouse
     slug: motifneurotech
-    website: https://motifneurotech.com
+    website: https://motifneuro.tech
     focus: Neuromodulation
+
+  - name: Ampa Health
+    ats: rippling
+    slug: ampa
+    website: https://www.ampahealth.com/careers
+    focus: TMS
+
+  - name: BlueWind Medical
+    ats: adp
+    slug: 44280642-afe4-4bbf-86ed-50fbc904a4a3
+    cc_id: "19000101_000001"
+    website: https://bluewindmedical.com/careers/
+    focus: Implantable neuromodulation
+
+  - name: Cala Health
+    ats: greenhouse
+    slug: calahealth
+    website: https://job-boards.greenhouse.io/calahealth
+    focus: Wearable neuromodulation
+
+  - name: Cognito Therapeutics
+    ats: ashby
+    slug: cognito-therapeutics
+    website: https://jobs.ashbyhq.com/cognito-therapeutics
+    focus: Sensory neuromodulation
+
+  - name: Kandu (Neurolutions)
+    ats: greenhouse
+    slug: kandu
+    website: https://kandu.com
+    focus: BCI stroke rehab
+
+  - name: Mobia Medical
+    ats: rippling
+    slug: mobiamedical
+    website: https://www.mobia.com/careers/
+    focus: Neuromodulation
+
+  - name: NeuroPace
+    ats: greenhouse
+    slug: neuropace
+    website: https://www.neuropace.com/about-neuropace/neuropace-careers/
+    focus: Responsive neurostimulation
+
+  - name: Phagenesis
+    ats: greenhouse
+    slug: phagenesisltd
+    website: https://www.phagenesis.com/careers/
+    focus: Neurostimulation
+
+  - name: Saluda Medical
+    ats: bamboohr
+    slug: saludamedical
+    website: https://saludamedical.bamboohr.com/careers
+    focus: Spinal cord stimulation
+
+  # --- Neural data, EEG, imaging and research --------------------------------
+  - name: Alto Neuroscience
+    ats: rippling
+    slug: alto-neuroscience-inc
+    website: https://altoneuroscience.com/careers/
+    focus: Brain biomarkers
+
+  - name: Artinis (NIRx, TMSi)
+    ats: personio
+    slug: nirx
+    website: https://nirx.jobs.personio.com
+    focus: fNIRS / EEG
 
   - name: Beacon Biosignals
     ats: greenhouse
@@ -71,26 +215,69 @@ companies:
     website: https://beacon.bio
     focus: Neural data / EEG
 
-  # --- To verify --------------------------------------------------------------
-  # These are guesses. Run `python -m ntj check` (it needs network access) and
-  # fix or remove any that fail.
-  - name: Kernel
+  - name: Brain Products
+    ats: personio
+    slug: brainproducts
+    website: https://www.brainproducts.com/about-us/careers/
+    focus: EEG systems
+
+  - name: Cadwell
     ats: greenhouse
-    slug: kernel
-    website: https://www.kernel.com/careers
-    focus: Non-invasive neuroimaging
-    verified: false
+    slug: cadwell
+    website: https://www.cadwell.com/careers/
+    focus: Neurodiagnostics
+
+  - name: Ceribell
+    ats: greenhouse
+    slug: ceribell
+    website: https://job-boards.greenhouse.io/ceribell
+    focus: Rapid EEG
+
+  - name: E11 Bio
+    ats: lever
+    slug: convergentresearch
+    only: E11 Bio
+    website: https://jobs.lever.co/convergentresearch
+    focus: Connectomics
+
+  - name: Interaxon (Muse)
+    ats: bamboohr
+    slug: interaxon
+    website: https://interaxon.bamboohr.com/careers
+    focus: EEG wearables
+
+  - name: Mindspan Institute
+    ats: rippling
+    slug: mindspan-institute
+    website: https://www.mindspan.org/jobs
+    focus: Neuroscience research
 
   - name: Neurable
-    ats: lever
+    ats: jazzhr
     slug: neurable
-    website: https://neurable.com/careers
+    website: https://www.neurable.com/careers
     focus: EEG wearables
-    verified: false
 
-  - name: Forest Neurotech
-    ats: ashby
-    slug: forestneurotech
-    website: https://forestneurotech.org
-    focus: Ultrasound neurotech
-    verified: false
+  - name: Neuroelectrics
+    ats: personio
+    slug: neuroelectrics
+    website: https://neuroelectrics.jobs.personio.com
+    focus: EEG / tES
+
+  - name: Piramidal
+    ats: greenhouse
+    slug: piramidalinc
+    website: https://job-boards.greenhouse.io/piramidalinc
+    focus: EEG foundation models
+
+  - name: Starfish Neuroscience
+    ats: greenhouse
+    slug: starfishneuroscience
+    website: https://job-boards.greenhouse.io/starfishneuroscience
+    focus: Neural interfaces
+
+  - name: Zander Labs
+    ats: recruitee
+    slug: zanderlabs
+    website: https://jobs.zanderlabs.com
+    focus: Passive BCI
