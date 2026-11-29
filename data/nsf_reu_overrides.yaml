@@ -1,0 +1,56 @@
+# Hand fixes for the auto-discovered NSF REU sites, applied when NSF_REU.md is
+# built. The weekly search never edits this file.
+#
+#   exclude:   award ids to leave off the page, with the reason
+#   hosts:     NSF's host name -> the name to show
+#   locations: NSF's location  -> the location to show
+#   sites:     per award id, a shorter `title` and/or the program's `website`
+
+exclude:
+  "2349694": VCU, mainly a magnetics site with some brain stimulation projects
+  "2447607": Rochester, music and media computing
+  "2348950": Wisconsin, general psychology and data science
+
+hosts:
+  Georgia Tech Research Corporation: Georgia Institute of Technology
+  Louisiana State University Health Sciences Center: LSU Health New Orleans
+  Regents of the University of Michigan - Ann Arbor: University of Michigan
+  University of California-Irvine: University of California, Irvine
+  University of Missouri-Columbia: University of Missouri
+
+locations:
+  Cold Spg Hbr, NY: Cold Spring Harbor, NY
+
+sites:
+  "2447694":
+    title: Bioinformatics and Computational Neuroscience
+    website: https://www.cshl.edu/education/undergraduate-research-program/
+  "2349686":
+    title: Psychology and Neuroscience
+    website: https://www.brooklyn.edu/psychology/undergraduate/reu/
+  "2349454":
+    title: ASL-English Bilingual Cognitive and Educational Neuroscience (CENTRE)
+    website: https://sites.google.com/gallaudet.edu/nsf-reu-edneuroscience
+  "2447695":
+    website: https://reu.neuroscience.gatech.edu/
+  "2349224":
+    title: Genomics and Neuroscience
+    website: https://www.medschool.lsuhsc.edu/mgi/reu.aspx
+  "2447707":
+    website: https://www.cns.nyu.edu/undergrad/surp/
+  "2547564":
+    title: SYNAPSE (Princeton Neuroscience Institute)
+  "2445518":
+    title: Cognition and Early Development (MSPICED)
+  "2548105":
+    title: Summer Intensive Research Experiences in Neuroscience (SIREN)
+  "2349460":
+    title: Summer Institute in Neuroscience
+  "2548462":
+    title: Neuroscience
+  "2349657":
+    title: Regulatory Science for Human-Device Interaction
+    website: https://reu.egr.uh.edu/regulatory-science/overview
+  "2446824":
+    title: The Interconnected Mind
+    website: https://mindcore.sas.upenn.edu/research-experience-for-undergraduates-in-interdisciplinary-mind-brain-studies/

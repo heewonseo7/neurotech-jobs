@@ -12,10 +12,11 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 
 ## Contents
 
-- [🎓 Internships & Co-ops](#internships) (5)
-- [🌱 New Grad & Entry-Level](#new-grad) (10)
-- [🔬 Postdoc & Academic](#postdoc) (0)
-- [💼 Experienced roles](EXPERIENCED.md) (147)
+- [Internships & Co-ops](#internships) (5)
+- [New Grad & Entry-Level](#new-grad) (10)
+- [Postdoc & Academic](#postdoc) (0)
+- [Experienced roles](EXPERIENCED.md) (147)
+- [NSF REU sites in neuroscience](NSF_REU.md)
 
 ### Legend
 
@@ -32,7 +33,7 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 <a id="internships"></a>
 
-## 🎓 Internships & Co-ops
+## Internships & Co-ops
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
@@ -44,7 +45,7 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 <a id="new-grad"></a>
 
-## 🌱 New Grad & Entry-Level
+## New Grad & Entry-Level
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
@@ -61,7 +62,7 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 <a id="postdoc"></a>
 
-## 🔬 Postdoc & Academic
+## Postdoc & Academic
 
 _Nothing open right now. Check back soon, or [add one](../../issues/new/choose)._
 

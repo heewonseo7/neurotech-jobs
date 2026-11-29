@@ -13,6 +13,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 ## Contents
 
 {{TOC}}
+- [NSF REU sites in neuroscience](NSF_REU.md)
 
 ### Legend
 

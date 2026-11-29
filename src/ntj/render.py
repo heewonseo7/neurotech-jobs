@@ -154,9 +154,9 @@ def _is_new(j: Job, today: date) -> bool:
 
 
 SECTIONS = [
-    ("internships", "🎓 Internships & Co-ops", {"Intern"}),
-    ("new-grad", "🌱 New Grad & Entry-Level", {"Entry"}),
-    ("postdoc", "🔬 Postdoc & Academic", {"Postdoc"}),
+    ("internships", "Internships & Co-ops", {"Intern"}),
+    ("new-grad", "New Grad & Entry-Level", {"Entry"}),
+    ("postdoc", "Postdoc & Academic", {"Postdoc"}),
 ]
 
 
@@ -176,7 +176,7 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
         body.append(f'<a id="{anchor}"></a>\n\n## {heading}\n\n{table(rows, today, websites)}')
 
     experienced = [j for j in open_jobs if j.level in {"Mid", "Senior"}]
-    toc.append(f"- [💼 Experienced roles](EXPERIENCED.md) ({len(experienced)})")
+    toc.append(f"- [Experienced roles](EXPERIENCED.md) ({len(experienced)})")
 
     by_track = {t: 0 for t in TRACKS}
     for j in open_jobs:
@@ -199,7 +199,7 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
     include_all = {c["name"] for c in companies if c.get("include_all")}
     shown = [j for j in visible(jobs, today, include_all) if j.level in {"Mid", "Senior"}]
     parts = [
-        "# 💼 Experienced Neurotech Roles\n",
+        "# Experienced Neurotech Roles\n",
         f"Mid-level and senior roles, grouped by track. Updated {today.isoformat()}. "
         "Internships and new grad roles are in the [README](README.md). "
         f"Only postings from the last {MAX_AGE_DAYS} days are shown.\n",

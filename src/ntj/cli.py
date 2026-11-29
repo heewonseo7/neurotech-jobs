@@ -3,6 +3,7 @@
     python -m ntj update            fetch everything, update data + README
     python -m ntj render            re-render README from data/jobs.json
     python -m ntj check             test every company's job board endpoint
+    python -m ntj reu               search NSF for neuro REU sites (forced refresh)
     python -m ntj detect "Name"     guess which ATS a company uses
     python -m ntj issue job FILE    apply a 'Submit a job' issue body
     python -m ntj issue company FILE
@@ -14,12 +15,13 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date
 from pathlib import Path
 
 import yaml
 
-from . import classify, issues, llm, render, state
+from . import classify, issues, llm, render, reu, state
 from .fetchers import ENDPOINTS, fetch_company
 from .http import FetchError, get_url, url_alive
 from .models import Job
@@ -114,6 +116,7 @@ def cmd_update(args) -> int:
 
     state.save(JOBS, merged, today)
     render.write_all(ROOT, list(merged.values()), today, companies)
+    update_reu(get if args.fixtures else nsf_get, today)
 
     active = [j for j in merged.values() if j.active]
     hidden = sum(1 for j in active if not render.is_recent(j, today))
@@ -124,6 +127,48 @@ def cmd_update(args) -> int:
     print(summary)
     write_step_summary(report, summary)
     # Exit 0 even with failed boards: the README should still update.
+    return 0
+
+
+def nsf_get(url: str):
+    # the one big NSF request regularly takes 10 seconds or more
+    return get_url(url, timeout=90)
+
+
+def update_reu(get, today: date) -> None:
+    """Weekly NSF REU search. A failure keeps the previous results."""
+    cache = ROOT / reu.CACHE_PATH
+    try:
+        data, stats = reu.refresh(cache, get, today)
+        if stats:
+            print(f"  reu: {len(data['sites'])} sites from {stats['awards']} NSF awards")
+    except Exception as e:  # NSF being down must not stop the job update
+        print(f"  ✗ NSF REU search: {e}", file=sys.stderr)
+        data = reu.load_cache(cache)
+    if data:
+        reu.write_page(ROOT, data)
+
+
+def cmd_reu(args) -> int:
+    today = date.fromisoformat(args.today) if args.today else date.today()
+    start = time.monotonic()
+    try:
+        data, stats = reu.refresh(ROOT / reu.CACHE_PATH, nsf_get, today, force=True)
+    except Exception as e:
+        print(f"NSF REU search failed, previous results kept: {e}", file=sys.stderr)
+        return 1
+    page = reu.write_page(ROOT, data)
+    sites = reu.apply_overrides(data["sites"], ROOT / reu.OVERRIDES_PATH)
+    print(f"paged through {stats['awards']} awards ({stats['pages']} pages) in "
+          f"{time.monotonic() - start:.0f}s; kept {len(data['sites'])}, "
+          f"showing {len(sites)} after hand fixes")
+    for rank in ("strong", "related"):
+        rows = [s for s in sites if s["relevance"] == rank]
+        print(f"\n{rank.upper()} ({len(rows)})")
+        for s in rows:
+            print(f"  {s['id']} {'[bci] ' if s['bci'] else ''}{s['title']} | "
+                  f"{s['host']} | {s['location']}")
+    print(f"\nwrote {page.name}")
     return 0
 
 
@@ -242,6 +287,10 @@ def main(argv=None) -> int:
     r.set_defaults(fn=cmd_render)
 
     sub.add_parser("check").set_defaults(fn=cmd_check)
+
+    n = sub.add_parser("reu")
+    n.add_argument("--today")
+    n.set_defaults(fn=cmd_reu)
 
     d = sub.add_parser("detect")
     d.add_argument("name")

@@ -178,3 +178,19 @@ def test_only_filters_shared_boards():
     rows = [{"id": i, "text": t, "hostedUrl": f"https://x/{i}"}
             for i, t in enumerate(["E11 Bio - Scientist", "Ocean Scientist"])]
     assert one("lever", {board: rows}, only="E11 Bio").title == "E11 Bio - Scientist"
+
+
+def test_jazzhr_on_saved_paradromics_pages():
+    def saved(url, text=False):
+        if url == "https://paradromicsinc.applytojob.com/apply":
+            return (FIX / "jazzhr_paradromicsinc.html").read_text()
+        return (FIX / f"jazzhr_paradromicsinc_{url.split('/')[-2]}.html").read_text()
+
+    jobs = fetch_company({"name": "Paradromics", "ats": "jazzhr",
+                          "slug": "paradromicsinc"}, saved)
+    assert [(j.title, j.location, j.posted_at) for j in jobs] == [
+        ("Controller", "Austin, TX", "2026-11-12"),
+        # some live job pages carry no JobPosting block, so no date
+        ("Embedded Software Engineer", "Austin, TX", None),
+    ]
+    assert "Controller" in jobs[0].description

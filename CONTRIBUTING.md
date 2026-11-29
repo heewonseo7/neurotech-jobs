@@ -52,6 +52,7 @@ pip install -r requirements.txt pytest
 python -m pytest                      # run tests
 PYTHONPATH=src python -m ntj check    # test every company's job board
 PYTHONPATH=src python -m ntj update   # full update, rewrites README.md
+PYTHONPATH=src python -m ntj reu      # search NSF now for neuro REU sites
 PYTHONPATH=src python -m ntj detect "Company Name" --careers-url https://...
 ```
 
@@ -67,6 +68,9 @@ Layout:
 | `src/ntj/llm.py` | Optional LLM pass for jobs the rules can't place |
 | `src/ntj/state.py` | Tracks first seen / closed dates across runs |
 | `src/ntj/render.py` | Builds README.md and EXPERIENCED.md |
+| `src/ntj/reu.py` | Weekly search for neuro-related NSF REU sites, builds NSF_REU.md |
+| `data/nsf_reu_overrides.yaml` | Hand fixes for the NSF page: exclusions, shorter names, program links |
+| `data/summer_programs.yaml` | Optional hand-kept programs; an `nsf_award: <id>` hides that site from NSF_REU.md |
 | `src/ntj/issues.py` | Turns issue-form submissions into data changes |
 
 If a role gets the wrong track or level, the fix usually goes in the rules in `classify.py`. Add a test case in `tests/test_classify.py` along with the change.

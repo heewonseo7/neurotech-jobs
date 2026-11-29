@@ -76,7 +76,7 @@ def test_issue_to_readme(repo, monkeypatch):
     assert cli.main(["update", "--fixtures", str(fixtures), "--no-llm",
                      "--today", "2026-11-28"]) == 0
     readme = (root / "README.md").read_text()
-    intern = readme.split("## 🎓")[1].split("## 🌱")[0]
+    intern = readme.split("## Internships")[1].split("## New Grad")[0]
     assert "Undergraduate Research Assistant, BCI Lab" in intern
 
     # once the deadline passes it closes

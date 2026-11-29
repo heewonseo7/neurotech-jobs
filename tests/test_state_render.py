@@ -91,13 +91,13 @@ def test_render_sections_and_flags():
 
     out = render.render_readme(jobs, today, companies, TEMPLATE)
     assert "{{" not in out
-    intern = out.split("## 🎓")[1].split("## 🌱")[0]
+    intern = out.split("## Internships")[1].split("## New Grad")[0]
     assert "🔥 [Software Engineer Intern]" in intern
     assert "**[Acme](https://acme.test)**" in intern
     assert "🔒 ~~Old Intern Role~~" in intern
     # closed rows sort to the bottom
     assert intern.index("Data Intern") < intern.index("Old Intern Role")
-    newgrad = out.split("## 🌱")[1].split("## 🔬")[0]
+    newgrad = out.split("## New Grad")[1].split("## Postdoc")[0]
     assert "🛂" in newgrad and "🔥" not in newgrad
     assert "Controller" not in out  # business roles hidden by default
     assert "Experienced roles](EXPERIENCED.md) (1)" in out
