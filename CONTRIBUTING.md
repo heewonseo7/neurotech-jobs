@@ -70,7 +70,7 @@ Layout:
 | `src/ntj/render.py` | Builds README.md and EXPERIENCED.md |
 | `src/ntj/reu.py` | Weekly search for neuro-related NSF REU sites, builds NSF_REU.md |
 | `data/nsf_reu_overrides.yaml` | Hand fixes for the NSF page: exclusions, shorter names, program links |
-| `data/summer_programs.yaml` | Optional hand-kept programs; an `nsf_award: <id>` hides that site from NSF_REU.md |
+| `data/summer_programs.yaml` | Hand-kept summer research programs shown in the README; an `nsf_award: <id>` also hides that NSF site from the auto list |
 | `src/ntj/issues.py` | Turns issue-form submissions into data changes |
 
 If a role gets the wrong track or level, the fix usually goes in the rules in `classify.py`. Add a test case in `tests/test_classify.py` along with the change.

@@ -162,14 +162,18 @@ SECTIONS = [
 
 
 def research_block(root: Path) -> tuple[str, int]:
-    """The README's research section and how many sites it lists, from the
-    saved NSF search. Empty if there has been no successful search yet."""
+    """The README's research section and how many programs it lists.
+
+    Includes hand-kept summer programs and the saved NSF REU search. Empty if
+    neither has anything to show yet.
+    """
+    curated = reu.load_curated(root / reu.CURATED_PATH)
     data = reu.load_cache(root / reu.CACHE_PATH)
-    if not data:
+    sites = reu.listed_sites(root, data) if data else []
+    if not curated and not sites:
         return "", 0
-    sites = reu.listed_sites(root, data)
-    section = reu.render_section(data, sites, "Research Opportunities (NSF REU)")
-    return f'<a id="research"></a>\n\n{section}', len(sites)
+    section = reu.render_research(data, sites, curated)
+    return f'<a id="research"></a>\n\n{section}', len(curated) + len(sites)
 
 
 def render_readme(jobs: list[Job], today: date, companies: list[dict],
@@ -191,7 +195,7 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
     toc.append(f"- [Experienced roles](EXPERIENCED.md) ({len(experienced)})")
     section, n_sites = research
     if section:
-        toc.append(f"- [Research Opportunities (NSF REU)](#research) ({n_sites})")
+        toc.append(f"- [Research Opportunities](#research) ({n_sites})")
 
     by_track = {t: 0 for t in TRACKS}
     for j in open_jobs:

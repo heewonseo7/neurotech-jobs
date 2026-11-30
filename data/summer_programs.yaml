@@ -1,0 +1,8 @@
+# Hand-kept summer research programs shown in the README research section.
+# Set nsf_award to hide that auto-discovered NSF REU site (avoids duplicates).
+programs:
+  - title: Summer Research Training Program (SRTP)
+    host: University of California, San Francisco
+    location: San Francisco, CA
+    website: https://graduate.ucsf.edu/academics/srtp
+    deadline: 2027-02-01

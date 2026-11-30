@@ -153,5 +153,32 @@ def test_readme_includes_research_sites(tmp_path):
         json.dumps({"updated": "2026-11-28", "sites": [site]}))
     render.write_all(tmp_path, [], today, [])
     out = (tmp_path / "README.md").read_text()
-    assert "[Research Opportunities (NSF REU)](#research) (1)" in out
-    assert "## Research Opportunities (NSF REU)" in out and "[Neural Science](https://x/1)" in out
+    assert "[Research Opportunities](#research) (1)" in out
+    assert "## Research Opportunities" in out and "[Neural Science](https://x/1)" in out
+    assert "### Summer programs" not in out
+
+
+def test_readme_includes_curated_summer_programs(tmp_path):
+    (tmp_path / "templates").mkdir()
+    (tmp_path / "templates" / "README.template.md").write_text(TEMPLATE)
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "summer_programs.yaml").write_text(
+        "programs:\n"
+        "  - title: Summer Research Training Program (SRTP)\n"
+        "    host: University of California, San Francisco\n"
+        "    location: San Francisco, CA\n"
+        "    website: https://graduate.ucsf.edu/academics/srtp\n"
+        "    deadline: 2027-02-01\n"
+    )
+    site = {"id": "1", "title": "Neural Science", "host": "Test U", "location": "Boston, MA",
+            "start": "2025-01-01", "end": "2028-01-01", "website": "",
+            "award_url": "https://x/1", "relevance": "strong", "bci": False}
+    (tmp_path / "data" / "nsf_reu_sites.json").write_text(
+        json.dumps({"updated": "2026-11-28", "sites": [site]}))
+    render.write_all(tmp_path, [], date(2026, 11, 28), [])
+    out = (tmp_path / "README.md").read_text()
+    assert "[Research Opportunities](#research) (2)" in out
+    assert "### Summer programs" in out
+    assert "[Summer Research Training Program (SRTP)](https://graduate.ucsf.edu/academics/srtp)" in out
+    assert "Feb 1, 2027" in out
+    assert "### NSF REU Sites" in out and "[Neural Science](https://x/1)" in out

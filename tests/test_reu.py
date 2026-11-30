@@ -234,3 +234,35 @@ def test_overrides_fix_names_add_links_and_exclude(tmp_path):
 def test_no_overrides_file_changes_nothing(tmp_path):
     sites = reu.filter_sites([STRONG])
     assert reu.apply_overrides(sites, tmp_path / "missing.yaml") == sites
+
+
+def test_load_and_render_curated_programs(tmp_path):
+    path = tmp_path / "summer_programs.yaml"
+    path.write_text(
+        "programs:\n"
+        "  - title: Summer Research Training Program (SRTP)\n"
+        "    host: University of California, San Francisco\n"
+        "    location: San Francisco, CA\n"
+        "    website: https://graduate.ucsf.edu/academics/srtp\n"
+        "    deadline: 2027-02-01\n"
+        "  - name: Missing website is skipped\n"
+    )
+    curated = reu.load_curated(path)
+    assert curated == [{
+        "title": "Summer Research Training Program (SRTP)",
+        "host": "University of California, San Francisco",
+        "location": "San Francisco, CA",
+        "website": "https://graduate.ucsf.edu/academics/srtp",
+        "deadline": "2027-02-01",
+    }]
+    text = reu.render_research(
+        {"updated": "2026-11-28", "sites": reu.filter_sites([STRONG])},
+        reu.filter_sites([STRONG]),
+        curated,
+    )
+    assert "## Research Opportunities" in text
+    assert "### Summer programs" in text
+    assert "[Summer Research Training Program (SRTP)](https://graduate.ucsf.edu/academics/srtp)" in text
+    assert "Feb 1, 2027" in text
+    assert "### NSF REU Sites" in text and "🧠 [Neural Engineering" in text
+    assert reu.load_curated(tmp_path / "missing.yaml") == []

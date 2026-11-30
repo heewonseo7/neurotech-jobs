@@ -260,6 +260,49 @@ def curated_ids(path: Path) -> set[str]:
     return found
 
 
+def load_curated(path: Path) -> list[dict]:
+    """Hand-kept programs from summer_programs.yaml (empty if missing)."""
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text()) or {}
+    out = []
+    for p in data.get("programs") or []:
+        if not isinstance(p, dict):
+            continue
+        title = str(p.get("title") or p.get("name") or "").strip()
+        website = str(p.get("website") or "").strip()
+        if not title or not website:
+            continue
+        out.append({
+            "title": title,
+            "host": str(p.get("host") or "").strip(),
+            "location": str(p.get("location") or "").strip(),
+            "website": website,
+            "deadline": str(p.get("deadline") or "").strip(),
+        })
+    return out
+
+
+def _format_deadline(iso: str) -> str:
+    try:
+        d = date.fromisoformat(iso)
+    except ValueError:
+        return iso
+    return f"{d.strftime('%b')} {d.day}, {d.year}"
+
+
+def _curated_table(programs: list[dict]) -> str:
+    lines = ["| Program | Host | Deadline |", "| --- | --- | --- |"]
+    for p in programs:
+        name = _cell(p["title"]).replace("[", "\\[").replace("]", "\\]")
+        host = _cell(p["host"]) or "—"
+        if p["location"]:
+            host += f"<br><sub>{_cell(p['location'])}</sub>"
+        deadline = _format_deadline(p["deadline"]) if p["deadline"] else "—"
+        lines.append(f"| [{name}]({_link(p['website'])}) | {host} | {deadline} |")
+    return "\n".join(lines) + "\n"
+
+
 def apply_overrides(sites: list[dict], path: Path) -> list[dict]:
     """The sites with the hand fixes in the overrides file applied.
 
@@ -331,6 +374,38 @@ def render_section(data: dict, sites: list[dict],
     for rank, heading in (("strong", "Strong match"), ("related", "Related")):
         rows = [s for s in sites if s["relevance"] == rank]
         parts.append(f"### {heading}\n\n{_table(rows)}")
+    return "\n".join(parts)
+
+
+def render_research(data: dict | None, sites: list[dict],
+                    curated: list[dict]) -> str:
+    """Full README research section: curated programs plus NSF REU sites."""
+    parts = ["## Research Opportunities\n"]
+    if curated:
+        parts.append("### Summer programs\n")
+        parts.append(
+            "Hand-picked undergraduate research programs in neuroscience and "
+            "related biomedical fields. Check each site for eligibility and "
+            "deadlines.\n"
+        )
+        parts.append(_curated_table(curated))
+    if data is not None and sites:
+        heading = "### NSF REU Sites\n" if curated else ""
+        intro = (
+            "Found automatically by searching the NSF Award Search API for active "
+            "\"REU Site\" awards and keeping those about neuroscience, neuroengineering "
+            f"or brain-computer interfaces. Last searched {data['updated']}. Most NSF "
+            "REUs require U.S. citizenship or permanent residency. The years show when "
+            "an award is funded, **not** application deadlines, so check each site. "
+            "🧠 marks sites that mention BCIs or neurotechnology.\n"
+        )
+        if heading:
+            parts.append(heading)
+        parts.append(intro)
+        for rank, label in (("strong", "Strong match"), ("related", "Related")):
+            rows = [s for s in sites if s["relevance"] == rank]
+            level = "####" if curated else "###"
+            parts.append(f"{level} {label}\n\n{_table(rows)}")
     return "\n".join(parts)
 
 
