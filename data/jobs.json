@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "count_open": 529,
  "jobs": [
   {
@@ -16,7 +16,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9ecf0a8cd930"
@@ -35,7 +35,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b7dd50e871a9"
@@ -54,7 +54,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "aed1ca692506"
@@ -73,7 +73,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "973dcf5a5fe2"
@@ -92,7 +92,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1197ff5282e7"
@@ -111,7 +111,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "950fce2bebba"
@@ -130,7 +130,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "aed2c2e18b08"
@@ -151,7 +151,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "18498cd88009"
@@ -170,7 +170,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9ddbe3b05842"
@@ -189,7 +189,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ca9718049536"
@@ -208,7 +208,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "66a53cb2a709"
@@ -229,7 +229,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "edc294e2cee6"
@@ -248,7 +248,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "09941a4ab7ea"
@@ -267,7 +267,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d212f70cb3e4"
@@ -286,7 +286,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7ed039cfdcb4"
@@ -305,7 +305,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "47ced9ebf387"
@@ -324,7 +324,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d4d75bf0288d"
@@ -345,7 +345,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "227e9cc5d29f"
@@ -364,7 +364,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "57a94ffe2b48"
@@ -383,7 +383,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "05d14e707dd9"
@@ -404,7 +404,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c3961848f028"
@@ -425,7 +425,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9bd648d3642c"
@@ -444,7 +444,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fde293bed165"
@@ -465,7 +465,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1581c5873ab8"
@@ -484,7 +484,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7fc34d4993c7"
@@ -503,7 +503,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "22e6736cd284"
@@ -522,7 +522,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3fc6db8c0ffc"
@@ -541,7 +541,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2900a0a35041"
@@ -560,7 +560,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d8c860b890da"
@@ -579,7 +579,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "93b2df6837db"
@@ -598,7 +598,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "72e9134a735a"
@@ -619,7 +619,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0ab1520bb7c0"
@@ -638,7 +638,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8711390acf4f"
@@ -657,7 +657,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "230a37f291e5"
@@ -676,7 +676,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "947cdfec5a48"
@@ -697,7 +697,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cd9d90d3ea0f"
@@ -716,7 +716,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "99a752a9cdbf"
@@ -735,7 +735,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a40d299b0810"
@@ -756,7 +756,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "247ba54c7f09"
@@ -775,7 +775,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "809bad8c8879"
@@ -794,7 +794,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4b3725795622"
@@ -813,7 +813,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4c0da3ef9d12"
@@ -832,7 +832,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "79f8800f6078"
@@ -851,7 +851,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b5dc26c5f031"
@@ -872,7 +872,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8617202e93e8"
@@ -893,7 +893,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "dea5ff1e172a"
@@ -914,7 +914,7 @@
     "remote"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "766dc599cc7d"
@@ -956,7 +956,7 @@
     "remote"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "f0712a503a7b"
@@ -977,7 +977,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "21083ad2ba6b"
@@ -998,7 +998,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3ab3b7e53bed"
@@ -1017,7 +1017,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "845d068ed2f6"
@@ -1038,7 +1038,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9e1bca7e9044"
@@ -1057,7 +1057,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "141f68d41277"
@@ -1078,7 +1078,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5e792d3b271e"
@@ -1099,7 +1099,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e6d01b1c33d0"
@@ -1120,7 +1120,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6a62b6ba8b9d"
@@ -1141,7 +1141,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "db5b5c0d5a3f"
@@ -1162,7 +1162,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3a213d6cc7be"
@@ -1204,7 +1204,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0c54db65e6ca"
@@ -1288,7 +1288,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bffbef137553"
@@ -1330,7 +1330,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c72b7e96e7f8"
@@ -1349,7 +1349,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "575fde674f53"
@@ -1368,7 +1368,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7f56a38d35ce"
@@ -1387,7 +1387,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "86767c12a22d"
@@ -1406,7 +1406,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "a17584522f5d"
@@ -1425,7 +1425,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5f9dfc9f5c93"
@@ -1444,7 +1444,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9aa32e5ab1b0"
@@ -1463,7 +1463,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c2415edcfeb2"
@@ -1501,7 +1501,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5033acb09887"
@@ -1522,7 +1522,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cfff712deb62"
@@ -1543,7 +1543,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ba6ac257b86c"
@@ -1562,7 +1562,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0abbf4e8c946"
@@ -1602,7 +1602,7 @@
     "remote"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "3ffac3c88fbd"
@@ -1623,7 +1623,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5cec107c2079"
@@ -1642,7 +1642,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ebd283737f65"
@@ -1661,7 +1661,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d70fcb9cc28b"
@@ -1680,7 +1680,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1123d48de3ae"
@@ -1699,7 +1699,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "14e828126b9c"
@@ -1718,7 +1718,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2c49d057238d"
@@ -1737,7 +1737,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "d6753068f158"
@@ -1756,7 +1756,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f230cb03590c"
@@ -1775,7 +1775,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8d4bfed7fa00"
@@ -1794,7 +1794,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cae54133a299"
@@ -1813,7 +1813,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b9382f7d03dc"
@@ -1834,7 +1834,7 @@
     "us_citizen"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0c7dab57f2ff"
@@ -1874,7 +1874,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e2459cdd0b95"
@@ -1893,7 +1893,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "40eeb40d2daf"
@@ -1912,7 +1912,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c4402dc2421d"
@@ -1931,7 +1931,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1653ee4980fe"
@@ -1969,7 +1969,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d508dbfd4be6"
@@ -1988,7 +1988,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2f021cfeefdd"
@@ -2007,7 +2007,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cbe702f6358e"
@@ -2026,7 +2026,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "721fdd109123"
@@ -2047,7 +2047,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "214dcba30997"
@@ -2068,7 +2068,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c29aa668d586"
@@ -2087,7 +2087,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2f0d3b6fa316"
@@ -2125,7 +2125,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "209a2fea661e"
@@ -2144,7 +2144,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "e7ad46d7c00d"
@@ -2163,7 +2163,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e72f67b22739"
@@ -2182,7 +2182,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a5ab2fca4d2c"
@@ -2201,7 +2201,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6be4c809a6b2"
@@ -2220,7 +2220,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4baf053c824d"
@@ -2239,7 +2239,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fa891b85da1f"
@@ -2258,7 +2258,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fd152986e725"
@@ -2277,7 +2277,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "81a66e1b88a1"
@@ -2334,7 +2334,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f1c9ff11e51f"
@@ -2353,7 +2353,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "1dfec2bdfd1a"
@@ -2372,7 +2372,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d49c1e27af49"
@@ -2391,7 +2391,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7523b79136f5"
@@ -2410,7 +2410,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "903eb2d2dd9e"
@@ -2431,7 +2431,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a02255c7a73f"
@@ -2450,7 +2450,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2d2bb8ecce10"
@@ -2471,7 +2471,7 @@
     "phd"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f7b2fbc58313"
@@ -2490,7 +2490,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f017269c3fb5"
@@ -2509,7 +2509,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c50dfe904e0a"
@@ -2528,7 +2528,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6614ef57662c"
@@ -2547,7 +2547,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "76ab97253e24"
@@ -2568,7 +2568,7 @@
     "remote"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "5199d8a59a17"
@@ -2587,7 +2587,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "efbef25ca3a6"
@@ -2606,7 +2606,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6121a2e206ed"
@@ -2625,7 +2625,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a0f98f3ea17e"
@@ -2644,7 +2644,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "454c9290fb62"
@@ -2663,7 +2663,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "634d741d8bc7"
@@ -2682,7 +2682,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "991109993407"
@@ -2701,7 +2701,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3c43effacee7"
@@ -2720,7 +2720,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7c82f7ce7500"
@@ -2739,7 +2739,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e27fc48dcc73"
@@ -2758,7 +2758,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1d3cac37c0c4"
@@ -2777,7 +2777,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7a3d23b86c04"
@@ -2796,7 +2796,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9858f444ff13"
@@ -2817,7 +2817,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ec36fb133dff"
@@ -2838,7 +2838,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "30cca9da6a04"
@@ -2859,7 +2859,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "69062853680b"
@@ -2880,7 +2880,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0f0d6d6a67a8"
@@ -2922,7 +2922,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "98370ce31f87"
@@ -2943,7 +2943,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "629991693857"
@@ -2964,7 +2964,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "dad6a55bae78"
@@ -2985,7 +2985,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a624dcba5a34"
@@ -3006,7 +3006,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9ff2a1fe3937"
@@ -3027,7 +3027,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "00f9806b8f6d"
@@ -3048,7 +3048,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6c84280b1255"
@@ -3069,7 +3069,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b475b869ce38"
@@ -3090,7 +3090,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1b55ab5dda38"
@@ -3111,7 +3111,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "877e598bb4f8"
@@ -3132,7 +3132,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1f47bda105d7"
@@ -3195,7 +3195,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8d90a4d8e4fe"
@@ -3216,7 +3216,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "21c4d7eda67e"
@@ -3237,7 +3237,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4716f0e2cc1c"
@@ -3258,7 +3258,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b133b38cf66f"
@@ -3277,7 +3277,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bc17eba31b5e"
@@ -3296,7 +3296,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a7872383093b"
@@ -3315,7 +3315,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ed3859887b02"
@@ -3334,7 +3334,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d4b26f2f8345"
@@ -3353,7 +3353,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f9c30582d5e9"
@@ -3372,7 +3372,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "94cd8be51cb1"
@@ -3393,7 +3393,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8552f8e41427"
@@ -3412,7 +3412,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "47e626944fd7"
@@ -3431,7 +3431,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "94de4540f2c4"
@@ -3450,7 +3450,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "307b560bc2ed"
@@ -3469,7 +3469,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3c92228c014f"
@@ -3488,7 +3488,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ea0ebcf2ca5b"
@@ -3507,7 +3507,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "18fe27989c10"
@@ -3526,7 +3526,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "72c6f04cb1d4"
@@ -3545,7 +3545,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "715c2d7027c5"
@@ -3564,7 +3564,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "183ce836eb89"
@@ -3583,7 +3583,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "6ca22fecfdc8"
@@ -3602,7 +3602,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "0fd8859f0dd4"
@@ -3621,7 +3621,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2249ed80d734"
@@ -3640,7 +3640,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0f602f23fef9"
@@ -3659,7 +3659,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c88be1024949"
@@ -3680,7 +3680,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7d5363bf0053"
@@ -3699,7 +3699,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "c06fa802e5e9"
@@ -3718,7 +3718,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8d8eaddf5183"
@@ -3737,7 +3737,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c2e81e0a91d0"
@@ -3756,7 +3756,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fedebd3885cc"
@@ -3775,7 +3775,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a9d6fc8e77d7"
@@ -3794,7 +3794,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bf7711548a6f"
@@ -3813,7 +3813,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5baa48b751e4"
@@ -3832,7 +3832,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8b7394355f6b"
@@ -3851,7 +3851,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "622a6a36224b"
@@ -3870,7 +3870,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "b28ce7fc39b2"
@@ -3889,7 +3889,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "db4996be2b44"
@@ -3927,7 +3927,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "752ed14013b7"
@@ -3946,7 +3946,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d7179c370bca"
@@ -3965,7 +3965,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "77ee7f0af446"
@@ -3984,7 +3984,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "544ef2931958"
@@ -4003,7 +4003,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b390095dba3c"
@@ -4022,7 +4022,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "6afc5f006ffc"
@@ -4041,7 +4041,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "40df6f99e786"
@@ -4060,7 +4060,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e5978ff370c1"
@@ -4079,7 +4079,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ef21b289d74c"
@@ -4098,7 +4098,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "d8876d3a37f5"
@@ -4117,7 +4117,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "f905ac2d6891"
@@ -4136,7 +4136,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "1e1bdac8b11e"
@@ -4155,7 +4155,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "5f1d30fe3c86"
@@ -4174,7 +4174,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "93263629c282"
@@ -4193,7 +4193,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2a4972474dea"
@@ -4214,7 +4214,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b555be08c32c"
@@ -4233,7 +4233,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "22b1e3df18b3"
@@ -4252,7 +4252,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "99667f8a7798"
@@ -4271,7 +4271,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "006bc6e2a084"
@@ -4311,7 +4311,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ce5f95babf15"
@@ -4353,7 +4353,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "70afa4c756ff"
@@ -4374,7 +4374,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "de0c666e76d0"
@@ -4393,7 +4393,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6dfb03f4be87"
@@ -4431,7 +4431,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cf611f7d9da4"
@@ -4452,7 +4452,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fc29987fbc3c"
@@ -4471,7 +4471,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a36fbdb411af"
@@ -4490,7 +4490,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "926beb15563f"
@@ -4509,7 +4509,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "368a9a93a153"
@@ -4528,7 +4528,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a00bfde8d6ff"
@@ -4547,7 +4547,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6b9f89ec25cc"
@@ -4585,7 +4585,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9101d38bc3a8"
@@ -4604,7 +4604,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e32f34bc8fee"
@@ -4642,7 +4642,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "06a7153713e9"
@@ -4661,7 +4661,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "293e51b87ede"
@@ -4682,7 +4682,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ecd8971e977b"
@@ -4703,7 +4703,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "61b0ead6ad71"
@@ -4724,7 +4724,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9eebad8cfff0"
@@ -4745,7 +4745,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0a076b37e5b0"
@@ -4766,7 +4766,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1d8f36790e64"
@@ -4787,7 +4787,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9ba6af71e766"
@@ -4808,7 +4808,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ee18931cc0a0"
@@ -4827,7 +4827,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "eb2d2008c38c"
@@ -4846,7 +4846,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "861e0345d290"
@@ -4867,7 +4867,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f4d0fb0ac8ab"
@@ -4888,7 +4888,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "756f8814b2f1"
@@ -4909,7 +4909,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c676d380ce4f"
@@ -4930,7 +4930,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "64b6f9dcd6ec"
@@ -4972,7 +4972,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d255b4714ea9"
@@ -4993,7 +4993,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a92a3b4710b6"
@@ -5014,7 +5014,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "adfce93b460e"
@@ -5035,7 +5035,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b4888b8e2814"
@@ -5056,7 +5056,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a96495b341b3"
@@ -5077,7 +5077,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5ad825bea6a5"
@@ -5098,7 +5098,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cc4b06760c72"
@@ -5119,7 +5119,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3d7cc50019b7"
@@ -5138,7 +5138,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5d2b313ee735"
@@ -5157,7 +5157,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b60b48bc008e"
@@ -5176,7 +5176,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7afa3fb6e10f"
@@ -5195,7 +5195,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "50bc0d97d1ec"
@@ -5214,7 +5214,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "221aa2119322"
@@ -5233,7 +5233,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "df80e34897e6"
@@ -5252,7 +5252,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7d9db0d501e8"
@@ -5271,7 +5271,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "97542f69f485"
@@ -5290,7 +5290,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "da138b314bf5"
@@ -5309,7 +5309,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "de2db6bcdef4"
@@ -5328,7 +5328,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f9f9fccef827"
@@ -5347,7 +5347,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d1df7be56bd6"
@@ -5366,7 +5366,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cc8938dde717"
@@ -5385,7 +5385,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ead198236c74"
@@ -5404,7 +5404,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1046b0015c1d"
@@ -5423,7 +5423,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "66f7bf295e0a"
@@ -5442,7 +5442,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "572fe6f693eb"
@@ -5461,7 +5461,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f4cac32ac672"
@@ -5480,7 +5480,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5d90a6e7b86f"
@@ -5499,7 +5499,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "dc492a6515af"
@@ -5518,7 +5518,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6891e588fe04"
@@ -5537,7 +5537,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "48d0d0b50bf7"
@@ -5556,7 +5556,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3e50e6122c73"
@@ -5575,7 +5575,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5c4484fca791"
@@ -5594,7 +5594,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5465f9bb36c1"
@@ -5613,7 +5613,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "54d717336126"
@@ -5632,7 +5632,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "32565e668391"
@@ -5651,7 +5651,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "984b66e9ddac"
@@ -5670,7 +5670,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0d126b823c94"
@@ -5689,7 +5689,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "756798db9ac5"
@@ -5708,7 +5708,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "2aae7a817bf1"
@@ -5727,7 +5727,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "56a17595b0d7"
@@ -5746,7 +5746,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1a6dac84ff1f"
@@ -5765,7 +5765,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0e3bebcc18cd"
@@ -5784,7 +5784,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "17274535c859"
@@ -5803,7 +5803,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b7bf827d8515"
@@ -5822,7 +5822,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a50cdc21f8eb"
@@ -5841,7 +5841,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a20507c38a67"
@@ -5860,7 +5860,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e78972d44313"
@@ -5879,7 +5879,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0d98559b7c5b"
@@ -5898,7 +5898,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6fdc568567d1"
@@ -5917,7 +5917,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c0b56208aa71"
@@ -5936,7 +5936,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f316b81f7011"
@@ -5955,7 +5955,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "27c71a664604"
@@ -5974,7 +5974,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "516115c45673"
@@ -5993,7 +5993,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bab577654779"
@@ -6012,7 +6012,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "431fa21c7894"
@@ -6031,7 +6031,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bb0976eadca1"
@@ -6050,7 +6050,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1c83d16fa3ba"
@@ -6069,7 +6069,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9392a5462bee"
@@ -6088,7 +6088,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "beaced45af48"
@@ -6107,7 +6107,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a33514897641"
@@ -6126,7 +6126,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ba2a9d15c283"
@@ -6145,7 +6145,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b33fbc6f7868"
@@ -6166,7 +6166,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "96c7be9e6b01"
@@ -6185,7 +6185,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f69fce114801"
@@ -6204,7 +6204,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6bc06a4701d8"
@@ -6223,7 +6223,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1b4c989c5730"
@@ -6242,7 +6242,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "098e406fbc47"
@@ -6261,7 +6261,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "867b62411749"
@@ -6280,7 +6280,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "fc84b66b19e4"
@@ -6299,7 +6299,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "538953556e0e"
@@ -6318,7 +6318,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3dfaaa12838b"
@@ -6337,7 +6337,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bc8e91baec5b"
@@ -6394,7 +6394,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "69753ad86547"
@@ -6413,7 +6413,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9eeae71bde51"
@@ -6432,7 +6432,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ae8b471cc28f"
@@ -6451,7 +6451,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "229f9ddad99b"
@@ -6491,7 +6491,7 @@
     "remote"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5e5c24f74cfa"
@@ -6510,7 +6510,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "202f8d9ba6f1"
@@ -6548,7 +6548,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "03bf8f70d71a"
@@ -6567,7 +6567,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "32ec4767a1d4"
@@ -6586,7 +6586,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9d8aedf8e693"
@@ -6605,7 +6605,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4a760a23425f"
@@ -6624,7 +6624,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "286d768c7da7"
@@ -6643,7 +6643,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b68d93ed1ab6"
@@ -6662,7 +6662,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a270ae77a288"
@@ -6681,7 +6681,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d724afc354f4"
@@ -6700,7 +6700,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9ef96c8e6988"
@@ -6719,7 +6719,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "56d7bf205693"
@@ -6738,7 +6738,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "02b218884160"
@@ -6757,7 +6757,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6f1abc76fd1a"
@@ -6776,7 +6776,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "07282161563e"
@@ -6795,7 +6795,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9af268665176"
@@ -6814,7 +6814,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a5d3a33f9dce"
@@ -6833,7 +6833,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1be858eecf6f"
@@ -6871,7 +6871,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "126295b5332a"
@@ -6890,7 +6890,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9542436b4d97"
@@ -6909,7 +6909,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "e7ea87fed575"
@@ -6928,7 +6928,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d9a99514393c"
@@ -6947,7 +6947,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d9af2e6b2768"
@@ -6985,7 +6985,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "89d35c0e3468"
@@ -7004,7 +7004,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b1b529e45c9c"
@@ -7023,7 +7023,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "85b1d3d16051"
@@ -7042,7 +7042,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ff18aceb8a39"
@@ -7061,7 +7061,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "7e3a2f3947f9"
@@ -7080,7 +7080,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2cea892cf220"
@@ -7099,7 +7099,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e950132b42db"
@@ -7118,7 +7118,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "32c3b938a112"
@@ -7137,7 +7137,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f0d444da7071"
@@ -7156,7 +7156,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3264544c3cd9"
@@ -7175,7 +7175,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "73f52691b8d9"
@@ -7194,7 +7194,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7fc7027d7c20"
@@ -7213,7 +7213,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "11781c3005e7"
@@ -7232,7 +7232,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "323677206422"
@@ -7251,7 +7251,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2c3086226192"
@@ -7270,7 +7270,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0fadaccb1b39"
@@ -7289,7 +7289,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "55ad297d9f52"
@@ -7308,7 +7308,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "411602180789"
@@ -7327,7 +7327,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "299d66641fb8"
@@ -7346,7 +7346,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0786120c05cf"
@@ -7365,7 +7365,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8a977b2fff09"
@@ -7384,7 +7384,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b21f575e5ae8"
@@ -7403,7 +7403,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3b1d0fb22888"
@@ -7422,7 +7422,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0eab4ce4c34d"
@@ -7441,7 +7441,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a16d78230d1b"
@@ -7460,7 +7460,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6d3a1f53d1e9"
@@ -7479,7 +7479,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6176ce8e5e3c"
@@ -7498,7 +7498,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "de3fe6b1b5e8"
@@ -7517,7 +7517,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cb48c02e081c"
@@ -7536,7 +7536,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9fdbe824e125"
@@ -7555,7 +7555,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f126c30d4358"
@@ -7574,7 +7574,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f10b13560594"
@@ -7612,7 +7612,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "be93a6582029"
@@ -7631,7 +7631,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "11673de038c6"
@@ -7650,7 +7650,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fb4a56a7217a"
@@ -7669,7 +7669,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0d540bb1aa4c"
@@ -7688,7 +7688,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "347060c83ffa"
@@ -7707,7 +7707,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5da32ee41d59"
@@ -7726,7 +7726,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "365ddae9b2d1"
@@ -7745,7 +7745,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3588c3e4ed83"
@@ -7764,7 +7764,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "eddf935a2813"
@@ -7783,7 +7783,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7ec07c27a97b"
@@ -7802,7 +7802,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7a8d7bc6416f"
@@ -7821,7 +7821,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "999f25bfe9b8"
@@ -7840,7 +7840,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bb36c26c6fde"
@@ -7859,7 +7859,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "95c48dc947fe"
@@ -7878,7 +7878,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "054504b844df"
@@ -7897,7 +7897,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5d1d885e6bf2"
@@ -7916,7 +7916,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1846396ce414"
@@ -7935,7 +7935,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c2bcd02bf9a4"
@@ -7954,7 +7954,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "05f7193eac80"
@@ -7973,7 +7973,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1645125b35fc"
@@ -7992,7 +7992,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1654c2d37e50"
@@ -8011,7 +8011,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b204182e28ca"
@@ -8032,7 +8032,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "56a7ad0fb001"
@@ -8053,7 +8053,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1f5ead0038be"
@@ -8072,7 +8072,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e1bf9a1c505e"
@@ -8091,7 +8091,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a3d2650c8cc3"
@@ -8110,7 +8110,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "08041be3e13d"
@@ -8129,7 +8129,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "df3c083da1c2"
@@ -8148,7 +8148,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "89a9eec6471a"
@@ -8167,7 +8167,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f544a1024d58"
@@ -8186,7 +8186,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "75085835b6cc"
@@ -8205,7 +8205,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "81db23252fc0"
@@ -8224,7 +8224,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "d71c520802a3"
@@ -8243,7 +8243,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e8b9356571ca"
@@ -8262,7 +8262,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b9b7fa9e4670"
@@ -8281,7 +8281,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "da26b0a9afcc"
@@ -8300,7 +8300,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f483d9278e91"
@@ -8319,7 +8319,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b149732c79ec"
@@ -8338,7 +8338,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "312b4d46937c"
@@ -8357,7 +8357,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d7ace98cfb00"
@@ -8376,7 +8376,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "060909c6768c"
@@ -8395,7 +8395,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4238ecb9371e"
@@ -8414,7 +8414,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2f1f3d57127b"
@@ -8433,7 +8433,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5f1d5a6db944"
@@ -8452,7 +8452,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5bc5cbeb9a7d"
@@ -8471,7 +8471,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8e5664ce047c"
@@ -8490,7 +8490,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c9e56e04cd04"
@@ -8528,7 +8528,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a548693ed21d"
@@ -8549,7 +8549,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4f52d2d693ce"
@@ -8568,7 +8568,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d6b5cdedcdea"
@@ -8587,7 +8587,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "05417c677403"
@@ -8606,7 +8606,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f2c29022f38a"
@@ -8625,7 +8625,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f7f25c047b93"
@@ -8644,7 +8644,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3fd093fa3800"
@@ -8663,7 +8663,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "76d85356b1a9"
@@ -8682,7 +8682,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9e77d31da94d"
@@ -8701,7 +8701,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b7d45da50c81"
@@ -8720,7 +8720,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "aa5f146219d2"
@@ -8739,7 +8739,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cbb7e3331617"
@@ -8758,7 +8758,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "82c9e9864df8"
@@ -8777,7 +8777,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "359a1ef7c37c"
@@ -8815,7 +8815,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "58e719951ba4"
@@ -8834,7 +8834,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c7da8c9ba13a"
@@ -8853,7 +8853,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "61c94bef4358"
@@ -8931,7 +8931,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "93b2a76b3810"
@@ -8950,7 +8950,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "acc0dd532620"
@@ -8969,7 +8969,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3d60403e07b5"
@@ -8988,7 +8988,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "205f70c04ada"
@@ -9007,7 +9007,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "82d65da94312"
@@ -9026,7 +9026,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a73421c85ecf"
@@ -9045,7 +9045,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5197b3162694"
@@ -9064,7 +9064,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "555a78f36100"
@@ -9083,7 +9083,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5045eb7107af"
@@ -9102,7 +9102,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ed89ae04aa18"
@@ -9121,7 +9121,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6164d9178e85"
@@ -9140,7 +9140,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c2ee988f575b"
@@ -9159,7 +9159,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2a6b04ef35a4"
@@ -9178,7 +9178,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "27138d52d977"
@@ -9197,7 +9197,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5e5c369358f4"
@@ -9216,7 +9216,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "eac967764920"
@@ -9235,7 +9235,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "dfae35fc591a"
@@ -9254,7 +9254,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3af8d5139f14"
@@ -9273,7 +9273,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "e67cc1fa7a21"
@@ -9292,7 +9292,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0c3f3bed5186"
@@ -9311,7 +9311,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b9b375092ac2"
@@ -9330,7 +9330,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "efc6d8d589d3"
@@ -9349,7 +9349,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "aea0cfc272f3"
@@ -9368,7 +9368,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "82ca2f0dc3b5"
@@ -9387,7 +9387,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "de468af0ff16"
@@ -9406,7 +9406,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d7c5dd1ad9f5"
@@ -9425,7 +9425,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "83efbbefc0b1"
@@ -9444,7 +9444,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a082b9984387"
@@ -9463,7 +9463,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "e77232bb7c7e"
@@ -9482,7 +9482,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e54844ac229e"
@@ -9501,7 +9501,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0b358fb45bc5"
@@ -9520,7 +9520,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "298352bb9c5f"
@@ -9539,7 +9539,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d41c6cb4756e"
@@ -9558,7 +9558,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "1f8bbcab7dde"
@@ -9577,7 +9577,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2e6cc6ee16f1"
@@ -9596,7 +9596,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3ac0bf4108e1"
@@ -9617,7 +9617,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4e6a964fd8c5"
@@ -9638,7 +9638,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "76972b713932"
@@ -9659,7 +9659,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "0fa1350fa391"
@@ -9680,7 +9680,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b52ae0e1e66a"
@@ -9701,7 +9701,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "71802477982c"
@@ -9722,7 +9722,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d8abf94781d9"
@@ -9743,7 +9743,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "386abd835e97"
@@ -9764,7 +9764,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fbb760aaa483"
@@ -9785,7 +9785,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7da04c81a7f9"
@@ -9804,7 +9804,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d5f4cf394931"
@@ -9823,7 +9823,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fc76271ec9bf"
@@ -9842,7 +9842,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "2376dc08a161"
@@ -9861,7 +9861,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ed2f617aa91c"
@@ -9880,7 +9880,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f7650bc49d9e"
@@ -9899,7 +9899,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "891aac13e0af"
@@ -9918,7 +9918,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "7b5cc4990d49"
@@ -9937,7 +9937,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fb3551e2a145"
@@ -9956,7 +9956,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "86d762f6c84f"
@@ -9975,7 +9975,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "865bae9d5e65"
@@ -9994,7 +9994,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a827c7554c04"
@@ -10013,7 +10013,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "cf3d9866313f"
@@ -10032,7 +10032,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3f4c4bdfa92a"
@@ -10051,7 +10051,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ae06a0fc85bc"
@@ -10070,7 +10070,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "055cdca20a7d"
@@ -10089,7 +10089,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "d788e84fa431"
@@ -10108,7 +10108,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9f4f379461bd"
@@ -10127,7 +10127,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "a60db6dcc367"
@@ -10146,7 +10146,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "acae0db780f7"
@@ -10165,7 +10165,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "31dad24dd58b"
@@ -10184,7 +10184,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "4796a016d7ab"
@@ -10203,7 +10203,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c74fb8e9357e"
@@ -10222,7 +10222,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "32da8d5eec0f"
@@ -10241,7 +10241,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5feb71ed9006"
@@ -10260,7 +10260,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f65eab12102d"
@@ -10279,7 +10279,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "caca42f5a85c"
@@ -10317,7 +10317,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "f7c701162e41"
@@ -10336,7 +10336,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "9e9c99b823a8"
@@ -10357,7 +10357,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6c057dee4cc2"
@@ -10376,7 +10376,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "f49b751ccc0a"
@@ -10395,7 +10395,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6c698378e2be"
@@ -10452,7 +10452,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "6366b913afb4"
@@ -10471,7 +10471,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "d1db8fc9f987"
@@ -10490,7 +10490,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "1b2c7c6dd40f"
@@ -10509,7 +10509,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "ddcd4cbfdc77"
@@ -10528,7 +10528,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "432e0f1dce0d"
@@ -10547,7 +10547,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "3c86f2205355"
@@ -10566,7 +10566,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": false,
    "id": "efa9f528e320"
@@ -10585,7 +10585,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b5bb4b8c6a97"
@@ -10604,7 +10604,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6c7511ea04b5"
@@ -10623,7 +10623,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "b07792255c27"
@@ -10644,7 +10644,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "32542414ba5a"
@@ -10665,7 +10665,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "c80062f95e52"
@@ -10684,7 +10684,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "59374a35532b"
@@ -10703,7 +10703,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "1870ecc7541d"
@@ -10724,7 +10724,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "494f90de077f"
@@ -10762,7 +10762,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e3e929c49597"
@@ -10781,7 +10781,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "e784ef8294fa"
@@ -10800,7 +10800,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5e764d586b38"
@@ -10819,7 +10819,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8cc49b2850b2"
@@ -10838,7 +10838,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8d326faefab9"
@@ -10857,7 +10857,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "84e9a2321f77"
@@ -10876,7 +10876,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "8b06d1cdd452"
@@ -10895,7 +10895,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "340a31a10592"
@@ -10914,7 +10914,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "fa9e5d5071d9"
@@ -10933,7 +10933,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "bc53f2bba266"
@@ -10952,7 +10952,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "67e714b56019"
@@ -10971,7 +10971,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "108bf2c75156"
@@ -10990,7 +10990,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "6131b801f1ac"
@@ -11009,7 +11009,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "closed_at": null,
    "baseline": true,
    "id": "5026dbf2d1a6"

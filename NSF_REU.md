@@ -3,7 +3,7 @@
 <!-- nsf-reu:start -->
 ## Auto-discovered NSF REU Sites
 
-Found automatically by searching the NSF Award Search API for active "REU Site" awards and keeping those about neuroscience, neuroengineering or brain-computer interfaces. Last searched 2026-11-28. Most NSF REUs require U.S. citizenship or permanent residency. The years show when an award is funded, **not** application deadlines, so check each site. 🧠 marks sites that mention BCIs or neurotechnology.
+Found automatically by searching the NSF Award Search API for active "REU Site" awards and keeping those about neuroscience, neuroengineering or brain-computer interfaces. Last searched 2026-12-06. Most NSF REUs require U.S. citizenship or permanent residency. The years show when an award is funded, **not** application deadlines, so check each site. 🧠 marks sites that mention BCIs or neurotechnology.
 
 ### Strong match
 
