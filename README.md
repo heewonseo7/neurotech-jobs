@@ -4,7 +4,7 @@ A self-updating list of internships, new grad roles, and research positions in *
 
 **170 open roles across 31 companies** · updated 2026-12-08
 
-<sub>Software 22 · ML & Data 10 · Hardware & Embedded 23 · Mechanical & Manufacturing 28 · Neuroscience & Research 20 · Clinical & Regulatory 36 · Product & Design 13 · Other 18</sub>
+<sub>Software 22 · ML & Data 10 · Hardware & Embedded 23 · Mechanical & Manufacturing 29 · Neuroscience & Research 20 · Clinical & Regulatory 36 · Product & Design 13 · Other 17</sub>
 
 Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Only postings from the last 60 days are shown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
