@@ -2,9 +2,9 @@
 
 A self-updating list of internships, new grad roles, and research positions in **brain-computer interfaces, neuromodulation, and neurotechnology**. Software, ML, hardware, neuroscience, and clinical roles, all in one place.
 
-**175 open roles across 30 companies** · updated 2026-12-06
+**170 open roles across 31 companies** · updated 2026-12-08
 
-<sub>Software 24 · ML & Data 10 · Hardware & Embedded 24 · Mechanical & Manufacturing 29 · Neuroscience & Research 21 · Clinical & Regulatory 37 · Product & Design 13 · Other 17</sub>
+<sub>Software 22 · ML & Data 10 · Hardware & Embedded 23 · Mechanical & Manufacturing 28 · Neuroscience & Research 20 · Clinical & Regulatory 36 · Product & Design 13 · Other 18</sub>
 
 Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Only postings from the last 60 days are shown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
@@ -15,7 +15,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 - [Internships & Co-ops](#internships) (5)
 - [New Grad & Entry-Level](#new-grad) (10)
 - [Postdoc & Academic](#postdoc) (0)
-- [Experienced roles](EXPERIENCED.md) (160)
+- [Experienced roles](EXPERIENCED.md) (155)
 - [Research Opportunities](#research) (15)
 
 ### Legend
@@ -37,9 +37,9 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 12d |
-| ↳ | [Histopathology Intern](https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003) | Neuroscience & Research | Austin, TX | 1mo |
-| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [ML Intern](https://careers.kula.ai/precision-neuroscience/69470) | ML & Data | New York, NY | 13d |
+| **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 14d |
+| ↳ | [Histopathology Intern](https://boards.greenhouse.io/neuralink/jobs/8020751003?gh_jid=8020751003) | Neuroscience & Research | Austin, TX | 2mo |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [ML Intern](https://careers.kula.ai/precision-neuroscience/69470) | ML & Data | New York, NY | 15d |
 | ↳ | [Firmware Engineer Intern](https://careers.kula.ai/precision-neuroscience/64326) | Hardware & Embedded | New York, NY | 1mo |
 | **[Axoft](https://axoft.us/about#careers)** | [Medical Device Engineering Intern](https://jobs.polymer.co/axoft/41739) | Other | Cambridge, MA | 1mo |
 
@@ -49,13 +49,13 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Junior Quality Engineer](https://jobs.ashbyhq.com/epianeuro/c3419190-2c51-4434-94ee-8f67c8830cb9) | Clinical & Regulatory | Alameda HQ | 10d |
-| **[Neuralink](https://neuralink.com/careers)** | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 13d |
-| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Clinical Trial Assistant](https://jobs.ashbyhq.com/cognito-therapeutics/ce2bbc89-4c4a-45c0-8ea1-bb986fdd8157) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 16d |
-| **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [Software Engineer](https://ats.rippling.com/alto-neuroscience-inc/jobs/89346d40-a16f-45e4-95dd-9a3287faab1d) | Software | Mountain View, CA | 17d |
-| **[Paradromics](https://paradromics.com/careers)** | [Preclinical Research Assistant](https://paradromicsinc.applytojob.com/apply/FCBqdEEWKS/Preclinical-Research-Assistant) | Neuroscience & Research | College Station, TX | 18d |
-| ↳ | [Quality Assurance Engineer](https://paradromicsinc.applytojob.com/apply/KHPBH2Qwr5/Quality-Assurance-Engineer) | Clinical & Regulatory | Austin, TX | 26d |
-| **[E11 Bio](https://jobs.lever.co/convergentresearch)** | [E11 Bio - Machine Learning Scientist I/II](https://jobs.lever.co/convergentresearch/2d04acd9-f54b-4cae-8751-940155884221) 🏠 | ML & Data | Alameda, CA, Open to Remote | 23d |
+| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Junior Quality Engineer](https://jobs.ashbyhq.com/epianeuro/c3419190-2c51-4434-94ee-8f67c8830cb9) | Clinical & Regulatory | Alameda HQ | 12d |
+| **[Neuralink](https://neuralink.com/careers)** | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 15d |
+| **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Clinical Trial Assistant](https://jobs.ashbyhq.com/cognito-therapeutics/ce2bbc89-4c4a-45c0-8ea1-bb986fdd8157) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 18d |
+| **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [Software Engineer](https://ats.rippling.com/alto-neuroscience-inc/jobs/89346d40-a16f-45e4-95dd-9a3287faab1d) | Software | Mountain View, CA | 19d |
+| **[Paradromics](https://paradromics.com/careers)** | [Preclinical Research Assistant](https://paradromicsinc.applytojob.com/apply/FCBqdEEWKS/Preclinical-Research-Assistant) | Neuroscience & Research | College Station, TX | 20d |
+| ↳ | [Quality Assurance Engineer](https://paradromicsinc.applytojob.com/apply/KHPBH2Qwr5/Quality-Assurance-Engineer) | Clinical & Regulatory | Austin, TX | 28d |
+| **[E11 Bio](https://jobs.lever.co/convergentresearch)** | [E11 Bio - Machine Learning Scientist I/II](https://jobs.lever.co/convergentresearch/2d04acd9-f54b-4cae-8751-940155884221) 🏠 | ML & Data | Alameda, CA, Open to Remote | 25d |
 | ↳ | [E11 Bio - Scientist I/II, Expansion Microscopy](https://jobs.lever.co/convergentresearch/3aa1cbcf-298c-4eef-92d5-f4f18a1d4a57) | Neuroscience & Research | Alameda, CA | 1mo |
 | ↳ | [E11 Bio - Scientist I/II - Advanced Imaging](https://jobs.lever.co/convergentresearch/99dfd6e0-6369-4cfb-a42a-42627767f795) | Neuroscience & Research | Alameda, CA | 1mo |
 | **[Beacon Biosignals](https://beacon.bio)** | [Sleep Scoring Technologist DC, DE, ID, LA, ND – RPSGT (PRN – Remote)](https://job-boards.greenhouse.io/beaconbiosignals/jobs/4444850009) 🏠 | Clinical & Regulatory | Remote | 1mo |
