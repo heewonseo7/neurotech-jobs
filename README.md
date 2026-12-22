@@ -2,9 +2,9 @@
 
 A self-updating list of internships, new grad roles, and research positions in **brain-computer interfaces, neuromodulation, and neurotechnology**. Software, ML, hardware, neuroscience, and clinical roles, all in one place.
 
-**164 open roles across 31 companies** · updated 2026-12-21
+**165 open roles across 31 companies** · updated 2026-12-22
 
-<sub>Software 19 · ML & Data 14 · Hardware & Embedded 15 · Mechanical & Manufacturing 30 · Neuroscience & Research 20 · Clinical & Regulatory 33 · Product & Design 14 · Other 19</sub>
+<sub>Software 19 · ML & Data 16 · Hardware & Embedded 14 · Mechanical & Manufacturing 30 · Neuroscience & Research 20 · Clinical & Regulatory 32 · Product & Design 14 · Other 20</sub>
 
 Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Only postings from the last 60 days are shown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
@@ -12,7 +12,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 
 ## Contents
 
-- [Internships & Co-ops](#internships) (4)
+- [Internships & Co-ops](#internships) (5)
 - [New Grad & Entry-Level](#new-grad) (12)
 - [Postdoc & Academic](#postdoc) (0)
 - [Experienced roles](EXPERIENCED.md) (148)
@@ -37,8 +37,9 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 27d |
-| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [ML Intern](https://careers.kula.ai/precision-neuroscience/69470) | ML & Data | New York, NY | 28d |
+| **[Echo Neurotechnologies](https://echoneurotech.com)** | 🔥 [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | ML & Data | San Francisco, CA | 1d |
+| **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 28d |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [ML Intern](https://careers.kula.ai/precision-neuroscience/69470) | ML & Data | New York, NY | 29d |
 | ↳ | [Firmware Engineer Intern](https://careers.kula.ai/precision-neuroscience/64326) | Hardware & Embedded | New York, NY | 1mo |
 | **[Axoft](https://axoft.us/about#careers)** | [Medical Device Engineering Intern](https://jobs.polymer.co/axoft/41739) | Other | Cambridge, MA | 1mo |
 
@@ -48,11 +49,11 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Echo Neurotechnologies](https://echoneurotech.com)** | 🔥 [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 0d |
-| **[Cadwell](https://www.cadwell.com/careers/)** | 🔥 [Implementation Technician I](https://job-boards.greenhouse.io/cadwell/jobs/4535281009) 🏠 | Mechanical & Manufacturing | Remote | 4d |
-| **[Neuralink](https://neuralink.com/careers)** | 🔥 [Quality Assurance Specialist](https://boards.greenhouse.io/neuralink/jobs/8235896003?gh_jid=8235896003) | Clinical & Regulatory | Austin, TX | 6d |
-| ↳ | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 28d |
-| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Junior Quality Engineer](https://jobs.ashbyhq.com/epianeuro/c3419190-2c51-4434-94ee-8f67c8830cb9) | Clinical & Regulatory | Alameda HQ | 25d |
+| **[Echo Neurotechnologies](https://echoneurotech.com)** | 🔥 [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 1d |
+| **[Cadwell](https://www.cadwell.com/careers/)** | 🔥 [Implementation Technician I](https://job-boards.greenhouse.io/cadwell/jobs/4535281009) 🏠 | Mechanical & Manufacturing | Remote | 5d |
+| **[Neuralink](https://neuralink.com/careers)** | 🔥 [Quality Assurance Specialist](https://boards.greenhouse.io/neuralink/jobs/8235896003?gh_jid=8235896003) | Clinical & Regulatory | Austin, TX | 7d |
+| ↳ | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 29d |
+| **[Epia Neuro](https://jobs.ashbyhq.com/epianeuro)** | [Junior Quality Engineer](https://jobs.ashbyhq.com/epianeuro/c3419190-2c51-4434-94ee-8f67c8830cb9) | Clinical & Regulatory | Alameda HQ | 26d |
 | **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Clinical Trial Assistant](https://jobs.ashbyhq.com/cognito-therapeutics/ce2bbc89-4c4a-45c0-8ea1-bb986fdd8157) 🏠 | Clinical & Regulatory | Cambridge, MA - Hybrid | 1mo |
 | **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [Software Engineer](https://ats.rippling.com/alto-neuroscience-inc/jobs/89346d40-a16f-45e4-95dd-9a3287faab1d) | Software | Mountain View, CA | 1mo |
 | **[Paradromics](https://paradromics.com/careers)** | [Preclinical Research Assistant](https://paradromicsinc.applytojob.com/apply/FCBqdEEWKS/Preclinical-Research-Assistant) | Neuroscience & Research | College Station, TX | 1mo |
@@ -81,7 +82,7 @@ Hand-picked undergraduate research programs in neuroscience and related biomedic
 
 ### NSF REU Sites
 
-Found automatically by searching the NSF Award Search API for active "REU Site" awards and keeping those about neuroscience, neuroengineering or brain-computer interfaces. Last searched 2026-12-14. Most NSF REUs require U.S. citizenship or permanent residency. The years show when an award is funded, **not** application deadlines, so check each site. 🧠 marks sites that mention BCIs or neurotechnology.
+Found automatically by searching the NSF Award Search API for active "REU Site" awards and keeping those about neuroscience, neuroengineering or brain-computer interfaces. Last searched 2026-12-22. Most NSF REUs require U.S. citizenship or permanent residency. The years show when an award is funded, **not** application deadlines, so check each site. 🧠 marks sites that mention BCIs or neurotechnology.
 
 #### Strong match
 
