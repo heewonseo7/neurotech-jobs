@@ -194,3 +194,15 @@ def test_jazzhr_on_saved_paradromics_pages():
         ("Embedded Software Engineer", "Austin, TX", None),
     ]
     assert "Controller" in jobs[0].description
+
+
+@pytest.mark.parametrize("ats,data", [("greenhouse", {"error": "unavailable"}),
+                                      ("lever", {"message": "rate limited"}),
+                                      ("ashby", {"jobs": None}),
+                                      ("rippling", {"error": "unavailable"})])
+def test_malformed_board_is_not_an_empty_board(ats, data):
+    from ntj.fetchers import ENDPOINTS
+    from ntj.http import FetchError
+    board = ENDPOINTS[ats].format(slug="co")
+    with pytest.raises(FetchError):
+        fetch_company({"ats": ats, "name": "Co", "slug": "co"}, fake({board: data}))

@@ -113,7 +113,7 @@ def test_pipes_escaped():
     assert "Intern \\| Neural" in out
 
 
-def test_old_and_undated_postings_are_hidden():
+def test_old_and_undated_active_postings_are_visible():
     today = date(2026, 11, 28)
     jobs = [
         mk("Edge Intern", sid="1", posted_at="2026-09-29"),    # exactly 60 days
@@ -123,8 +123,8 @@ def test_old_and_undated_postings_are_hidden():
     ]
     out = render.render_readme(jobs, today, [{"name": "Acme"}], TEMPLATE)
     assert "Edge Intern" in out and "Appeared Intern" in out
-    assert "Stale Intern" not in out and "Undated Intern" not in out
-    assert "**2 open roles" in out and "last 60 days" in out
+    assert "Stale Intern" in out and "Undated Intern" in out
+    assert "**4 open roles" in out and "older and undated" in out
 
 
 def test_missing_date_keeps_the_known_one():
@@ -148,7 +148,7 @@ def test_readme_includes_research_sites(tmp_path):
     site = {"id": "1", "title": "Neural Science", "host": "Test U", "location": "Boston, MA",
             "start": "2025-01-01", "end": "2028-01-01", "website": "",
             "award_url": "https://x/1", "relevance": "strong", "bci": False}
-    (tmp_path / "data").mkdir()
+    (tmp_path / "data").mkdir(exist_ok=True)
     (tmp_path / "data" / "nsf_reu_sites.json").write_text(
         json.dumps({"updated": "2026-11-28", "sites": [site]}))
     render.write_all(tmp_path, [], today, [])
@@ -182,3 +182,26 @@ def test_readme_includes_curated_summer_programs(tmp_path):
     assert "[Summer Research Training Program (SRTP)](https://graduate.ucsf.edu/academics/srtp)" in out
     assert "Feb 1, 2027" in out
     assert "### NSF REU Sites" in out and "[Neural Science](https://x/1)" in out
+
+
+def test_site_feed_includes_older_active_jobs_and_curated(tmp_path):
+    (tmp_path / "templates").mkdir()
+    (tmp_path / "templates/README.template.md").write_text(TEMPLATE)
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data/summer_programs.yaml").write_text(
+        "programs:\n"
+        "  - title: Summer Research\n"
+        "    host: Test University\n"
+        "    website: https://example.edu/summer\n"
+        "    cycle: 2027\n"
+        "    deadline: 2027-02-01\n"
+    )
+    old = mk("Old Intern", posted_at="2025-01-01")
+    undated = mk("Undated Intern", sid="2", baseline=True)
+    closed = mk("Closed Intern", sid="3", posted_at="2026-12-25")
+    closed.closed_at = "2026-12-26"
+    render.write_all(tmp_path, [old, undated, closed], date(2026, 12, 26), [])
+    data = json.loads((tmp_path / "data/opportunities.json").read_text())
+    assert {x["title"] for x in data["listings"]} == {
+        "Old Intern", "Undated Intern", "Summer Research"}
+    assert next(x for x in data["listings"] if x["kind"] == "program")["deadline"] == "2027-02-01"

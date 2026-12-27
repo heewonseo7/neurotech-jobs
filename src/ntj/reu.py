@@ -279,6 +279,10 @@ def load_curated(path: Path) -> list[dict]:
             "location": str(p.get("location") or "").strip(),
             "website": website,
             "deadline": str(p.get("deadline") or "").strip(),
+            "opens": str(p.get("opens") or "").strip(),
+            "cycle": str(p.get("cycle") or "").strip(),
+            "focus": str(p.get("focus") or "").strip(),
+            "verified_on": str(p.get("verified_on") or "").strip(),
         })
     return out
 
@@ -291,15 +295,45 @@ def _format_deadline(iso: str) -> str:
     return f"{d.strftime('%b')} {d.day}, {d.year}"
 
 
-def _curated_table(programs: list[dict]) -> str:
-    lines = ["| Program | Host | Deadline |", "| --- | --- | --- |"]
-    for p in programs:
+def program_status(program: dict, today: date) -> str:
+    """Never assume a recurring program is accepting applications."""
+    if program.get("cycle") and int(program["cycle"]) < today.year:
+        return "New cycle unverified"
+    if program.get("review_note"):
+        return program["review_note"]
+    deadline = program.get("deadline")
+    if deadline and deadline < today.isoformat():
+        return "Deadline passed"
+    if program.get("opens") and program["opens"] > today.isoformat():
+        return "Upcoming"
+    if deadline:
+        return "Directory deadline; check host" if program.get("source") == "directory" else "Deadline listed"
+    return "Check website"
+
+
+def program_order(program: dict, today: date) -> tuple:
+    return (program_status(program, today) in {"Deadline passed", "New cycle unverified"},
+            not bool(program.get("deadline")), program.get("deadline") or "",
+            program["host"], program["title"])
+
+
+def load_directories(path: Path) -> list[dict]:
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text()) or {}
+    return [{"title": str(p["title"]), "website": str(p["website"])}
+            for p in data.get("directories", [])]
+
+
+def _curated_table(programs: list[dict], today: date) -> str:
+    lines = ["| Program | Host | Deadline | Status |", "| --- | --- | --- | --- |"]
+    for p in sorted(programs, key=lambda p: program_order(p, today)):
         name = _cell(p["title"]).replace("[", "\\[").replace("]", "\\]")
         host = _cell(p["host"]) or "—"
         if p["location"]:
             host += f"<br><sub>{_cell(p['location'])}</sub>"
         deadline = _format_deadline(p["deadline"]) if p["deadline"] else "—"
-        lines.append(f"| [{name}]({_link(p['website'])}) | {host} | {deadline} |")
+        lines.append(f"| [{name}]({_link(p['website'])}) | {host} | {deadline} | {program_status(p, today)} |")
     return "\n".join(lines) + "\n"
 
 
@@ -378,17 +412,23 @@ def render_section(data: dict, sites: list[dict],
 
 
 def render_research(data: dict | None, sites: list[dict],
-                    curated: list[dict]) -> str:
+                    curated: list[dict], today: date | None = None,
+                    directories: list[dict] | None = None) -> str:
     """Full README research section: curated programs plus NSF REU sites."""
+    today = today or date.today()
     parts = ["## Research Opportunities\n"]
     if curated:
         parts.append("### Summer programs\n")
         parts.append(
-            "Hand-picked undergraduate research programs in neuroscience and "
+            "Curated and directory-discovered undergraduate research programs in neuroscience and "
             "related biomedical fields. Check each site for eligibility and "
-            "deadlines.\n"
+            "deadlines. Dates are for the stated cycle; a listed deadline is not confirmation that applications are open.\n"
         )
-        parts.append(_curated_table(curated))
+        parts.append(_curated_table(curated, today))
+    if directories:
+        parts.append("### More program directories\n")
+        parts.extend(f"- [{_cell(p['title'])}]({_link(p['website'])})" for p in directories)
+        parts.append("")
     if data is not None and sites:
         heading = "### NSF REU Sites\n" if curated else ""
         intro = (

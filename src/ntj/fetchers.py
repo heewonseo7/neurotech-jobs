@@ -13,9 +13,9 @@ import json
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from typing import Any, Callable
-from urllib.parse import quote, urljoin
+from urllib.parse import quote, urljoin, urlsplit
 
-from .http import Getter
+from .http import FetchError, Getter
 from .models import Job
 
 ENDPOINTS = {
@@ -67,11 +67,22 @@ def _join(*parts: Any) -> str:
     return ", ".join(str(p).strip() for p in parts if p and str(p).strip())
 
 
+def _rows(data: Any, key: str | None = None) -> list[dict]:
+    """Reject API error objects and changed response shapes, not empty boards."""
+    if key is not None:
+        if not isinstance(data, dict) or key not in data:
+            raise FetchError(f"missing board field: {key}")
+        data = data[key]
+    if not isinstance(data, list) or any(not isinstance(row, dict) for row in data):
+        raise FetchError("invalid board response: expected a list of objects")
+    return data
+
+
 # --- Greenhouse ---------------------------------------------------------------
 def fetch_greenhouse(company: dict, get: Getter) -> list[Job]:
     data = get(ENDPOINTS["greenhouse"].format(slug=quote(company["slug"])))
     jobs = []
-    for j in data.get("jobs", []):
+    for j in _rows(data, "jobs"):
         depts = j.get("departments") or []
         jobs.append(Job(
             company=company["name"],
@@ -91,7 +102,7 @@ def fetch_greenhouse(company: dict, get: Getter) -> list[Job]:
 def fetch_lever(company: dict, get: Getter) -> list[Job]:
     data = get(ENDPOINTS["lever"].format(slug=quote(company["slug"])))
     jobs = []
-    for j in data if isinstance(data, list) else []:
+    for j in _rows(data):
         cats = j.get("categories") or {}
         locs = cats.get("allLocations") or [cats.get("location")]
         jobs.append(Job(
@@ -113,7 +124,7 @@ def fetch_lever(company: dict, get: Getter) -> list[Job]:
 def fetch_ashby(company: dict, get: Getter) -> list[Job]:
     data = get(ENDPOINTS["ashby"].format(slug=quote(company["slug"])))
     jobs = []
-    for j in data.get("jobs", []):
+    for j in _rows(data, "jobs"):
         if j.get("isListed") is False:
             continue
         locs = [j.get("location")] + [
@@ -138,7 +149,7 @@ def fetch_ashby(company: dict, get: Getter) -> list[Job]:
 def fetch_workable(company: dict, get: Getter) -> list[Job]:
     data = get(ENDPOINTS["workable"].format(slug=quote(company["slug"])))
     jobs = []
-    for j in data.get("jobs", []):
+    for j in _rows(data, "jobs"):
         locs = j.get("locations") or []
         if locs:
             location = " / ".join(
@@ -169,7 +180,8 @@ def fetch_rippling(company: dict, get: Getter) -> list[Job]:
     """
     board = ENDPOINTS["rippling"].format(slug=quote(company["slug"]))
     data = get(board)
-    rows = data if isinstance(data, list) else data.get("items") or data.get("jobs") or []
+    rows = (_rows(data) if isinstance(data, list) else
+            _rows(data, "items" if isinstance(data, dict) and "items" in data else "jobs"))
     merged: dict[str, Job] = {}
     for j in rows:
         jid = str(j.get("uuid") or j.get("id") or j.get("url", ""))
@@ -213,6 +225,8 @@ def _detail(get: Getter, url: str) -> dict:
 def fetch_personio(company: dict, get: Getter) -> list[Job]:
     slug = quote(company["slug"])
     root = ET.fromstring(get(ENDPOINTS["personio"].format(slug=slug), text=True).strip())
+    if root.tag != "workzag-jobs":
+        raise FetchError("unexpected Personio XML root")
     jobs = []
     for p in root.findall("position"):
         pid = p.findtext("id", "").strip()
@@ -236,7 +250,7 @@ def fetch_bamboohr(company: dict, get: Getter) -> list[Job]:
     slug = quote(company["slug"])
     data = get(ENDPOINTS["bamboohr"].format(slug=slug))
     jobs = []
-    for j in data.get("result", []):
+    for j in _rows(data, "result"):
         jid = str(j.get("id", ""))
         page = f"https://{slug}.bamboohr.com/careers/{jid}"
         d = (_detail(get, f"{page}/detail").get("result") or {}).get("jobOpening") or {}
@@ -297,6 +311,8 @@ def fetch_jazzhr(company: dict, get: Getter) -> list[Job]:
             source="jazzhr",
             source_id=url.rstrip("/").split("/")[-2],
         ))
+    if not jobs:
+        raise FetchError("no JazzHR postings parsed; board may be empty or layout changed")
     return jobs
 
 
@@ -306,8 +322,13 @@ def fetch_polymer(company: dict, get: Getter) -> list[Job]:
     rows, page = [], 1
     while page and page <= 20:
         data = get(board if page == 1 else f"{board}?page={page}")
-        rows += data.get("items", [])
-        page = (data.get("meta") or {}).get("next_page")
+        rows += _rows(data, "items")
+        next_page = (data.get("meta") or {}).get("next_page")
+        if next_page and (not isinstance(next_page, int) or next_page <= page):
+            raise FetchError("invalid Polymer pagination")
+        page = next_page
+    if page:
+        raise FetchError("Polymer pagination limit reached; incomplete board")
     jobs = []
     for j in rows:
         d = _detail(get, f"{board}/{j.get('id')}")
@@ -339,7 +360,7 @@ def fetch_recruitee(company: dict, get: Getter) -> list[Job]:
         remote=bool(j.get("remote")),
         source="recruitee",
         source_id=str(j.get("id", "")),
-    ) for j in data.get("offers", [])]
+    ) for j in _rows(data, "offers")]
 
 
 # --- ADP Workforce Now ----------------------------------------------------------
@@ -348,7 +369,7 @@ def fetch_adp(company: dict, get: Getter) -> list[Job]:
     cid, cc = quote(company["slug"]), quote(company["cc_id"])
     data = get(ADP_API.format(cid=cid, cc=cc))
     jobs = []
-    for j in data.get("jobRequisitions", []):
+    for j in _rows(data, "jobRequisitions"):
         jid = str(j.get("itemID", ""))
         locs = [((l or {}).get("nameCode") or {}).get("shortName", "").strip()
                 for l in j.get("requisitionLocations") or []]
@@ -372,7 +393,7 @@ def fetch_kula(company: dict, get: Getter) -> list[Job]:
     """
     data = get(company["feed"])
     jobs = []
-    for j in data.get("data", []):
+    for j in _rows(data, "data"):
         offices = j.get("offices") or []
         jobs.append(Job(
             company=company["name"],
@@ -441,10 +462,20 @@ def fetch_company(company: dict, get: Getter) -> list[Job]:
         return []
     if ats not in FETCHERS:
         raise ValueError(f"unknown ats '{ats}' for {company.get('name')}")
-    jobs = [j for j in FETCHERS[ats](company, get) if j.title and j.url]
+    jobs = FETCHERS[ats](company, get)
+    for j in jobs:
+        if not j.title or urlsplit(j.url).scheme not in {"http", "https"} or not urlsplit(j.url).netloc:
+            raise FetchError("invalid posting title or URL; board may be incomplete")
+    # Keep one row per source ID. Conflicting duplicate IDs indicate bad data.
+    unique = {}
+    for j in jobs:
+        if j.id in unique and unique[j.id].url != j.url:
+            raise FetchError("conflicting duplicate posting IDs")
+        unique[j.id] = j
+    jobs = list(unique.values())
     if company.get("only"):
         # for boards shared by several organisations
         rx = re.compile(company["only"], re.I)
         jobs = [j for j in jobs
-                if rx.search(f"{j.title} | {j.department} | {j.description[:300]}")]
+                if rx.search(f"{j.title} | {j.department} | {j.description}")]
     return jobs

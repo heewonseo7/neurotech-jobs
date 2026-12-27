@@ -1,8 +1,7 @@
 """Rule-based job classification: track, level, and flags.
 
-Rules run first because they are free, fast and testable. Anything they
-cannot place ends up as track "Other", and the optional LLM pass
-(llm.py) gets a second look at those.
+Classifications are deterministic and require no paid API. Unmatched jobs
+remain visible under "Other" rather than being excluded.
 """
 from __future__ import annotations
 

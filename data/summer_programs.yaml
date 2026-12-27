@@ -1,8 +1,194 @@
-# Hand-kept summer research programs shown in the README research section.
-# Set nsf_award to hide that auto-discovered NSF REU site (avoids duplicates).
+# Recurring undergraduate programs, including those outside NSF's REU feed.
+# Dates refer to the named summer cycle only; never roll deadlines forward.
+# verified_on records when a maintainer checked the official page.
+# nsf_award suppresses the corresponding NSF row (avoids duplicate programs).
 programs:
   - title: Summer Research Training Program (SRTP)
     host: University of California, San Francisco
     location: San Francisco, CA
     website: https://graduate.ucsf.edu/academics/srtp
+    focus: Biomedical research
+    cycle: 2027
+    opens: 2026-11-01
     deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: BSG-MSRP-Bio (Biology and Neuroscience)
+    host: MIT
+    location: Cambridge, MA
+    website: https://biology.mit.edu/program-details-bsg-msrp-bio/
+    focus: Neuroscience and biology
+    cycle: 2027
+    opens: 2026-11-30
+    deadline: 2027-01-30
+    verified_on: 2026-12-26
+  - title: Summer Honors Undergraduate Research Program (SHURP)
+    host: Harvard Medical School
+    location: Boston, MA
+    website: https://shurp.hms.harvard.edu/
+    focus: Biomedical research including neuroscience
+    cycle: 2027
+    opens: 2026-11-01
+    deadline: 2027-02-03
+    verified_on: 2026-12-26
+  - title: Carney Summer Scholars
+    host: Brown University
+    location: Providence, RI
+    website: https://carney.brown.edu/education-training/undergraduate/carney-summer-scholars
+    focus: Computational neuroscience
+    cycle: 2027
+    opens: 2026-11-01
+    deadline: 2027-02-03
+    verified_on: 2026-12-26
+  - title: SYNAPSE Summer Internship Program
+    host: Princeton Neuroscience Institute
+    location: Princeton, NJ
+    website: https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process
+    focus: Neuroscience
+    cycle: 2027
+    deadline: 2027-02-03
+    nsf_award: "2547564"
+    verified_on: 2026-12-26
+  - title: Summer Intensive Research Experience in Neuroscience (SIREN)
+    host: University of Michigan
+    location: Ann Arbor, MI
+    website: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program
+    focus: Neuroscience
+    cycle: 2027
+    deadline: 2027-02-15
+    nsf_award: "2548105"
+    verified_on: 2026-12-26
+  - title: Neuroscience Undergraduate Research Opportunity (NURO)
+    host: University of Michigan
+    location: Ann Arbor, MI
+    website: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program
+    focus: Neuroscience
+    cycle: 2027
+    deadline: 2027-02-15
+    verified_on: 2026-12-26
+  - title: DARN / DENDRITES Summer Research
+    host: University of Chicago
+    location: Chicago, IL
+    website: https://neuroscience.uchicago.edu/DARN-DENDRITES
+    focus: Basic, clinical and translational neuroscience
+    cycle: 2027
+    opens: 2026-12-15
+    deadline: 2027-01-31
+    verified_on: 2026-12-26
+  - title: Summer Internship Program (SIP)
+    host: National Institutes of Health
+    location: Multiple US campuses
+    website: https://www.training.nih.gov/research-training/pb/sip/
+    focus: Biomedical research
+    cycle: 2027
+    deadline: 2027-01-26
+    verified_on: 2026-12-26
+  - title: SSRP / Amgen Scholars
+    host: Stanford University
+    location: Stanford, CA
+    website: https://biosciences.stanford.edu/pathways/ssrp-amgen-scholars-program/
+    focus: Biomedical research
+    cycle: 2027
+    deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: Cech Fellows Program (including Janelia)
+    host: Howard Hughes Medical Institute
+    location: Multiple US sites
+    website: https://www.hhmi.org/programs/cech-fellows/faq
+    focus: Biological and biomedical research
+    cycle: 2027
+    deadline: 2026-12-17
+    verified_on: 2026-12-26
+  - title: Summer Undergraduate Research Program (SURP)
+    host: NYU Langone Health
+    location: New York, NY
+    website: https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program/admissions
+    focus: Biomedical research
+    cycle: 2027
+    deadline: 2027-02-02
+    verified_on: 2026-12-26
+  - title: Summer Undergraduate Research Fellowships (SURF)
+    host: Caltech
+    location: Pasadena, CA
+    website: https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information
+    focus: STEM research; requires faculty mentor
+    cycle: 2027
+    deadline: 2027-02-22
+    verified_on: 2026-12-26
+  - title: Summer Training as Research Scholars (STaRS)
+    host: Boston University
+    location: Boston, MA
+    website: https://www.bumc.bu.edu/gms/students/summer-training-as-research-scholars-program/
+    focus: Biomedical research
+    cycle: 2027
+    verified_on: 2026-12-26
+  - title: Summer Undergraduate Internship Program (SUIP)
+    host: University of Pennsylvania
+    location: Philadelphia, PA
+    website: https://curf.upenn.edu/content/penn-biomedical-graduate-studies-summer-undergraduate-internship-program
+    focus: Biomedical research
+    cycle: 2027
+    deadline: 2027-02-03
+    verified_on: 2026-12-26
+
+  - title: Summer Neuroscience Internship Program (SNIP)
+    host: University of Florida
+    location: Gainesville, FL
+    website: https://neuroscience.ufl.edu/programs/neuroscience-ufl-edu-training-summer-neuroscience-internship-program/
+    focus: Neuroscience
+    cycle: 2027
+    deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: Vollum/NGP Undergraduate Summer Research Program
+    host: Oregon Health & Science University
+    location: Portland, OR
+    website: https://www.ohsu.edu/school-of-medicine/neuroscience-graduate-program/vollum-ngp-undergraduate-summer-research-program
+    focus: Neuroscience
+    cycle: 2027
+    opens: 2026-11-01
+    deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: Salk Summer Undergraduate Research Fellowship (SURF)
+    host: Salk Institute
+    location: La Jolla, CA
+    website: https://www.salk.edu/about/our-community/research-and-training-opportunities/summer-research-opportunities/faq/
+    focus: Biological research
+    cycle: 2027
+    deadline: 2026-12-01
+    verified_on: 2026-12-26
+  - title: Gatsby Unit Project Research Internships (Summer / Autumn)
+    host: University College London
+    location: London, UK
+    website: https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies
+    focus: Theoretical neuroscience and machine learning
+    cycle: 2027
+    deadline: 2027-01-14
+    verified_on: 2026-12-26
+  - title: School of Life Sciences Summer Research Program
+    host: EPFL
+    location: Lausanne, Switzerland
+    website: https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/
+    focus: Life sciences, neuroengineering and computational neuroscience
+    cycle: 2027
+    deadline: 2026-11-15
+    verified_on: 2026-12-26
+  - title: Dana Foundation Neuroscience and Society Scholars (DNSS)
+    host: The Leadership Alliance
+    location: Multiple US sites
+    website: https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss
+    focus: Neuroscience and society
+    verified_on: 2026-12-26
+  - title: Summer of Translational Aging Research for Undergraduates (STAR U)
+    host: Columbia University
+    location: New York, NY
+    website: https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates
+    focus: Aging and neuroscience
+    verified_on: 2026-12-26
+
+# Recurring discovery directories, not individual openings.
+directories:
+  - title: Leadership Alliance SR-EIP
+    website: https://theleadershipalliance.org/summer-research-early-identification-program
+  - title: Amgen Scholars US programs
+    website: https://amgenscholars.com/us-program/
+  - title: NSF ETAP
+    website: https://etap.nsf.gov/
