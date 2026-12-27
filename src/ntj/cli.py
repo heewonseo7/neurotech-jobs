@@ -22,7 +22,7 @@ from pathlib import Path
 
 import yaml
 
-from . import classify, health, issues, programs, render, reu, state
+from . import classify, health, issues, logos, programs, render, reu, site, state
 from .fetchers import ENDPOINTS, fetch_company
 from .http import FetchError, get_url, url_alive
 from .models import Job
@@ -121,6 +121,14 @@ def cmd_update(args) -> int:
     if not args.fixtures:
         update_programs(today)
     render.write_all(ROOT, list(merged.values()), today, companies)
+    if not args.fixtures:
+        try:
+            domains = json.loads((ROOT / "data/opportunities.json").read_text())["logo_domains"]
+            assets = logos.refresh(ROOT, list(domains.values()))
+            site.write(ROOT, list(merged.values()), today, companies)
+            print(f"  logos: {len(assets)} cached organization icons")
+        except Exception as exc:
+            print(f"  logos: cache refresh skipped ({exc})", file=sys.stderr)
 
     active = [j for j in merged.values() if j.active]
     older = sum(1 for j in active if not render.is_recent(j, today))

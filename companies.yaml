@@ -10,6 +10,7 @@
 #   focus:   short tag describing the company (invasive BCI, EEG, ...)
 #
 # Optional:
+#   logo_domain: official website hostname, when careers use a third-party ATS
 #   include_all: true   keep every role, even business/ops roles (default false)
 #   only: <regex>       for shared boards, keep matching roles only (checked
 #                       against title, department and start of the description)
@@ -70,24 +71,28 @@ companies:
     ats: greenhouse
     slug: echo
     website: https://job-boards.greenhouse.io/echo
+    logo_domain: kaon.bio
     focus: Invasive BCI
 
   - name: INBRAIN Neuroelectronics
     ats: personio
     slug: inbrain-neuroelectronics
     website: https://inbrain-neuroelectronics.jobs.personio.com
+    logo_domain: inbrain.tech
     focus: Graphene neural interfaces
 
   - name: Epia Neuro
     ats: ashby
     slug: epianeuro
     website: https://jobs.ashbyhq.com/epianeuro
+    logo_domain: epianeuro.com
     focus: BCI
 
   - name: Subsense
     ats: lever
     slug: subsense
     website: https://jobs.lever.co/subsense
+    logo_domain: subsense-bci.com
     focus: Nanoparticle BCI
 
   # --- Non-invasive / ultrasound / optical interfaces ------------------------
@@ -101,6 +106,7 @@ companies:
     ats: ashby
     slug: nudge
     website: https://jobs.ashbyhq.com/nudge
+    logo_domain: nudge.com
     focus: Ultrasound neurotech
 
   - name: Arbor Neuroscience
@@ -120,12 +126,14 @@ companies:
     ats: ashby
     slug: sabi
     website: https://jobs.ashbyhq.com/sabi
+    logo_domain: sabi.com
     focus: Wearable BCI
 
   - name: Alljoined
     ats: ashby
     slug: alljoined
     website: https://jobs.ashbyhq.com/alljoined
+    logo_domain: alljoined.com
     focus: EEG decoding
 
   - name: Orbit
@@ -158,12 +166,14 @@ companies:
     ats: greenhouse
     slug: calahealth
     website: https://job-boards.greenhouse.io/calahealth
+    logo_domain: calahealth.com
     focus: Wearable neuromodulation
 
   - name: Cognito Therapeutics
     ats: ashby
     slug: cognito-therapeutics
     website: https://jobs.ashbyhq.com/cognito-therapeutics
+    logo_domain: cognitotx.com
     focus: Sensory neuromodulation
 
   - name: Kandu (Neurolutions)
@@ -194,6 +204,7 @@ companies:
     ats: bamboohr
     slug: saludamedical
     website: https://saludamedical.bamboohr.com/careers
+    logo_domain: saludamedical.com
     focus: Spinal cord stimulation
 
   # --- Neural data, EEG, imaging and research --------------------------------
@@ -207,6 +218,7 @@ companies:
     ats: personio
     slug: nirx
     website: https://nirx.jobs.personio.com
+    logo_domain: artinis-nirx.com
     focus: fNIRS / EEG
 
   - name: Beacon Biosignals
@@ -231,6 +243,7 @@ companies:
     ats: greenhouse
     slug: ceribell
     website: https://job-boards.greenhouse.io/ceribell
+    logo_domain: ceribell.com
     focus: Rapid EEG
 
   - name: E11 Bio
@@ -238,12 +251,14 @@ companies:
     slug: convergentresearch
     only: E11 Bio
     website: https://jobs.lever.co/convergentresearch
+    logo_domain: e11.bio
     focus: Connectomics
 
   - name: Interaxon (Muse)
     ats: bamboohr
     slug: interaxon
     website: https://interaxon.bamboohr.com/careers
+    logo_domain: choosemuse.com
     focus: EEG wearables
 
   - name: Mindspan Institute
@@ -262,22 +277,26 @@ companies:
     ats: personio
     slug: neuroelectrics
     website: https://neuroelectrics.jobs.personio.com
+    logo_domain: neuroelectrics.com
     focus: EEG / tES
 
   - name: Piramidal
     ats: greenhouse
     slug: piramidalinc
     website: https://job-boards.greenhouse.io/piramidalinc
+    logo_domain: piramidal.ai
     focus: EEG foundation models
 
   - name: Starfish Neuroscience
     ats: greenhouse
     slug: starfishneuroscience
     website: https://job-boards.greenhouse.io/starfishneuroscience
+    logo_domain: starfishneuroscience.com
     focus: Neural interfaces
 
   - name: Zander Labs
     ats: recruitee
     slug: zanderlabs
     website: https://jobs.zanderlabs.com
+    logo_domain: zanderlabs.com
     focus: Passive BCI

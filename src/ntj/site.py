@@ -4,9 +4,71 @@ from __future__ import annotations
 import json
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlsplit
 
-from . import classify, health, programs, reu, state
+from . import classify, health, logos, programs, reu, state
 from .models import Job
+
+
+# Shared job boards, sponsors and award registries are not the employer.
+_ATS_DOMAINS = {
+    "greenhouse.io", "lever.co", "ashbyhq.com", "personio.com", "workable.com",
+    "rippling.com", "bamboohr.com", "applytojob.com", "polymer.co",
+    "recruitee.com", "adp.com", "jazzhr.com", "kula.ai",
+}
+_RESEARCH_DOMAINS = {
+    "California Institute of Technology": "caltech.edu",
+    "Columbia University": "columbia.edu",
+    "Duke University": "duke.edu",
+    "Emory University": "emory.edu",
+    "Gallaudet University": "gallaudet.edu",
+    "Harvard University": "harvard.edu",
+    "Johns Hopkins University": "jhu.edu",
+    "University of California, Berkeley": "berkeley.edu",
+    "University of California, Irvine": "uci.edu",
+    "University of California, Los Angeles": "ucla.edu",
+    "University of Michigan": "umich.edu",
+    "University of Missouri": "missouri.edu",
+    "University of North Carolina at Chapel Hill": "unc.edu",
+    "UT Southwestern Medical Center": "utsouthwestern.edu",
+    "Washington University in St. Louis": "wustl.edu",
+    "Yale University": "yale.edu",
+    "EPFL": "epfl.ch",
+    "The Leadership Alliance": "theleadershipalliance.org",
+    "University College London": "ucl.ac.uk",
+}
+
+
+def _hostname(url: str) -> str:
+    try:
+        return (urlsplit(url).hostname or "").removeprefix("www.")
+    except ValueError:
+        return ""
+
+
+def logo_domains(companies: list[dict], rows: list[dict]) -> dict[str, str]:
+    """Resolve icons only from organization domains, never application hosts."""
+    domains = {}
+    for company in companies:
+        domain = company.get("logo_domain") or _hostname(company.get("website") or "")
+        if domain and not any(domain == ats or domain.endswith("." + ats) for ats in _ATS_DOMAINS):
+            domains[company["name"]] = domain
+
+    for row in rows:
+        if row["kind"] == "job":
+            continue
+        host = row["host"]
+        domain = _RESEARCH_DOMAINS.get(host)
+        if not domain:
+            website = _hostname(row["url"])
+            # An institutional subdomain normally shares the university's mark.
+            if website.endswith(".edu"):
+                domain = ".".join(website.split(".")[-2:])
+            elif website in {"hhmi.org", "salk.edu", "cshl.edu", "nih.gov"} or website.endswith(".nih.gov"):
+                domain = "nih.gov" if website.endswith(".nih.gov") else website
+        if domain:
+            domains.setdefault(host, domain)
+    return dict(sorted(domains.items()))
 
 
 def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> dict:
@@ -45,7 +107,10 @@ def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> 
                 "status": "Funding record; check applications",
             })
     rows.sort(key=lambda r: (r["kind"], r["host"].casefold(), r["title"].casefold()))
+    domains = logo_domains(companies, rows)
     return {"updated": today.isoformat(), "listings": rows,
+            "logo_domains": domains,
+            "logo_assets": logos.cached_assets(root, list(domains.values())),
             "directories": reu.load_directories(root / reu.CURATED_PATH),
             "nsf_updated": cache["updated"] if cache else None}
 
