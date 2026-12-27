@@ -148,7 +148,7 @@ def test_readme_includes_research_sites(tmp_path):
     site = {"id": "1", "title": "Neural Science", "host": "Test U", "location": "Boston, MA",
             "start": "2025-01-01", "end": "2028-01-01", "website": "",
             "award_url": "https://x/1", "relevance": "strong", "bci": False}
-    (tmp_path / "data").mkdir()
+    (tmp_path / "data").mkdir(exist_ok=True)
     (tmp_path / "data" / "nsf_reu_sites.json").write_text(
         json.dumps({"updated": "2026-11-28", "sites": [site]}))
     render.write_all(tmp_path, [], today, [])
