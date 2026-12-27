@@ -5,7 +5,7 @@ Mid-level and senior roles, grouped by track. Updated 2026-12-27. Internships an
 - [Software](#software) (47)
 - [ML & Data](#ml-data) (27)
 - [Hardware & Embedded](#hardware-embedded) (41)
-- [Mechanical & Manufacturing](#mechanical-manufacturing) (56)
+- [Mechanical & Manufacturing](#mechanical-manufacturing) (55)
 - [Neuroscience & Research](#neuroscience-research) (42)
 - [Clinical & Regulatory](#clinical-regulatory) (75)
 - [Product & Design](#product-design) (21)
@@ -197,7 +197,6 @@ Mid-level and senior roles, grouped by track. Updated 2026-12-27. Internships an
 | ↳ | [Manufacturing and Testing Technician](https://inbrain-neuroelectronics.jobs.personio.com/job/2698553) | Mechanical & Manufacturing | Barcelona | 5mo |
 | ↳ | [NPI Engineer](https://inbrain-neuroelectronics.jobs.personio.com/job/2513745) | Mechanical & Manufacturing | Barcelona | 11mo |
 | ↳ | [Senior Mechanical Engineer (with Medical Devices Experience)](https://inbrain-neuroelectronics.jobs.personio.com/job/1426519) | Mechanical & Manufacturing | Barcelona | 34mo |
-| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | [Senior R&D Engineer](https://ats.rippling.com/blackrockneurotech/jobs/cce5f21d-6851-46fd-934d-aa4e66caf44f) | Mechanical & Manufacturing | Salt Lake City, UT | 13d |
 | **[Cadwell](https://www.cadwell.com/careers/)** | [Service Technician](https://job-boards.greenhouse.io/cadwell/jobs/4507560009) | Mechanical & Manufacturing | Kennewick, WA | 25d |
 | ↳ | [Supplier Quality Engineer](https://job-boards.greenhouse.io/cadwell/jobs/4518110009) | Mechanical & Manufacturing | Kennewick, WA | 1mo |
 | **[Cognito Therapeutics](https://jobs.ashbyhq.com/cognito-therapeutics)** | [Director, Supplier Quality](https://jobs.ashbyhq.com/cognito-therapeutics/19c16c9f-a75e-464d-bfb1-50d2e2c8a50c) 🏠 | Mechanical & Manufacturing | Cambridge, MA - Hybrid | 1mo |
@@ -213,6 +212,7 @@ Mid-level and senior roles, grouped by track. Updated 2026-12-27. Internships an
 | **[Nudge](https://jobs.ashbyhq.com/nudge)** | [Mechanical Engineer](https://jobs.ashbyhq.com/nudge/f21013b3-0152-49d9-accb-3a46d33c8a82) | Mechanical & Manufacturing | San Francisco | 4mo |
 | ↳ | [Engineering Technician](https://jobs.ashbyhq.com/nudge/992019da-20bd-4166-8237-f2271e3101b3) | Mechanical & Manufacturing | San Francisco | 11mo |
 | ↳ | [Materials Engineer](https://jobs.ashbyhq.com/nudge/839b89e1-86cb-4198-9740-2ffaab189382) | Mechanical & Manufacturing | San Francisco | 16mo |
+| **[Blackrock Neurotech](https://blackrockneurotech.com/careers/)** | 🔒 ~~Senior R&D Engineer~~ | Mechanical & Manufacturing | Salt Lake City, UT | 13d |
 | **[Synchron](https://synchron.com/careers)** | 🔒 ~~Mechanical Engineer, Adv Neural Interface~~ | Mechanical & Manufacturing | San Diego, CA | 1mo |
 | ↳ | 🔒 ~~Mechanical Engineering Manager - Advanced Medical Devices~~ | Mechanical & Manufacturing | San Diego, CA | 1mo |
 | **[Kaon](https://job-boards.greenhouse.io/echo)** | 🔒 ~~Supplier Quality Manager~~ | Mechanical & Manufacturing | San Francisco, CA | 2mo |

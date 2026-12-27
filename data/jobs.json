@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27",
- "count_open": 521,
+ "count_open": 520,
  "jobs": [
   {
    "company": "Alljoined",
@@ -1849,7 +1849,7 @@
    "flags": [],
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-27",
-   "closed_at": null,
+   "closed_at": "2026-12-27",
    "baseline": false,
    "id": "4377da588c11"
   },

@@ -2,9 +2,9 @@
 
 A self-updating list of internships, new grad roles, and research positions in **brain-computer interfaces, neuromodulation, and neurotechnology**. Software, ML, hardware, neuroscience, and clinical roles, all in one place.
 
-**383 open roles across 35 companies** · updated 2026-12-27
+**382 open roles across 35 companies** · updated 2026-12-27
 
-<sub>Software 57 · ML & Data 33 · Hardware & Embedded 49 · Mechanical & Manufacturing 62 · Neuroscience & Research 48 · Clinical & Regulatory 82 · Product & Design 22 · Other 30</sub>
+<sub>Software 57 · ML & Data 33 · Hardware & Embedded 49 · Mechanical & Manufacturing 61 · Neuroscience & Research 48 · Clinical & Regulatory 82 · Product & Design 22 · Other 30</sub>
 
 Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. All active relevant postings are shown, including older and undated roles. A blank age means the original posting date is unknown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
@@ -15,7 +15,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 - [Internships & Co-ops](#internships) (23)
 - [New Grad & Entry-Level](#new-grad) (24)
 - [Postdoc & Academic](#postdoc) (0)
-- [Experienced roles](EXPERIENCED.md) (336)
+- [Experienced roles](EXPERIENCED.md) (335)
 - [Research Opportunities](#research) (45)
 
 ### Legend
