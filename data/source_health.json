@@ -96,12 +96,6 @@
       "last_success": "2026-12-27",
       "status": "ok"
     },
-    "Echo Neurotechnologies|greenhouse": {
-      "checked": "2026-12-27",
-      "count": 35,
-      "last_success": "2026-12-27",
-      "status": "ok"
-    },
     "Epia Neuro|ashby": {
       "checked": "2026-12-27",
       "count": 8,
@@ -123,6 +117,12 @@
     "Kandu (Neurolutions)|greenhouse": {
       "checked": "2026-12-27",
       "count": 19,
+      "last_success": "2026-12-27",
+      "status": "ok"
+    },
+    "Kaon|greenhouse": {
+      "checked": "2026-12-27",
+      "count": 35,
       "last_success": "2026-12-27",
       "status": "ok"
     },

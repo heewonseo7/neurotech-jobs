@@ -66,10 +66,10 @@ companies:
     website: https://axoft.us/about#careers
     focus: Soft neural implants
 
-  - name: Echo Neurotechnologies
+  - name: Kaon
     ats: greenhouse
     slug: echo
-    website: https://echoneurotech.com
+    website: https://job-boards.greenhouse.io/echo
     focus: Invasive BCI
 
   - name: INBRAIN Neuroelectronics

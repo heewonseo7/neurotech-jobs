@@ -37,7 +37,7 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Echo Neurotechnologies](https://echoneurotech.com)** | 🔥 [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | ML & Data | San Francisco, CA | 6d |
+| **[Kaon](https://job-boards.greenhouse.io/echo)** | 🔥 [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | ML & Data | San Francisco, CA | 6d |
 | **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 1mo |
 | ↳ | [Electrical Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003) | Hardware & Embedded | Austin, TX +1 | 8mo |
 | ↳ | [Manufacturing Intern, Surgery & Robot Hardware](https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003) | Hardware & Embedded | South San Francisco, CA | 9mo |
@@ -68,7 +68,7 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Echo Neurotechnologies](https://echoneurotech.com)** | 🔥 [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 6d |
+| **[Kaon](https://job-boards.greenhouse.io/echo)** | 🔥 [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 6d |
 | **[Cadwell](https://www.cadwell.com/careers/)** | [Implementation Technician I](https://job-boards.greenhouse.io/cadwell/jobs/4535281009) 🏠 | Mechanical & Manufacturing | Remote | 10d |
 | **[Neuralink](https://neuralink.com/careers)** | [Quality Assurance Specialist](https://boards.greenhouse.io/neuralink/jobs/8235896003?gh_jid=8235896003) | Clinical & Regulatory | Austin, TX | 12d |
 | ↳ | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 1mo |
