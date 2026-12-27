@@ -192,6 +192,11 @@ function organizationLogo(host) {
   box.append(el("span", "logo-fallback", initials.toUpperCase()));
   const domain = Object.hasOwn(logoDomains, host) && logoDomains[host];
   if (typeof domain !== "string" || !/^[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(domain) || absentLogos.has(domain)) return box;
+  // A manually verified wordmark takes precedence over a site's favicon.
+  const custom = domain === "kaon.bio" ? "logos/kaon.svg" : "";
+  const asset = Object.hasOwn(logoAssets, domain) && logoAssets[domain];
+  const validAsset = typeof asset === "string" && asset.startsWith(domain + ".") && /\.(png|ico|jpg|gif|webp)$/.test(asset) && !asset.includes("/");
+  if (!custom && !validAsset) return box;
   const img = el("img");
   img.alt = "";
   img.loading = "lazy";
@@ -199,15 +204,8 @@ function organizationLogo(host) {
   img.referrerPolicy = "no-referrer";
   img.style.opacity = "0";
   img.addEventListener("load", () => { if (img.naturalWidth > 1) img.style.opacity = "1"; });
-  const asset = Object.hasOwn(logoAssets, domain) && logoAssets[domain];
-  const validAsset = typeof asset === "string" && asset.startsWith(domain + ".") && /\.(png|ico|jpg|gif|webp)$/.test(asset) && !asset.includes("/");
-  let cached = validAsset;
-  const iconUrl = "https://icons.duckduckgo.com/ip3/" + domain + ".ico";
-  img.addEventListener("error", () => {
-    if (cached) { cached = false; img.src = iconUrl; return; }
-    absentLogos.add(domain); img.remove();
-  });
-  img.src = cached ? logoBase + encodeURIComponent(asset) : iconUrl;
+  img.addEventListener("error", () => { absentLogos.add(domain); img.remove(); });
+  img.src = custom || logoBase + encodeURIComponent(asset);
   box.append(img);
   return box;
 }
