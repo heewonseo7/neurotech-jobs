@@ -22,7 +22,7 @@ from pathlib import Path
 
 import yaml
 
-from . import classify, health, issues, llm, render, reu, state
+from . import classify, health, issues, programs, render, reu, state
 from .fetchers import ENDPOINTS, fetch_company
 from .http import FetchError, get_url, url_alive
 from .models import Job
@@ -31,7 +31,6 @@ ROOT = Path(os.environ.get("NTJ_ROOT", Path.cwd()))
 COMPANIES = ROOT / "companies.yaml"
 JOBS = ROOT / "data" / "jobs.json"
 MANUAL = ROOT / "data" / "manual_jobs.yaml"
-CACHE = ROOT / "data" / "classify_cache.json"
 HEALTH = ROOT / "data" / "source_health.json"
 
 
@@ -108,14 +107,6 @@ def cmd_update(args) -> int:
 
     fetched.extend(manual_jobs(today))
 
-    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    if args.no_llm:
-        os.environ.pop("ANTHROPIC_API_KEY", None)  # still applies cached labels
-    n = llm.refine(fetched, cache)
-    if n:
-        print(f"  llm: labeled {n} jobs")
-        CACHE.write_text(json.dumps(cache, indent=1, sort_keys=True) + "\n")
-
     merged, stats = state.merge(previous, fetched, ok, today)
 
     if args.check_links:
@@ -127,6 +118,8 @@ def cmd_update(args) -> int:
     state.save(JOBS, merged, today)
     health.save(HEALTH, records, today)
     update_reu(get if args.fixtures else nsf_get, today)  # the README includes it
+    if not args.fixtures:
+        update_programs(today)
     render.write_all(ROOT, list(merged.values()), today, companies)
 
     active = [j for j in merged.values() if j.active]
@@ -202,15 +195,37 @@ def cmd_render(args) -> int:
     return 0
 
 
+def update_programs(today: date, force: bool = False) -> None:
+    def fetch(url: str, text: bool = True):
+        return get_url(url, retries=1, timeout=15, text=text)
+    try:
+        programs.refresh(ROOT, fetch, today, force)
+        queue = programs.review_queue(ROOT)
+        print(f"  programs: {len(programs.catalog(ROOT))} tracked; {len(queue)} need review")
+        path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if path:
+            with open(path, "a") as f:
+                f.write("## Research program review queue\n\n")
+                for item in queue:
+                    title = item["title"].replace("\n", " ")
+                    reason = item["reason"].replace("\n", " ")
+                    f.write(f"- {title}: {reason} ({item['website']})\n")
+    except Exception as exc:
+        print(f"  ✗ program monitoring failed: {exc}", file=sys.stderr)
+
+
 def cmd_programs(args) -> int:
     today = date.fromisoformat(args.today) if args.today else date.today()
-    programs = reu.load_curated(ROOT / reu.CURATED_PATH)
+    if args.refresh:
+        update_programs(today, force=True)
+        render.write_all(ROOT, list(state.load(JOBS).values()), today, load_companies())
+    listing = programs.catalog(ROOT)
     from datetime import timedelta
     cutoff = (today - timedelta(days=30)).isoformat()
     lines = ["## Summer program maintenance", "",
              "| Program | Cycle | Deadline status | Review | Link |",
              "| --- | --- | --- | --- | --- |"]
-    for p in sorted(programs, key=lambda p: reu.program_order(p, today)):
+    for p in sorted(listing, key=lambda p: reu.program_order(p, today)):
         review = "Verify dates" if not p["verified_on"] or p["verified_on"] < cutoff else "Recently reviewed"
         alive = url_alive(p["website"]) if args.check_links else None
         link = ("Broken" if alive is False else "Reachable" if alive is True else "Not verified")
@@ -218,6 +233,8 @@ def cmd_programs(args) -> int:
                      f"{reu.program_status(p, today)} | {review} | {link} |")
     report = "\n".join(lines) + "\n"
     print(report)
+    for item in programs.review_queue(ROOT):
+        print(f"REVIEW: {item['title']} | {item['website']} | {item['reason']} | {item.get('deadlines', [])}")
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
             f.write(report)
@@ -310,7 +327,7 @@ def main(argv=None) -> int:
 
     u = sub.add_parser("update")
     u.add_argument("--fixtures", help="read API responses from this folder")
-    u.add_argument("--no-llm", action="store_true")
+    u.add_argument("--no-llm", action="store_true", help=argparse.SUPPRESS)  # legacy no-op
     u.add_argument("--check-links", action="store_true",
                    help="close manual jobs whose links 404")
     u.add_argument("--today", help="override the date (YYYY-MM-DD), for testing")
@@ -325,6 +342,7 @@ def main(argv=None) -> int:
     pr = sub.add_parser("programs")
     pr.add_argument("--today")
     pr.add_argument("--check-links", action="store_true")
+    pr.add_argument("--refresh", action="store_true", help="force directory and program checks")
     pr.set_defaults(fn=cmd_programs)
 
     n = sub.add_parser("reu")

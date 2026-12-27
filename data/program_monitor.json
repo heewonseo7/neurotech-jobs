@@ -1,0 +1,197 @@
+{
+  "programs": {},
+  "directories": {
+    "https://amgenscholars.com/us-program/": {
+      "status": "ok",
+      "last_success": "2026-12-26",
+      "seeded_from": "Official Amgen Scholars US directory; manually verified snapshot, awaiting live HTML parser refresh",
+      "entries": [
+        {
+          "title": "Amgen Scholars",
+          "host": "California Institute of Technology",
+          "location": "",
+          "website": "https://amgenscholars.com/university/caltech/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Columbia University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/columbia-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Duke University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/duke-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Harvard University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/harvard-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Johns Hopkins University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/johns-hopkins-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Stanford University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/stanford-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "University of California, Berkeley",
+          "location": "",
+          "website": "https://amgenscholars.com/university/university-of-california-berkeley/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "University of California, Los Angeles",
+          "location": "",
+          "website": "https://amgenscholars.com/university/university-of-california-los-angeles/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "University of California, San Francisco",
+          "location": "",
+          "website": "https://amgenscholars.com/university/university-of-california-san-francisco/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "University of North Carolina at Chapel Hill",
+          "location": "",
+          "website": "https://amgenscholars.com/university/university-of-north-carolina-at-chapel-hill/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "UT Southwestern Medical Center",
+          "location": "",
+          "website": "https://amgenscholars.com/university/ut-southwestern-medical-center/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Washington University in St. Louis",
+          "location": "",
+          "website": "https://amgenscholars.com/university/washington-university-in-st-louis/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        },
+        {
+          "title": "Amgen Scholars",
+          "host": "Yale University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/yale-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "2027-02-01",
+          "cycle": "2027"
+        }
+      ],
+      "candidates": [
+        {
+          "title": "Amgen Scholars",
+          "host": "Howard University",
+          "location": "",
+          "website": "https://amgenscholars.com/university/howard-university/",
+          "focus": "Biomedical research (check host lab)",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "verified_on": "2026-12-26",
+          "opens": "",
+          "deadline": "",
+          "cycle": "",
+          "reason": "Official directory lists conflicting program and application years; confirm with host"
+        }
+      ]
+    }
+  }
+}

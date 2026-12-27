@@ -5,7 +5,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import reu, site
+from . import programs, reu, site
 from .classify import TRACKS, is_listed
 from .models import Job
 
@@ -165,7 +165,7 @@ def research_block(root: Path, today: date | None = None) -> tuple[str, int]:
     Includes hand-kept summer programs and the saved NSF REU search. Empty if
     neither has anything to show yet.
     """
-    curated = reu.load_curated(root / reu.CURATED_PATH)
+    curated = programs.catalog(root)
     data = reu.load_cache(root / reu.CACHE_PATH)
     sites = reu.listed_sites(root, data) if data else []
     if not curated and not sites:

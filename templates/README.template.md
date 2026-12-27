@@ -34,6 +34,6 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 ## How this works
 
-A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json); the static job board uses [`data/opportunities.json`](data/opportunities.json). Curated recurring summer programs are tracked separately in [`data/summer_programs.yaml`](data/summer_programs.yaml), with cycle-specific deadlines and review dates. NSF awards are automatically refreshed weekly.
+A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json); the static job board uses [`data/opportunities.json`](data/opportunities.json). Curated recurring summer programs are tracked separately in [`data/summer_programs.yaml`](data/summer_programs.yaml), with cycle-specific deadlines and review dates. NSF awards and research directories are automatically refreshed weekly; curated program pages are monitored daily. The entire pipeline uses public sources and deterministic parsing, with no paid API or LLM.
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).

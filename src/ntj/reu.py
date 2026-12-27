@@ -299,13 +299,15 @@ def program_status(program: dict, today: date) -> str:
     """Never assume a recurring program is accepting applications."""
     if program.get("cycle") and int(program["cycle"]) < today.year:
         return "New cycle unverified"
+    if program.get("review_note"):
+        return program["review_note"]
     deadline = program.get("deadline")
     if deadline and deadline < today.isoformat():
         return "Deadline passed"
     if program.get("opens") and program["opens"] > today.isoformat():
         return "Upcoming"
     if deadline:
-        return "Deadline listed"
+        return "Directory deadline; check host" if program.get("source") == "directory" else "Deadline listed"
     return "Check website"
 
 
@@ -418,7 +420,7 @@ def render_research(data: dict | None, sites: list[dict],
     if curated:
         parts.append("### Summer programs\n")
         parts.append(
-            "Hand-picked undergraduate research programs in neuroscience and "
+            "Curated and directory-discovered undergraduate research programs in neuroscience and "
             "related biomedical fields. Check each site for eligibility and "
             "deadlines. Dates are for the stated cycle; a listed deadline is not confirmation that applications are open.\n"
         )

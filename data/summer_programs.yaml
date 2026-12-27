@@ -104,6 +104,7 @@ programs:
     website: https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program/admissions
     focus: Biomedical research
     cycle: 2027
+    deadline: 2027-02-02
     verified_on: 2026-12-26
   - title: Summer Undergraduate Research Fellowships (SURF)
     host: Caltech
@@ -125,6 +126,62 @@ programs:
     location: Philadelphia, PA
     website: https://curf.upenn.edu/content/penn-biomedical-graduate-studies-summer-undergraduate-internship-program
     focus: Biomedical research
+    cycle: 2027
+    deadline: 2027-02-03
+    verified_on: 2026-12-26
+
+  - title: Summer Neuroscience Internship Program (SNIP)
+    host: University of Florida
+    location: Gainesville, FL
+    website: https://neuroscience.ufl.edu/programs/neuroscience-ufl-edu-training-summer-neuroscience-internship-program/
+    focus: Neuroscience
+    cycle: 2027
+    deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: Vollum/NGP Undergraduate Summer Research Program
+    host: Oregon Health & Science University
+    location: Portland, OR
+    website: https://www.ohsu.edu/school-of-medicine/neuroscience-graduate-program/vollum-ngp-undergraduate-summer-research-program
+    focus: Neuroscience
+    cycle: 2027
+    opens: 2026-11-01
+    deadline: 2027-02-01
+    verified_on: 2026-12-26
+  - title: Salk Summer Undergraduate Research Fellowship (SURF)
+    host: Salk Institute
+    location: La Jolla, CA
+    website: https://www.salk.edu/about/our-community/research-and-training-opportunities/summer-research-opportunities/faq/
+    focus: Biological research
+    cycle: 2027
+    deadline: 2026-12-01
+    verified_on: 2026-12-26
+  - title: Gatsby Unit Project Research Internships (Summer / Autumn)
+    host: University College London
+    location: London, UK
+    website: https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies
+    focus: Theoretical neuroscience and machine learning
+    cycle: 2027
+    deadline: 2027-01-14
+    verified_on: 2026-12-26
+  - title: School of Life Sciences Summer Research Program
+    host: EPFL
+    location: Lausanne, Switzerland
+    website: https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/
+    focus: Life sciences, neuroengineering and computational neuroscience
+    cycle: 2027
+    deadline: 2026-11-15
+    verified_on: 2026-12-26
+  - title: Dana Foundation Neuroscience and Society Scholars (DNSS)
+    host: The Leadership Alliance
+    location: Multiple US sites
+    website: https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss
+    focus: Neuroscience and society
+    verified_on: 2026-12-26
+  - title: Summer of Translational Aging Research for Undergraduates (STAR U)
+    host: Columbia University
+    location: New York, NY
+    website: https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates
+    focus: Aging and neuroscience
     verified_on: 2026-12-26
 
 # Recurring discovery directories, not individual openings.

@@ -42,7 +42,7 @@ Wrong tag, dead link, or a role that doesn't belong here? Open a regular issue.
    gh label create new-company --color 1D76DB
    gh label create submission --color FBCA04
    ```
-3. Optional: add an `ANTHROPIC_API_KEY` repository secret to turn on LLM tagging for roles the rules can't place.
+3. No API key or paid service is required; unmatched roles remain visible under Other.
 4. Run **Actions → Update job list → Run workflow** once, then `python -m ntj check` locally to find any company slugs that need fixing.
 
 ## Working on the code
@@ -65,7 +65,7 @@ Layout:
 | `data/jobs.json` | Generated state: every open and recently closed job |
 | `src/ntj/fetchers.py` | One fetcher per ATS |
 | `src/ntj/classify.py` | Rule-based track, level and flag tagging |
-| `src/ntj/llm.py` | Optional LLM pass for jobs the rules can't place |
+| `src/ntj/programs.py` | Research directories and program-page monitoring |
 | `src/ntj/state.py` | Tracks first seen / closed dates across runs |
 | `src/ntj/render.py` | Builds README.md and EXPERIENCED.md |
 | `src/ntj/reu.py` | Weekly search for neuro-related NSF REU sites, builds NSF_REU.md |
@@ -86,10 +86,19 @@ Never advance last year's deadline automatically; leave uncertain dates blank.
 Set `nsf_award` if the same program is already in the NSF feed.
 Add new multi-institution discovery directories under `directories`.
 
-Run `python -m ntj programs --check-links` to review link health and outdated
-verification dates. A reachable page does not confirm that a program is open.
-Review the Leadership Alliance and Amgen directories during autumn recruiting
-season to find new programs and update next year's cycles.
+Run `PYTHONPATH=src python -m ntj programs --refresh` to force program-page
+and directory checks, or `python -m ntj programs --check-links` to audit links
+and outdated verification dates. The existing daily updater checks curated
+pages daily and supported directories weekly. Results are cached in
+`data/program_monitor.json`; explicit date labels and visible content/link
+hashes detect changes. Failed checks keep earlier results.
+
+The Amgen adapter lists explicitly dated host rows as broader biomedical
+opportunities, not verified neuroscience placements. Known SRTP/SSRP overlaps
+are suppressed. Leadership Alliance links matching research/neuroscience terms
+and ambiguous dates appear in the review queue (CLI and CI step summary) rather
+than being automatically promoted to active programs. Review official pages
+before inserting new or updated curated dates. No paid API or LLM is involved.
 
 ## Static job board
 
@@ -106,4 +115,4 @@ Open http://localhost:8000/docs/ to preview.
 
 For GitHub Pages, choose **Deploy from a branch**, then `main` and `/docs`
 in repository Settings → Pages. The daily update workflow commits the feed;
-the site reads that feed from the public repository. The program audit command is run manually.
+the site reads that feed from the public repository.

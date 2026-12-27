@@ -16,7 +16,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 - [New Grad & Entry-Level](#new-grad) (24)
 - [Postdoc & Academic](#postdoc) (0)
 - [Experienced roles](EXPERIENCED.md) (334)
-- [Research Opportunities](#research) (27)
+- [Research Opportunities](#research) (45)
 
 ### Legend
 
@@ -105,24 +105,42 @@ _Nothing open right now. Check back soon, or [add one](../../issues/new/choose).
 
 ### Summer programs
 
-Hand-picked undergraduate research programs in neuroscience and related biomedical fields. Check each site for eligibility and deadlines. Dates are for the stated cycle; a listed deadline is not confirmation that applications are open.
+Curated and directory-discovered undergraduate research programs in neuroscience and related biomedical fields. Check each site for eligibility and deadlines. Dates are for the stated cycle; a listed deadline is not confirmation that applications are open.
 
 | Program | Host | Deadline | Status |
 | --- | --- | --- | --- |
+| [Gatsby Unit Project Research Internships (Summer / Autumn)](https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies) | University College London<br><sub>London, UK</sub> | Jan 14, 2027 | Deadline listed |
 | [Summer Internship Program (SIP)](https://www.training.nih.gov/research-training/pb/sip/) | National Institutes of Health<br><sub>Multiple US campuses</sub> | Jan 26, 2027 | Deadline listed |
 | [BSG-MSRP-Bio (Biology and Neuroscience)](https://biology.mit.edu/program-details-bsg-msrp-bio/) | MIT<br><sub>Cambridge, MA</sub> | Jan 30, 2027 | Deadline listed |
 | [DARN / DENDRITES Summer Research](https://neuroscience.uchicago.edu/DARN-DENDRITES) | University of Chicago<br><sub>Chicago, IL</sub> | Jan 31, 2027 | Deadline listed |
+| [Amgen Scholars](https://amgenscholars.com/university/caltech/) | California Institute of Technology | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/columbia-university/) | Columbia University | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/duke-university/) | Duke University | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/harvard-university/) | Harvard University | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/johns-hopkins-university/) | Johns Hopkins University | Feb 1, 2027 | Directory deadline; check host |
+| [Vollum/NGP Undergraduate Summer Research Program](https://www.ohsu.edu/school-of-medicine/neuroscience-graduate-program/vollum-ngp-undergraduate-summer-research-program) | Oregon Health & Science University<br><sub>Portland, OR</sub> | Feb 1, 2027 | Deadline listed |
 | [SSRP / Amgen Scholars](https://biosciences.stanford.edu/pathways/ssrp-amgen-scholars-program/) | Stanford University<br><sub>Stanford, CA</sub> | Feb 1, 2027 | Deadline listed |
+| [Amgen Scholars](https://amgenscholars.com/university/ut-southwestern-medical-center/) | UT Southwestern Medical Center | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/university-of-california-berkeley/) | University of California, Berkeley | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/university-of-california-los-angeles/) | University of California, Los Angeles | Feb 1, 2027 | Directory deadline; check host |
 | [Summer Research Training Program (SRTP)](https://graduate.ucsf.edu/academics/srtp) | University of California, San Francisco<br><sub>San Francisco, CA</sub> | Feb 1, 2027 | Deadline listed |
+| [Summer Neuroscience Internship Program (SNIP)](https://neuroscience.ufl.edu/programs/neuroscience-ufl-edu-training-summer-neuroscience-internship-program/) | University of Florida<br><sub>Gainesville, FL</sub> | Feb 1, 2027 | Deadline listed |
+| [Amgen Scholars](https://amgenscholars.com/university/university-of-north-carolina-at-chapel-hill/) | University of North Carolina at Chapel Hill | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/washington-university-in-st-louis/) | Washington University in St. Louis | Feb 1, 2027 | Directory deadline; check host |
+| [Amgen Scholars](https://amgenscholars.com/university/yale-university/) | Yale University | Feb 1, 2027 | Directory deadline; check host |
+| [Summer Undergraduate Research Program (SURP)](https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program/admissions) | NYU Langone Health<br><sub>New York, NY</sub> | Feb 2, 2027 | Deadline listed |
 | [Carney Summer Scholars](https://carney.brown.edu/education-training/undergraduate/carney-summer-scholars) | Brown University<br><sub>Providence, RI</sub> | Feb 3, 2027 | Deadline listed |
 | [Summer Honors Undergraduate Research Program (SHURP)](https://shurp.hms.harvard.edu/) | Harvard Medical School<br><sub>Boston, MA</sub> | Feb 3, 2027 | Deadline listed |
 | [SYNAPSE Summer Internship Program](https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process) | Princeton Neuroscience Institute<br><sub>Princeton, NJ</sub> | Feb 3, 2027 | Deadline listed |
+| [Summer Undergraduate Internship Program (SUIP)](https://curf.upenn.edu/content/penn-biomedical-graduate-studies-summer-undergraduate-internship-program) | University of Pennsylvania<br><sub>Philadelphia, PA</sub> | Feb 3, 2027 | Deadline listed |
 | [Neuroscience Undergraduate Research Opportunity (NURO)](https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program) | University of Michigan<br><sub>Ann Arbor, MI</sub> | Feb 15, 2027 | Deadline listed |
 | [Summer Intensive Research Experience in Neuroscience (SIREN)](https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program) | University of Michigan<br><sub>Ann Arbor, MI</sub> | Feb 15, 2027 | Deadline listed |
 | [Summer Undergraduate Research Fellowships (SURF)](https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information) | Caltech<br><sub>Pasadena, CA</sub> | Feb 22, 2027 | Deadline listed |
 | [Summer Training as Research Scholars (STaRS)](https://www.bumc.bu.edu/gms/students/summer-training-as-research-scholars-program/) | Boston University<br><sub>Boston, MA</sub> | — | Check website |
-| [Summer Undergraduate Research Program (SURP)](https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program/admissions) | NYU Langone Health<br><sub>New York, NY</sub> | — | Check website |
-| [Summer Undergraduate Internship Program (SUIP)](https://curf.upenn.edu/content/penn-biomedical-graduate-studies-summer-undergraduate-internship-program) | University of Pennsylvania<br><sub>Philadelphia, PA</sub> | — | Check website |
+| [Summer of Translational Aging Research for Undergraduates (STAR U)](https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates) | Columbia University<br><sub>New York, NY</sub> | — | Check website |
+| [Dana Foundation Neuroscience and Society Scholars (DNSS)](https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss) | The Leadership Alliance<br><sub>Multiple US sites</sub> | — | Check website |
+| [School of Life Sciences Summer Research Program](https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/) | EPFL<br><sub>Lausanne, Switzerland</sub> | Nov 15, 2026 | Deadline passed |
+| [Salk Summer Undergraduate Research Fellowship (SURF)](https://www.salk.edu/about/our-community/research-and-training-opportunities/summer-research-opportunities/faq/) | Salk Institute<br><sub>La Jolla, CA</sub> | Dec 1, 2026 | Deadline passed |
 | [Cech Fellows Program (including Janelia)](https://www.hhmi.org/programs/cech-fellows/faq) | Howard Hughes Medical Institute<br><sub>Multiple US sites</sub> | Dec 17, 2026 | Deadline passed |
 
 ### More program directories
@@ -162,6 +180,6 @@ Found automatically by searching the NSF Award Search API for active "REU Site" 
 
 ## How this works
 
-A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json); the static job board uses [`data/opportunities.json`](data/opportunities.json). Curated recurring summer programs are tracked separately in [`data/summer_programs.yaml`](data/summer_programs.yaml), with cycle-specific deadlines and review dates. NSF awards are automatically refreshed weekly.
+A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json); the static job board uses [`data/opportunities.json`](data/opportunities.json). Curated recurring summer programs are tracked separately in [`data/summer_programs.yaml`](data/summer_programs.yaml), with cycle-specific deadlines and review dates. NSF awards and research directories are automatically refreshed weekly; curated program pages are monitored daily. The entire pipeline uses public sources and deterministic parsing, with no paid API or LLM.
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
