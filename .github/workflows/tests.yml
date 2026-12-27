@@ -4,7 +4,7 @@ on:
   pull_request: {}
   push:
     branches: [main]
-    paths: [src/**, tests/**]
+    paths: [src/**, tests/**, docs/**, .github/workflows/tests.yml]
 
 jobs:
   test:
@@ -18,3 +18,15 @@ jobs:
       - run: python -m pytest -q
       - name: Check companies.yaml parses
         run: python -c "import yaml; d = yaml.safe_load(open('companies.yaml')); assert all('name' in c and 'ats' in c for c in d['companies'])"
+
+  board-ui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Check listing UI, keyboard, touch and responsive layouts
+        run: python -m unittest discover -s tests -p test_board_ui.py -v
