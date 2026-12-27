@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Find neurotechnology jobs, internships and summer research programs.">
+<title>Neurotech Jobs</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--paper:#fff;--ink:#182130;--muted:#657181;--line:#dfe4eb;--accent:#244ec9;--soft:#eaf0fc}
+@media(prefers-color-scheme:dark){:root{--bg:#171b22;--paper:#202630;--ink:#e7ecf6;--muted:#aeb9cb;--line:#343e4e;--accent:#9bb3ff;--soft:#303e62}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent)}a:hover{text-decoration:underline}header{border-bottom:1px solid var(--line);background:var(--paper)}.wrap{max-width:1060px;margin:auto;padding:0 28px}.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:750;letter-spacing:-.04em;font-size:22px;text-decoration:none;color:var(--ink)}.navlinks{display:flex;gap:18px;align-items:center;font-size:13px}.navlinks a{text-decoration:none;color:var(--muted)}main{padding-top:52px!important;padding-bottom:60px!important}h1{font-size:clamp(36px,6vw,60px);line-height:1.08;letter-spacing:-.055em;margin:0 0 12px;font-weight:750}p{color:var(--muted);margin:0 0 20px}.intro{max-width:660px;font-size:17px}.filters{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;margin:30px 0 22px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}label{display:block;font-size:12px;font-weight:650;color:var(--muted);margin-bottom:5px}input,select{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:10px}input:focus,select:focus,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.tab{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--paper);padding:7px 12px;cursor:pointer}.tab[aria-pressed=true]{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:650}.meta{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:13px;margin-bottom:10px;gap:10px}.list{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}.listing{padding:17px 20px;display:grid;grid-template-columns:1fr auto;gap:14px;border-bottom:1px solid var(--line);align-items:center}.listing:last-child{border-bottom:0}.listing h2{font-size:17px;line-height:1.35;margin:2px 0 5px;font-weight:680}.listing h2 a{text-decoration:none;color:var(--ink)}.listing h2 a:hover{color:var(--accent)}.company{font-size:12px;color:var(--muted);font-weight:650}.detail{color:var(--muted);display:flex;gap:6px 12px;flex-wrap:wrap;font-size:13px}.tag{font-size:12px;background:var(--soft);color:var(--accent);padding:4px 8px;border-radius:4px;font-weight:600}.right{text-align:right;display:flex;flex-direction:column;gap:5px}.date{color:var(--muted);font-size:12px}.empty{padding:28px;color:var(--muted)}.note{font-size:13px;color:var(--muted);margin:20px 0}.directories{padding:22px 0}.directories h2{font-size:16px}.directories a{margin-right:18px;display:inline-block;font-size:14px}footer{margin-top:25px;border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:13px}@media(max-width:650px){.wrap{padding:0 16px}.nav{height:62px}.filters{grid-template-columns:1fr 1fr}.filters>div:first-child{grid-column:1/-1}.listing{padding:15px;grid-template-columns:1fr}.right{text-align:left;flex-direction:row;align-items:center}.navlinks{gap:10px}main{padding-top:32px!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="./">neurotech jobs.</a><nav class="navlinks" aria-label="Public links"><a href="https://github.com/heewonseo7/neurotech-jobs">GitHub</a><a href="https://github.com/heewonseo7/neurotech-jobs/issues/new/choose">Contribute</a></nav></div></header>
+<main class="wrap">
+<h1>Find your next opportunity.</h1>
+<p class="intro">Jobs, internships, and research programs in brain-computer interfaces, neural engineering, and neuroscience.</p>
+<div class="filters">
+<div><label for="search">Search</label><input id="search" type="search" placeholder="Role, organization, location…"></div>
+<div><label for="track">Discipline</label><select id="track"><option value="">All disciplines</option></select></div>
+<div><label for="sort">Sort</label><select id="sort"><option value="latest">Newest / approaching deadline</option><option value="host">Organization A–Z</option></select></div>
+</div>
+<div class="tabs" id="tabs" role="group" aria-label="Opportunity type"></div>
+<div class="meta"><span id="count" role="status">Loading opportunities…</span><span id="updated"></span></div>
+<div id="list" class="list"><div class="empty">Loading listings…</div></div>
+<p class="note">Listings reflect the last successful source check, not a guarantee of availability. Unknown dates are shown rather than guessed. NSF funding records are not application deadlines.</p>
+<section class="directories" id="directories" hidden><h2>Explore more research programs</h2><div id="directory-links"></div></section>
+<footer>Open-source data · <a href="https://raw.githubusercontent.com/heewonseo7/neurotech-jobs/main/data/opportunities.json">JSON feed</a> · <a href="https://github.com/heewonseo7/neurotech-jobs/issues/new/choose">Suggest an opportunity</a></footer>
+<noscript><p>JavaScript is required to search the board. Browse the <a href="https://github.com/heewonseo7/neurotech-jobs">GitHub listings</a> instead.</p></noscript>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const tabs = [["all","All"],["intern","Internships"],["entry","Entry-level"],["experienced","Experienced"],["academic","Academic"],["program","Summer research"],["reu","NSF REU"]];
+let rows=[], selected="all";
+const el = (tag, cls, text) => {const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
+function link(title,url){const a=el("a","",title);try{const u=new URL(url);if(["http:","https:"].includes(u.protocol))a.href=u.href;}catch{}return a;}
+function category(r){if(r.kind!=="job")return r.kind;return {Intern:"intern",Entry:"entry",Postdoc:"academic",Mid:"experienced",Senior:"experienced"}[r.level]||"academic";}
+function status(r){
+ if(r.kind==="job") return r.source_status==="error"||r.source_status==="empty_pending"?"Source check pending":"";
+ return r.status||"";
+}
+function render(){
+ const q=$("search").value.trim().toLowerCase(), t=$("track").value;
+ const results=rows.filter(r=>(selected==="all"||category(r)===selected)&&(!t||r.track===t)&&q.split(/\s+/).every(w=>[r.title,r.host,r.location,r.track,r.level,r.kind,r.status,...(r.flags||[])].join(" ").toLowerCase().includes(w)));
+ const key=r=>r.kind==="program"?(r.status==="Deadline passed"||r.status==="New cycle unverified"?"2":"0")+(r.deadline||"9999"):"1"+(r.posted||r.first_seen||"");
+ results.sort((a,b)=>$("sort").value==="host"?a.host.localeCompare(b.host)||a.title.localeCompare(b.title):a.kind==="job"&&b.kind==="job"?key(b).localeCompare(key(a)):key(a).localeCompare(key(b)));
+ $("count").textContent=results.length+" "+(results.length===1?"opportunity":"opportunities");
+ $("list").replaceChildren();
+ if(!results.length){$("list").append(el("div","empty","No matching opportunities. Try a broader search."));return;}
+ const frag=document.createDocumentFragment();
+ for(const r of results){
+  const row=el("article","listing"), left=el("div"), right=el("div","right");
+  left.append(el("div","company",r.host));const h=el("h2");h.append(link(r.title,r.url));left.append(h);
+  const detail=el("div","detail");for(const s of [r.location,r.track,...(r.flags||[]).map(f=>f.replaceAll("_"," ")),status(r)].filter(Boolean))detail.append(el("span","",s));left.append(detail);
+  right.append(el("span","tag",r.kind==="job"?r.level:r.kind==="reu"?"NSF REU":"Summer research"));let date=r.kind==="job"?(r.posted?"Posted "+r.posted:"Posting date unknown"):r.deadline?"Deadline "+r.deadline:r.kind==="reu"?"Check program site":"Deadline unverified";
+  right.append(el("span","date",date));row.append(left,right);frag.append(row);
+ }
+ $("list").append(frag);
+}
+for(const [id,label] of tabs){const b=el("button","tab",label);b.type="button";b.setAttribute("aria-pressed",id===selected);b.addEventListener("click",()=>{selected=id;for(const x of $("tabs").children)x.setAttribute("aria-pressed",x===b);render()});$("tabs").append(b)}
+for(const id of ["search","track","sort"])$(id).addEventListener(id==="search"?"input":"change",render);
+const remoteFeed="https://raw.githubusercontent.com/heewonseo7/neurotech-jobs/main/data/opportunities.json";
+const local = ["localhost","127.0.0.1"].includes(location.hostname);
+fetch(local?"../data/opportunities.json":remoteFeed).then(r=>{if(!r.ok)throw Error("Could not load data");return r.json()}).then(data=>{
+ rows=data.listings;$("updated").textContent="Updated "+data.updated;
+ for(const track of [...new Set(rows.map(r=>r.track).filter(Boolean))].sort()){const o=el("option","",track);o.value=track;$("track").append(o)}
+ for(const d of data.directories||[])$("directory-links").append(link(d.title,d.website));
+ $("directories").hidden=!(data.directories||[]).length;
+ render();
+}).catch(()=>{$("count").textContent="Listings unavailable";$("list").replaceChildren(el("div","empty","Could not load the job feed. Try the GitHub repository or refresh later."))});
+</script>
+</body>
+</html>

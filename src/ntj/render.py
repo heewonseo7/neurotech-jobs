@@ -5,7 +5,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import reu
+from . import reu, site
 from .classify import TRACKS, is_listed
 from .models import Job
 
@@ -96,8 +96,6 @@ def visible(jobs, today: date, include_all_for: set[str]) -> list[Job]:
     for j in jobs:
         if not is_listed(j, include_all=j.company in include_all_for):
             continue
-        if not is_recent(j, today):
-            continue
         if j.active or (j.closed_at and j.closed_at >= cutoff):
             out.append(j)
     return out
@@ -161,7 +159,7 @@ SECTIONS = [
 ]
 
 
-def research_block(root: Path) -> tuple[str, int]:
+def research_block(root: Path, today: date | None = None) -> tuple[str, int]:
     """The README's research section and how many programs it lists.
 
     Includes hand-kept summer programs and the saved NSF REU search. Empty if
@@ -172,7 +170,7 @@ def research_block(root: Path) -> tuple[str, int]:
     sites = reu.listed_sites(root, data) if data else []
     if not curated and not sites:
         return "", 0
-    section = reu.render_research(data, sites, curated)
+    section = reu.render_research(data, sites, curated, today, reu.load_directories(root / reu.CURATED_PATH))
     return f'<a id="research"></a>\n\n{section}', len(curated) + len(sites)
 
 
@@ -222,7 +220,7 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
         "# Experienced Neurotech Roles\n",
         f"Mid-level and senior roles, grouped by track. Updated {today.isoformat()}. "
         "Internships and new grad roles are in the [README](README.md). "
-        f"Only postings from the last {MAX_AGE_DAYS} days are shown.\n",
+        "All active listings are shown, including older and undated postings.\n",
     ]
     toc = []
     sections = []
@@ -241,5 +239,6 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
 def write_all(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> None:
     template = (root / "templates" / "README.template.md").read_text()
     (root / "README.md").write_text(
-        render_readme(jobs, today, companies, template, research_block(root)))
+        render_readme(jobs, today, companies, template, research_block(root, today)))
     (root / "EXPERIENCED.md").write_text(render_experienced(jobs, today, companies))
+    site.write(root, jobs, today, companies)

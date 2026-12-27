@@ -74,3 +74,36 @@ Layout:
 | `src/ntj/issues.py` | Turns issue-form submissions into data changes |
 
 If a role gets the wrong track or level, the fix usually goes in the rules in `classify.py`. Add a test case in `tests/test_classify.py` along with the change.
+
+
+## Summer research programs
+
+Add recurring programs (whether NSF-funded or not) to `data/summer_programs.yaml`.
+Use a permanent official program page, the host and location, and research focus.
+Only set `cycle`, `opens`, and `deadline` when the official page or application
+portal confirms them. Use `verified_on` for the date you reviewed the source.
+Never advance last year's deadline automatically; leave uncertain dates blank.
+Set `nsf_award` if the same program is already in the NSF feed.
+Add new multi-institution discovery directories under `directories`.
+
+Run `python -m ntj programs --check-links` to review link health and outdated
+verification dates. A reachable page does not confirm that a program is open.
+Review the Leadership Alliance and Amgen directories during autumn recruiting
+season to find new programs and update next year's cycles.
+
+## Static job board
+
+The dependency-free frontend lives in `docs/index.html`, and the renderer
+writes its data feed to `data/opportunities.json` from the same job state and
+research registry used by the README. Preview locally:
+
+```sh
+PYTHONPATH=src python -m ntj render
+python -m http.server 8000
+```
+
+Open http://localhost:8000/docs/ to preview.
+
+For GitHub Pages, choose **Deploy from a branch**, then `main` and `/docs`
+in repository Settings → Pages. The daily update workflow commits the feed;
+the site reads that feed from the public repository. The program audit command is run manually.

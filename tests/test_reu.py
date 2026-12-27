@@ -254,6 +254,7 @@ def test_load_and_render_curated_programs(tmp_path):
         "location": "San Francisco, CA",
         "website": "https://graduate.ucsf.edu/academics/srtp",
         "deadline": "2027-02-01",
+        "opens": "", "cycle": "", "focus": "", "verified_on": "",
     }]
     text = reu.render_research(
         {"updated": "2026-11-28", "sites": reu.filter_sites([STRONG])},

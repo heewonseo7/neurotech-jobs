@@ -6,7 +6,7 @@ A self-updating list of internships, new grad roles, and research positions in *
 
 <sub>{{TRACKS}}</sub>
 
-Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. Only postings from the last {{MAX_AGE}} days are shown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
+Jobs are pulled every day straight from company career pages, so closed roles disappear on their own. All active relevant postings are shown, including older and undated roles. A blank age means the original posting date is unknown. Anything the bot misses (lab positions, postdocs, smaller startups) comes from the community.
 
 > 🙌 **Know of a role or a company we're missing?** [Submit a job](../../issues/new?template=new_job.yml) or [suggest a company](../../issues/new?template=new_company.yml). It takes 30 seconds, and a bot turns it into a PR.
 
@@ -18,7 +18,7 @@ Jobs are pulled every day straight from company career pages, so closed roles di
 
 | | |
 | --- | --- |
-| 🔥 | Posted in the last 7 days |
+| 🔥 | Posted or first discovered in the last 7 days |
 | 🛂 | Does not offer visa sponsorship |
 | 🇺🇸 | Requires U.S. citizenship or clearance |
 | 🏠 | Remote |
@@ -34,6 +34,6 @@ Tags are detected automatically from the posting, so double-check them on the jo
 
 ## How this works
 
-A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json) if you want to build something on top of it.
+A [GitHub Action](.github/workflows/update.yml) runs daily. It reads each company's public job board or careers page, tags each role by track and level, and rewrites this file. The raw data lives in [`data/jobs.json`](data/jobs.json); the static job board uses [`data/opportunities.json`](data/opportunities.json). Curated recurring summer programs are tracked separately in [`data/summer_programs.yaml`](data/summer_programs.yaml), with cycle-specific deadlines and review dates. NSF awards are automatically refreshed weekly.
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
