@@ -16,10 +16,8 @@ Found automatically by searching the NSF Award Search API for active "REU Site" 
 | [Human Neuroscience Techniques and Training](https://reu.neuroscience.gatech.edu/) | Georgia Institute of Technology<br><sub>Atlanta, GA</sub> | 2025–2028 | [2447695](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2447695) |
 | [Genomics and Neuroscience](https://www.medschool.lsuhsc.edu/mgi/reu.aspx) | LSU Health New Orleans<br><sub>New Orleans, LA</sub> | 2024–2027 | [2349224](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349224) |
 | [Neural Science](https://www.cns.nyu.edu/undergrad/surp/) | New York University<br><sub>New York, NY</sub> | 2025–2028 | [2447707](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2447707) |
-| [SYNAPSE (Princeton Neuroscience Institute)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2547564) | Princeton University<br><sub>Princeton, NJ</sub> | 2026–2029 | [2547564](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2547564) |
 | [Summer Institute in Neuroscience](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349460) | University of California, Irvine<br><sub>Irvine, CA</sub> | 2025–2028 | [2349460](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2349460) |
 | [Cognition and Early Development (MSPICED)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445518) | University of Michigan<br><sub>Ann Arbor, MI</sub> | 2025–2028 | [2445518](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2445518) |
-| [Summer Intensive Research Experiences in Neuroscience (SIREN)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548105) | University of Michigan<br><sub>Ann Arbor, MI</sub> | 2026–2029 | [2548105](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548105) |
 | [Neuroscience](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548462) | University of Missouri<br><sub>Columbia, MO</sub> | 2026–2029 | [2548462](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2548462) |
 
 ### Related

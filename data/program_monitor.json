@@ -1,197 +1,413 @@
 {
-  "programs": {},
   "directories": {
     "https://amgenscholars.com/us-program/": {
-      "status": "ok",
-      "last_success": "2026-12-26",
-      "seeded_from": "Official Amgen Scholars US directory; manually verified snapshot, awaiting live HTML parser refresh",
-      "entries": [
-        {
-          "title": "Amgen Scholars",
-          "host": "California Institute of Technology",
-          "location": "",
-          "website": "https://amgenscholars.com/university/caltech/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Columbia University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/columbia-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Duke University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/duke-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Harvard University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/harvard-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Johns Hopkins University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/johns-hopkins-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Stanford University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/stanford-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "University of California, Berkeley",
-          "location": "",
-          "website": "https://amgenscholars.com/university/university-of-california-berkeley/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "University of California, Los Angeles",
-          "location": "",
-          "website": "https://amgenscholars.com/university/university-of-california-los-angeles/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "University of California, San Francisco",
-          "location": "",
-          "website": "https://amgenscholars.com/university/university-of-california-san-francisco/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "University of North Carolina at Chapel Hill",
-          "location": "",
-          "website": "https://amgenscholars.com/university/university-of-north-carolina-at-chapel-hill/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "UT Southwestern Medical Center",
-          "location": "",
-          "website": "https://amgenscholars.com/university/ut-southwestern-medical-center/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Washington University in St. Louis",
-          "location": "",
-          "website": "https://amgenscholars.com/university/washington-university-in-st-louis/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        },
-        {
-          "title": "Amgen Scholars",
-          "host": "Yale University",
-          "location": "",
-          "website": "https://amgenscholars.com/university/yale-university/",
-          "focus": "Biomedical research (check host lab)",
-          "source": "directory",
-          "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "2027-02-01",
-          "cycle": "2027"
-        }
-      ],
       "candidates": [
         {
-          "title": "Amgen Scholars",
+          "cycle": "",
+          "deadline": "",
+          "focus": "Biomedical research (check host lab)",
           "host": "Howard University",
           "location": "",
-          "website": "https://amgenscholars.com/university/howard-university/",
-          "focus": "Biomedical research (check host lab)",
+          "opens": "",
+          "reason": "Program dates and deadline disagree",
           "source": "directory",
           "source_url": "https://amgenscholars.com/us-program/",
-          "verified_on": "2026-12-26",
-          "opens": "",
-          "deadline": "",
-          "cycle": "",
-          "reason": "Official directory lists conflicting program and application years; confirm with host"
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/howard-university"
         }
-      ]
+      ],
+      "digest": "ce7b2a28512ba6f0e4dcefdbab5e137cb31c3979613a297385059214faaf15d2",
+      "entries": [
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "California Institute of Technology",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/caltech"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Columbia University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/columbia-university"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Duke University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/duke-university"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Harvard University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/harvard-university"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Johns Hopkins University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/johns-hopkins-university"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Stanford University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/stanford-university"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "University of California, Berkeley",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/university-of-california-berkeley"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "University of California, Los Angeles",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/university-of-california-los-angeles"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "University of California, San Francisco",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/university-of-california-san-francisco"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "University of North Carolina at Chapel Hill",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/university-of-north-carolina-at-chapel-hill"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "UT Southwestern Medical Center",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/ut-southwestern-medical-center"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Washington University in St. Louis",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/washington-university-in-st-louis"
+        },
+        {
+          "cycle": "2027",
+          "deadline": "2027-02-01",
+          "focus": "Biomedical research (check host lab)",
+          "host": "Yale University",
+          "location": "",
+          "opens": "",
+          "source": "directory",
+          "source_url": "https://amgenscholars.com/us-program/",
+          "title": "Amgen Scholars",
+          "verified_on": "2026-12-27",
+          "website": "https://amgenscholars.com/university/yale-university"
+        }
+      ],
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "seeded_from": "Official Amgen Scholars US directory; manually verified snapshot, awaiting live HTML parser refresh",
+      "status": "ok"
+    },
+    "https://theleadershipalliance.org/summer-research-early-identification-program": {
+      "candidates": [
+        {
+          "reason": "Confirm program, cycle and eligibility",
+          "source_url": "https://theleadershipalliance.org/summer-research-early-identification-program",
+          "title": "The Dana Foundation Neuroscience and Society Scholars (DNSS)",
+          "website": "https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss"
+        }
+      ],
+      "digest": "39e90cbb3518f3db99eb1a4ad51ccd88b4af1304f9d833b1974266350bdfce7c",
+      "entries": [],
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "status": "ok"
+    }
+  },
+  "programs": {
+    "https://biology.mit.edu/program-details-bsg-msrp-bio/": {
+      "deadlines": [
+        "2027-01-30"
+      ],
+      "digest": "9ac2b71241a6c8945d24d239eeade99128730bf77c6a58a82170b72a4194acc1",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://biosciences.stanford.edu/pathways/ssrp-amgen-scholars-program/": {
+      "deadlines": [
+        "2027-02-01"
+      ],
+      "digest": "992f156832097938862e97d16f0bb2af8252e0fbbda611ce80175d6ab7203101",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://carney.brown.edu/education-training/undergraduate/carney-summer-scholars": {
+      "deadlines": [],
+      "digest": "1aa9433b2149fd26c6efe77f9a799b656582fc6bd20641061e961af4ecce88e0",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://curf.upenn.edu/content/penn-biomedical-graduate-studies-summer-undergraduate-internship-program": {
+      "deadlines": [],
+      "digest": "56e9a19d72648fb859f6dc11e6056517f38cd9fc29e1c2b214b509d79512ac90",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://graduate.ucsf.edu/academics/srtp": {
+      "deadlines": [
+        "2027-02-01"
+      ],
+      "digest": "96c0d12dc493b9c5d941c3d642e80fe70299e07f0f2475a9d879685a0cac634a",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program/admissions": {
+      "deadlines": [
+        "2027-02-02"
+      ],
+      "digest": "7efc03718cee59397a62efab38d1195365ad14e52d69f122613d63b8581d5080",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program": {
+      "error": "failed after 1 tries: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program (HTTP Error 403: Forbidden)",
+      "last_checked": "2026-12-27",
+      "status": "error"
+    },
+    "https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program": {
+      "error": "failed after 1 tries: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program (HTTP Error 403: Forbidden)",
+      "last_checked": "2026-12-27",
+      "status": "error"
+    },
+    "https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates": {
+      "error": "failed after 1 tries: https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates (HTTP Error 403: Forbidden)",
+      "last_checked": "2026-12-27",
+      "status": "error"
+    },
+    "https://neuroscience.uchicago.edu/DARN-DENDRITES": {
+      "deadlines": [
+        "2027-01-31"
+      ],
+      "digest": "ce61bc0a5be842d065e91d05b73fb2f080a5707857ff2f26233f12ca448fb40a",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://neuroscience.ufl.edu/programs/neuroscience-ufl-edu-training-summer-neuroscience-internship-program/": {
+      "deadlines": [],
+      "digest": "53cf9ffc7e2b7b99567da07ee9497a1ed0db6c2a0138b133abe3b0d73dca5b9b",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process": {
+      "error": "failed after 1 tries: https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process (HTTP Error 403: Forbidden)",
+      "last_checked": "2026-12-27",
+      "status": "error"
+    },
+    "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information": {
+      "deadlines": [],
+      "digest": "c76e6dcc55b98a071041d3ba0258424ea83ec52d83568da104eb1a2d4184b4a2",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://shurp.hms.harvard.edu/": {
+      "error": "failed after 1 tries: https://shurp.hms.harvard.edu/ (HTTP Error 403: Forbidden)",
+      "last_checked": "2026-12-27",
+      "status": "error"
+    },
+    "https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss": {
+      "deadlines": [],
+      "digest": "607116d161994b7bf1b38969191b04b71e3e3659d7a9e307d0815cef8d83a323",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://www.bumc.bu.edu/gms/students/summer-training-as-research-scholars-program/": {
+      "deadlines": [],
+      "digest": "fc52511fd292787ce6eb9a228a148e6662bb104de120cfb8d3403754bf713f80",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/": {
+      "deadlines": [
+        "2026-11-15"
+      ],
+      "digest": "15614a878145edda89ec89a2148964351d7b3768a7813abd6e1b15b0a13bdac1",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://www.hhmi.org/programs/cech-fellows/faq": {
+      "deadlines": [
+        "2026-12-17"
+      ],
+      "digest": "6c28340466dd379d5b3e8e018e8c899bed6e0fb767dec2ca649b4e5265028d3d",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://www.ohsu.edu/school-of-medicine/neuroscience-graduate-program/vollum-ngp-undergraduate-summer-research-program": {
+      "deadlines": [],
+      "digest": "b50f839364de038e913cec6699aa3105577a4f78799a6bf8c80876b0f6fab4e3",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://www.salk.edu/about/our-community/research-and-training-opportunities/summer-research-opportunities/faq/": {
+      "deadlines": [],
+      "digest": "6392fb47f704dc8d9db6bcaa7676dc7de1454d56b6acd6a19602510df6e29cfd",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "Could not confirm published deadline; check site",
+      "status": "ok"
+    },
+    "https://www.training.nih.gov/research-training/pb/sip/": {
+      "deadlines": [
+        "2027-01-26"
+      ],
+      "digest": "f560ff719dcefae6fde69d94742a7ad74cfacd58b6fb0e0b741ab858ef723024",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
+    },
+    "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies": {
+      "deadlines": [
+        "2027-01-14"
+      ],
+      "digest": "d88bea87347b69a08bbb4329178a6913a24c3eda7c349890ef41af8d8fe20467",
+      "last_changed": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "last_success": "2026-12-27",
+      "review": "",
+      "status": "ok"
     }
   }
 }
