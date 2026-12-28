@@ -50,3 +50,9 @@ def test_partial_drop_resets_on_recovery_or_error():
     assert records[key]["error_since"] == "2026-12-24"
     assert not health.record(records, key, date(2026, 12, 26), 1, 19)
     assert health.record(records, key, date(2026, 12, 27), 1, 2)
+
+
+def test_review_warning_does_not_replace_deadline_status():
+    program = {"cycle": "2027", "deadline": "2027-02-01", "review_note": "Check dates"}
+    assert reu.program_status(program, date(2027, 2, 1)) == "Deadline listed"
+    assert reu.program_status(program, date(2027, 2, 2)) == "Deadline passed"

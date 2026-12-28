@@ -16,6 +16,8 @@ def job(title, desc="", dept="", loc=""):
     ("Senior Data Platform Architect (BCI & Neuroscience)", "Software"),
     ("Electrical Engineer, Implant Embedded Systems", "Hardware & Embedded"),
     ("Firmware Engineer", "Hardware & Embedded"),
+    ("Digital IC Design Engineer Intern", "Hardware & Embedded"),
+    ("Research Technician", "Neuroscience & Research"),
     ("Mixed Signal IC Design Engineer", "Hardware & Embedded"),
     ("Mechanical Engineer, Implant", "Mechanical & Manufacturing"),
     ("Microfabrication Engineer", "Mechanical & Manufacturing"),
@@ -50,6 +52,11 @@ def test_track(title, track):
     ("Electrical Engineer", "0-2 years experience", "Entry"),
     ("Electrical Engineer", "Recent graduates welcome", "Entry"),
     ("Electrical Engineer", "", "Mid"),
+    ("Veterinary Pathologist", "1 year of experience", "Mid"),
+    ("Neurosurgeon Resident", "0-1 years required", "Mid"),
+    ("Senior Research Assistant", "", "Senior"),
+    ("Software Engineer", "5+ years of experience required. One-time bonus after 1 year.", "Mid"),
+    ("Firmware Engineer", "8 years of embedded development experience. 1 year warranty.", "Senior"),
 ])
 def test_level(title, desc, level):
     assert job(title, desc).level == level
@@ -77,3 +84,20 @@ def test_min_years():
     assert min_years_required("5+ years, ideally 7 years") == 5
     assert min_years_required("no numbers") is None
     assert min_years_required("founded 100 years ago") is None
+    assert min_years_required("Anniversary bonus after 1 year.") is None
+    assert min_years_required("0–2 years of relevant experience") == 0
+
+
+def test_hybrid_is_not_remote_unless_a_remote_location_is_offered():
+    role = Job(company="Acme", title="Scientist", url="https://x", remote=True,
+               location="Cambridge, MA - Hybrid")
+    assert "remote" not in classify(role).flags
+    role.location += " / United States - Remote"
+    assert "remote" in classify(role).flags
+
+
+def test_unknown_level_survives_storage_without_changing_feed_bucket():
+    role = job("Firmware Engineer")
+    assert role.level == "Mid" and role.level_unspecified
+    assert Job.from_dict(role.to_dict()).level_unspecified
+    assert not job("Firmware Engineer", "3 years of experience").level_unspecified

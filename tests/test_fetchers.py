@@ -223,3 +223,10 @@ def test_neurable_direct_careers_page():
     for broken in ("", row + network.replace('href="', 'href="https://other.example')):
         with pytest.raises(FetchError, match="incomplete Neurable"):
             fetch_company(company, fake({url: broken}))
+
+
+def test_ashby_hybrid_workplace_overrides_generic_remote_flag():
+    url = "https://api.ashbyhq.com/posting-api/job-board/co?includeCompensation=true"
+    posting = {"title": "Engineer", "jobUrl": "https://example.org/engineer",
+               "workplaceType": "Hybrid", "isRemote": True}
+    assert not one("ashby", {url: {"jobs": [posting]}}).remote

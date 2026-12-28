@@ -22,6 +22,7 @@ class Job:
     # filled in by the classifier
     track: str = ""
     level: str = ""
+    level_unspecified: bool = False
     flags: list[str] = field(default_factory=list)
 
     # filled in by state tracking
@@ -48,6 +49,8 @@ class Job:
     def to_dict(self, include_description: bool = False) -> dict[str, Any]:
         d = asdict(self)
         d["id"] = self.id
+        if not self.level_unspecified:
+            d.pop("level_unspecified")
         if not include_description:
             d.pop("description", None)
         return d

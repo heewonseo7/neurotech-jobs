@@ -67,7 +67,9 @@ def manual_jobs(today: date) -> list[Job]:
         )
         classify.classify(job)
         # submitter's labels win over the rules
-        job.level = m.get("level") or job.level
+        if m.get("level"):
+            job.level = m["level"]
+            job.level_unspecified = False
         job.track = m.get("track") or job.track
         out.append(job)
     return out

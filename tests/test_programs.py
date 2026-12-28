@@ -94,3 +94,11 @@ def test_program_status_directory_deadline_is_not_open_confirmation():
     record = {"deadline": "2027-02-01", "cycle": "2027", "source": "directory"}
     assert reu.program_status(record, TODAY) == "Directory deadline; check host"
     assert reu.program_status(record, date(2027, 2, 2)) == "Deadline passed"
+
+
+def test_public_catalog_uses_the_current_cycle_and_includes_deadline_day(monkeypatch, tmp_path):
+    future = {"cycle": "2027", "deadline": "2027-02-01", "review_note": "Check site"}
+    old = {"cycle": "2026", "deadline": None}
+    monkeypatch.setattr(programs, "catalog", lambda root: [old, future])
+    assert programs.current_programs(tmp_path, date(2027, 2, 1)) == [future]
+    assert not programs.current_programs(tmp_path, date(2027, 2, 2))

@@ -84,11 +84,12 @@ def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> 
         rows.append({
             "id": job.id, "title": job.title, "host": job.company, "url": job.url,
             "location": job.location, "kind": "job", "level": job.level,
+            "level_unspecified": job.level_unspecified, "baseline": job.baseline,
             "track": job.track, "flags": job.flags, "posted": job.posted_at,
             "first_seen": job.first_seen, "last_seen": job.last_seen,
             "source_status": record.get("status", "unreported"),
         })
-    curated = programs.catalog(root)
+    curated = programs.current_programs(root, today)
     cache = reu.load_cache(root / reu.CACHE_PATH)
     for p in curated:
         rows.append({
@@ -97,6 +98,7 @@ def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> 
             "track": p["focus"] or "Neuroscience & Research",
             "deadline": p["deadline"], "cycle": p["cycle"],
             "status": reu.program_status(p, today), "verified_on": p["verified_on"],
+            "review_note": p.get("review_note"),
             "source_url": p.get("source_url", p["website"]),
         })
     if cache:

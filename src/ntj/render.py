@@ -9,7 +9,7 @@ from . import health, programs, reu, site, state
 from .classify import TRACKS, is_listed
 from .models import Job
 
-# Postings older than this are hidden from the lists (they stay in jobs.json).
+# Reporting threshold only. A confirmed opening stays visible regardless of age.
 MAX_AGE_DAYS = 60
 SHOW_CLOSED_DAYS = 7
 NEW_DAYS = 7
@@ -165,7 +165,7 @@ def research_block(root: Path, today: date | None = None) -> tuple[str, int]:
     Includes hand-kept summer programs and the saved NSF REU search. Empty if
     neither has anything to show yet.
     """
-    curated = programs.catalog(root)
+    curated = programs.current_programs(root, today or date.today())
     data = reu.load_cache(root / reu.CACHE_PATH)
     sites = reu.listed_sites(root, data) if data else []
     if not curated and not sites:
@@ -195,18 +195,12 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
     if section:
         toc.append(f"- [Research Opportunities](#research) ({n_sites})")
 
-    by_track = {t: 0 for t in TRACKS}
-    for j in open_jobs:
-        by_track[j.track] = by_track.get(j.track, 0) + 1
-    track_line = " · ".join(f"{t} {n}" for t, n in by_track.items() if n)
-
     n_companies = len({j.company for j in open_jobs})
     return (template
             .replace("{{UPDATED}}", today.isoformat())
             .replace("{{MAX_AGE}}", str(MAX_AGE_DAYS))
             .replace("{{COUNT}}", str(len(open_jobs)))
             .replace("{{COMPANIES}}", str(n_companies))
-            .replace("{{TRACKS}}", track_line or "none yet")
             .replace("{{TOC}}", "\n".join(toc))
             .replace("{{TABLES}}", "\n".join(body))
             .replace("{{RESEARCH}}", section))
@@ -218,7 +212,7 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
     shown = [j for j in visible(jobs, today, include_all) if j.level in {"Mid", "Senior"}]
     parts = [
         "# Experienced Neurotech Roles\n",
-        f"Mid-level and senior roles, grouped by track. Updated {today.isoformat()}. "
+        f"Mid-level, senior and unspecified roles by discipline. Updated {today.isoformat()}. "
         "Internships and new grad roles are in the [README](README.md). "
         "All active listings are shown, including older and undated postings.\n",
     ]

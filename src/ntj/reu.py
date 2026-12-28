@@ -299,8 +299,6 @@ def program_status(program: dict, today: date) -> str:
     """Never assume a recurring program is accepting applications."""
     if program.get("cycle") and int(program["cycle"]) < today.year:
         return "New cycle unverified"
-    if program.get("review_note"):
-        return program["review_note"]
     deadline = program.get("deadline")
     if deadline and deadline < today.isoformat():
         return "Deadline passed"
@@ -333,7 +331,10 @@ def _curated_table(programs: list[dict], today: date) -> str:
         if p["location"]:
             host += f"<br><sub>{_cell(p['location'])}</sub>"
         deadline = _format_deadline(p["deadline"]) if p["deadline"] else "—"
-        lines.append(f"| [{name}]({_link(p['website'])}) | {host} | {deadline} | {program_status(p, today)} |")
+        status = program_status(p, today)
+        if p.get("review_note"):
+            status += " · Verify dates"
+        lines.append(f"| [{name}]({_link(p['website'])}) | {host} | {deadline} | {status} |")
     return "\n".join(lines) + "\n"
 
 
@@ -420,9 +421,7 @@ def render_research(data: dict | None, sites: list[dict],
     if curated:
         parts.append("### Summer programs\n")
         parts.append(
-            "Curated and directory-discovered undergraduate research programs in neuroscience and "
-            "related biomedical fields. Check each site for eligibility and "
-            "deadlines. Dates are for the stated cycle; a listed deadline is not confirmation that applications are open.\n"
+            "Check each program for eligibility and current application dates.\n"
         )
         parts.append(_curated_table(curated, today))
     if directories:
@@ -432,12 +431,9 @@ def render_research(data: dict | None, sites: list[dict],
     if data is not None and sites:
         heading = "### NSF REU Sites\n" if curated else ""
         intro = (
-            "Found automatically by searching the NSF Award Search API for active "
-            "\"REU Site\" awards and keeping those about neuroscience, neuroengineering "
-            f"or brain-computer interfaces. Last searched {data['updated']}. Most NSF "
-            "REUs require U.S. citizenship or permanent residency. The years show when "
-            "an award is funded, **not** application deadlines, so check each site. "
-            "🧠 marks sites that mention BCIs or neurotechnology.\n"
+            f"Funding periods from NSF · Last searched {data['updated']}. "
+            "Check each site for application deadlines. Most require U.S. citizenship or permanent residency. "
+            "🧠 marks BCI and neurotechnology sites.\n"
         )
         if heading:
             parts.append(heading)

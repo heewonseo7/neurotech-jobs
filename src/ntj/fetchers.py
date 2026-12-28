@@ -138,7 +138,7 @@ def fetch_ashby(company: dict, get: Getter) -> list[Job]:
             department=j.get("team") or j.get("department") or "",
             description=j.get("descriptionPlain") or strip_html(j.get("descriptionHtml")),
             posted_at=to_iso_date(j.get("publishedAt")),
-            remote=bool(j.get("isRemote")) or j.get("workplaceType") == "Remote",
+            remote=(j["workplaceType"] == "Remote" if j.get("workplaceType") else bool(j.get("isRemote"))),
             source="ashby",
             source_id=str(j.get("id", "")),
         ))
