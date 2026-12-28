@@ -138,7 +138,7 @@ def fetch_ashby(company: dict, get: Getter) -> list[Job]:
             department=j.get("team") or j.get("department") or "",
             description=j.get("descriptionPlain") or strip_html(j.get("descriptionHtml")),
             posted_at=to_iso_date(j.get("publishedAt")),
-            remote=bool(j.get("isRemote")) or j.get("workplaceType") == "Remote",
+            remote=(j["workplaceType"] == "Remote" if j.get("workplaceType") else bool(j.get("isRemote"))),
             source="ashby",
             source_id=str(j.get("id", "")),
         ))
@@ -411,6 +411,25 @@ def fetch_kula(company: dict, get: Getter) -> list[Job]:
 
 
 # --- Science Corp -----------------------------------------------------------------
+_NEURABLE_URL = "https://www.neurable.com/careers"
+_NEURABLE_ROW = re.compile(
+    r'<div class="career3_title-heading">\s*<div[^>]*>([^<]+)</div>\s*'
+    r'<div[^>]*>([^<]+)</div>\s*</div>\s*<a [^>]*href="(/career/[\w-]+)"')
+
+
+def fetch_neurable(company: dict, get: Getter) -> list[Job]:
+    page = get(_NEURABLE_URL, text=True)
+    rows = _NEURABLE_ROW.findall(page)
+    if not rows or len(rows) != page.count('class="career3_title-heading"'):
+        raise FetchError("incomplete Neurable careers page")
+    return [
+        Job(company=company["name"], title=strip_html(title),
+            url=urljoin(_NEURABLE_URL, path), location=strip_html(location),
+            source="neurable", source_id=path.rsplit("/", 1)[-1])
+        for title, location, path in rows if "talent-network" not in path
+    ]
+
+
 _SCIENCE_URL = "https://science.xyz/careers/open-positions/"
 _SCIENCE_SECTION = re.compile(r"<article id=.*?<h3[^>]*>(.*?)</h3>(.*?)</article>", re.S)
 _SCIENCE_ROW = re.compile(
@@ -453,6 +472,7 @@ FETCHERS: dict[str, Callable[[dict, Getter], list[Job]]] = {
     "adp": fetch_adp,
     "kula": fetch_kula,
     "science": fetch_science,
+    "neurable": fetch_neurable,
 }
 
 

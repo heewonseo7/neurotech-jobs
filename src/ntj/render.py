@@ -5,11 +5,12 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import programs, reu, site
+from . import health, programs, reu, site, state
 from .classify import TRACKS, is_listed
+from .locations import compact_locations
 from .models import Job
 
-# Postings older than this are hidden from the lists (they stay in jobs.json).
+# Reporting threshold only. A confirmed opening stays visible regardless of age.
 MAX_AGE_DAYS = 60
 SHOW_CLOSED_DAYS = 7
 NEW_DAYS = 7
@@ -21,42 +22,11 @@ FLAG_EMOJI = {
     "phd": "🎓",
 }
 
-US_STATES = {
-    "alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR",
-    "california": "CA", "colorado": "CO", "connecticut": "CT", "delaware": "DE",
-    "florida": "FL", "georgia": "GA", "hawaii": "HI", "idaho": "ID",
-    "illinois": "IL", "indiana": "IN", "iowa": "IA", "kansas": "KS",
-    "kentucky": "KY", "louisiana": "LA", "maine": "ME", "maryland": "MD",
-    "massachusetts": "MA", "michigan": "MI", "minnesota": "MN", "mississippi": "MS",
-    "missouri": "MO", "montana": "MT", "nebraska": "NE", "nevada": "NV",
-    "new hampshire": "NH", "new jersey": "NJ", "new mexico": "NM", "new york": "NY",
-    "north carolina": "NC", "north dakota": "ND", "ohio": "OH", "oklahoma": "OK",
-    "oregon": "OR", "pennsylvania": "PA", "rhode island": "RI",
-    "south carolina": "SC", "south dakota": "SD", "tennessee": "TN", "texas": "TX",
-    "utah": "UT", "vermont": "VT", "virginia": "VA", "washington": "WA",
-    "west virginia": "WV", "wisconsin": "WI", "wyoming": "WY",
-    "district of columbia": "DC",
-}
-_COUNTRY_SUFFIX = re.compile(r",?\s*(?:united states(?: of america)?|usa|us)\s*$", re.I)
-
-
 def short_location(loc: str) -> str:
-    """'Fremont, California, United States / Austin, Texas' -> 'Fremont, CA +1'."""
-    if not loc:
+    places = compact_locations(loc)
+    if not places:
         return ""
-    parts = [p.strip() for p in re.split(r"\s*(?:/|;|\|)\s*", loc) if p.strip()]
-    cleaned = []
-    for p in parts:
-        p = _COUNTRY_SUFFIX.sub("", p).strip(", ")
-        bits = [b.strip() for b in p.split(",")]
-        # abbreviate states but never the city ("New York, New York" -> "New York, NY")
-        bits = bits[:1] + [US_STATES.get(b.lower(), b) for b in bits[1:]]
-        s = ", ".join(b for b in bits if b)
-        if s and s not in cleaned:
-            cleaned.append(s)
-    if not cleaned:
-        return "USA" if loc else ""
-    return cleaned[0] + (f" +{len(cleaned) - 1}" if len(cleaned) > 1 else "")
+    return places[0] + (f" +{len(places) - 1}" if len(places) > 1 else "")
 
 
 def job_date(job: Job) -> str:
@@ -165,7 +135,7 @@ def research_block(root: Path, today: date | None = None) -> tuple[str, int]:
     Includes hand-kept summer programs and the saved NSF REU search. Empty if
     neither has anything to show yet.
     """
-    curated = programs.catalog(root)
+    curated = programs.current_programs(root, today or date.today())
     data = reu.load_cache(root / reu.CACHE_PATH)
     sites = reu.listed_sites(root, data) if data else []
     if not curated and not sites:
@@ -195,18 +165,12 @@ def render_readme(jobs: list[Job], today: date, companies: list[dict],
     if section:
         toc.append(f"- [Research Opportunities](#research) ({n_sites})")
 
-    by_track = {t: 0 for t in TRACKS}
-    for j in open_jobs:
-        by_track[j.track] = by_track.get(j.track, 0) + 1
-    track_line = " · ".join(f"{t} {n}" for t, n in by_track.items() if n)
-
     n_companies = len({j.company for j in open_jobs})
     return (template
             .replace("{{UPDATED}}", today.isoformat())
             .replace("{{MAX_AGE}}", str(MAX_AGE_DAYS))
             .replace("{{COUNT}}", str(len(open_jobs)))
             .replace("{{COMPANIES}}", str(n_companies))
-            .replace("{{TRACKS}}", track_line or "none yet")
             .replace("{{TOC}}", "\n".join(toc))
             .replace("{{TABLES}}", "\n".join(body))
             .replace("{{RESEARCH}}", section))
@@ -218,7 +182,7 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
     shown = [j for j in visible(jobs, today, include_all) if j.level in {"Mid", "Senior"}]
     parts = [
         "# Experienced Neurotech Roles\n",
-        f"Mid-level and senior roles, grouped by track. Updated {today.isoformat()}. "
+        f"Mid-level, senior and unspecified roles by discipline. Updated {today.isoformat()}. "
         "Internships and new grad roles are in the [README](README.md). "
         "All active listings are shown, including older and undated postings.\n",
     ]
@@ -237,6 +201,8 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
 
 
 def write_all(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> None:
+    sources = health.load(root / "data/source_health.json")
+    jobs = [j for j in jobs if not health.is_stale(j, sources.get(state.source_key(j), {}), today)]
     template = (root / "templates" / "README.template.md").read_text()
     (root / "README.md").write_text(
         render_readme(jobs, today, companies, template, research_block(root, today)))

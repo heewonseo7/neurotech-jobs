@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id);
-const tabs = [["all","All"],["intern","Internships"],["entry","Entry-level"],["experienced","Experienced"],["academic","Academic"],["program","Summer research"],["reu","NSF REU"]];
+const tabs = [["all","All"],["intern","Internships"],["entry","Entry-level"],["experienced","Other jobs"],["academic","Academic"],["program","Summer research"],["reu","NSF directory"]];
 const pageSize = 30;
 let rows = [], selected = "all", page = 1, updated = "", logoDomains = {}, logoAssets = {};
 const absentLogos = new Set();
@@ -30,13 +30,13 @@ function enhanceSelect(id) {
   menu.id = id + "-menu";
   menu.setAttribute("role", "listbox");
   menu.setAttribute("aria-label", label);
-  menu.tabIndex = -1;
+  menu.tabIndex = 0;
   menu.hidden = true;
   let active = 0, buffer = "", typedAt = 0;
   const options = () => Array.from(menu.children);
   function sync() {
     const chosen = select.options[select.selectedIndex];
-    value.textContent = chosen?.dataset.short || chosen?.textContent || "";
+    value.textContent = chosen?.textContent || "";
     trigger.setAttribute("aria-label", label + ": " + (chosen?.textContent || ""));
     trigger.title = chosen?.textContent || "";
     trigger.classList.toggle("is-filtered", select.selectedIndex > 0);
@@ -198,38 +198,62 @@ function deadlineGroup(r) {
   if (deadlinePassed(r) || r.status === "New cycle unverified") return 4;
   return r.deadline ? 1 : 2;
 }
+function postingDate(r) {
+  return r.posted || (r.baseline ? "" : r.first_seen) || "";
+}
 function compareLatest(a,b) {
   const g = deadlineGroup(a) - deadlineGroup(b);
   if (g) return g;
-  if (a.kind === "job" && b.kind === "job") return (b.posted || b.first_seen || "").localeCompare(a.posted || a.first_seen || "") || a.host.localeCompare(b.host);
+  if (a.kind === "job" && b.kind === "job") return postingDate(b).localeCompare(postingDate(a)) || a.host.localeCompare(b.host);
+  if (a.kind === "reu" && b.kind === "reu") return (a.award_end || "9999").localeCompare(b.award_end || "9999") || a.host.localeCompare(b.host);
   return (a.deadline || "9999").localeCompare(b.deadline || "9999") || a.host.localeCompare(b.host) || a.title.localeCompare(b.title);
 }
 function indexRows() {
   const index = rows.map(r => ({
     listing: r, category: category(r),
     keyword: [r.title,r.host,r.location,r.track,r.level,r.kind,r.status,...(r.flags || [])].join(" ").toLowerCase(),
-    location: [r.location,...(r.flags || [])].join(" ").toLowerCase()
+    location: [r.location, r.location_short, ...(r.flags || [])].join(" ").toLowerCase()
   }));
   sortedRows.latest = index.slice().sort((a,b) => compareLatest(a.listing,b.listing));
   sortedRows.host = index.slice().sort((a,b) => a.listing.host.localeCompare(b.listing.host) || a.listing.title.localeCompare(b.listing.title));
   filterKey = "";
 }
 function dateDetails(r) {
-  if (r.kind === "job") return [r.posted ? formatDate(r.posted) : "Not specified", ["error","empty_pending"].includes(r.source_status) ? "Source check pending" : "", false];
-  if (r.kind === "reu") return ["Check program site", "Funding record", false];
-  const status = r.status || "";
-  if (deadlinePassed(r)) return [r.deadline ? formatDate(r.deadline) : "Deadline passed", "Past deadline; check site", true];
-  if (!r.deadline) return ["Check program site", status === "Check website" ? "" : status, false];
-  return [formatDate(r.deadline), status === "Deadline listed" ? "" : status, status !== "Deadline listed"];
+  if (r.kind === "reu") return [r.award_end ? formatDate(r.award_end) : "See site", "Funding ends"];
+  if (r.kind === "program") {
+    if (deadlinePassed(r)) return [formatDate(r.deadline), "Deadline passed", true];
+    if (r.review_note || r.status?.includes("check host")) return [formatDate(r.deadline) || "See site", "Verify deadline", true];
+    if (r.status === "Upcoming") return [formatDate(r.deadline) || "See site", "Upcoming"];
+    return r.deadline ? [formatDate(r.deadline), "Deadline"] : ["See site"];
+  }
+  const pending = ["error","empty_pending","partial_pending"].includes(r.source_status);
+  if (pending) return [r.last_seen ? "Seen " + formatDate(r.last_seen) : "Unknown", "Check pending", true];
+  if (!r.posted) {
+    if (postingDate(r)) return [formatDate(r.first_seen), "First seen"];
+    return [formatDate(r.last_seen) || "Unknown", r.last_seen && "Last seen"];
+  }
+  const old = Date.parse(updated) - Date.parse(r.posted) > 60 * 86400000;
+  return [formatDate(r.posted), old && r.last_seen ? "Last seen " + formatDate(r.last_seen) : "Posted"];
 }
 function refreshTabs() {
-  for (const b of $("tabs").children) {
+  for (const [index, b] of Array.from($("tabs").children).entries()) {
     const id = b.dataset.tab;
     const n = rows.filter(r => id === "all" || category(r) === id).length;
     b.setAttribute("aria-pressed", id === selected);
     setText(b.querySelector(".tab-count"), feedReady ? String(n) : "");
     b.hidden = id !== "all" && n === 0;
+    const option = $("mobile-type").options[index];
+    option.textContent = b.firstElementChild.textContent + " (" + n + ")";
+    option.hidden = b.hidden;
   }
+  $("mobile-type").value = selected;
+  const defaultSort = $("sort").options[0];
+  const labels = {reu: "Funding end", program: "Deadline first"};
+  defaultSort.textContent = labels[selected] || "Newest first";
+  sortMenu.refresh();
+  const headings = {all: "Date", program: "Deadline", reu: "Funding ends"};
+  setText($("date-heading"), headings[selected] || "Posted");
+  $("list").dataset.type = selected;
 }
 function getListing(r) {
   if (rowCache.has(r)) return rowCache.get(r);
@@ -241,17 +265,24 @@ function getListing(r) {
   roleText.append(h,el("div","company",r.host));
   role.append(organizationLogo(r.host),roleText);
   const location = el("div","location");
-  location.append(el("div","primary",r.location || "See listing"));
+  location.append(el("div","primary",r.location_short || r.location || "See listing"));
   const flags = (r.flags || []).map(f=>f.replaceAll("_"," ")).filter(f=>!(r.location || "").toLowerCase().includes(f.toLowerCase()));
   if (flags.length) location.append(el("div","secondary",flags.join(", ")));
-  const label = r.kind === "job" ? ({Intern:"Internship",Entry:"Entry-level",Mid:"Mid-level",Senior:"Senior",Postdoc:"Postdoc"}[r.level] || r.level || "Job") : r.kind === "reu" ? "NSF REU" : "Summer research";
+  const levels = {Intern: "Internship", Entry: "Entry-level", Mid: "Mid-level", Senior: "Senior", Postdoc: "Postdoc"};
+  const label = r.kind === "job" ? (levels[r.level] || r.level || "Job")
+    : r.kind === "reu" ? "NSF REU" : "Summer research";
   const kind = el("div","type");
-  kind.append(el("div","primary",label));
-  if (r.track) kind.append(el("div","secondary",r.track));
+  kind.append(el("div","primary",r.track || label));
+  if (r.track && !r.level_unspecified) kind.append(el("div","secondary",label));
   const date = el("div","date");
   const [value,desc,uncertain] = dateDetails(r);
   date.append(el("div","primary",value));
-  if (desc) date.append(el("div","secondary"+(uncertain?" uncertain":""),desc));
+  if (desc) {
+    const caption = el("div", "secondary" + (uncertain ? " uncertain" : ""), desc);
+    if (["Posted", "Deadline", "Funding ends"].includes(desc)) caption.classList.add("date-label");
+    if (r.posted && desc !== "Posted" && !uncertain) date.classList.add("old");
+    date.append(caption);
+  }
   row.append(role,location,kind,date);
   rowCache.set(r, row);
   return row;
@@ -287,13 +318,30 @@ function render() {
   }
   const totalPages = Math.max(1, Math.ceil(results.length/pageSize));
   page = Math.max(1, Math.min(page,totalPages));
-  setText($("count"), results.length + " " + (results.length === 1 ? "listing" : "listings"));
+  const total = results.length + (results.length === 1 ? " listing" : " listings");
+  setText($("count"), total);
+  setText($("show-results"), "Show " + total);
+  const activeFilters = [l, t, sort !== "latest"].filter(Boolean).length;
+  setText($("filters"), activeFilters ? "Filters · " + activeFilters : "Filters");
+  saveFilters();
   $("clear").hidden = selected === "all" && !q && !l && !t && sort === "latest";
   $("pages").hidden = results.length <= pageSize;
   setText($("page-label"), results.length ? ((page-1)*pageSize+1)+"–"+Math.min(page*pageSize,results.length)+" of "+results.length : "");
   $("prev").disabled = page === 1;
   $("next").disabled = page === totalPages;
   updateList(results.slice((page-1)*pageSize,page*pageSize));
+}
+const filterFields = ["search", "location-search", "track", "sort"];
+function saveFilters() {
+  const params = new URLSearchParams();
+  if (selected !== "all") params.set("type", selected);
+  for (const id of filterFields) {
+    const value = $(id).value;
+    if (value && !(id === "sort" && value === "latest")) params.set(id, value);
+  }
+  if (page > 1) params.set("page", page);
+  const query = params.size ? "?" + params : "";
+  if (query !== location.search) history.replaceState(null, "", location.pathname + query + location.hash);
 }
 // Coalesce rapid text edits into at most one update per animation frame.
 function scheduleRender() {
@@ -305,24 +353,44 @@ function flushRender() {
   renderFrame = 0;
   render();
 }
+function selectType(type) {
+  selected = type;
+  page = 1;
+  refreshTabs();
+  flushRender();
+}
+$("mobile-type").addEventListener("change", event => selectType(event.target.value));
 for (const [id,label] of tabs) {
+  $("mobile-type").add(new Option(label, id));
   const b = el("button","tab");
   b.type = "button";
   b.dataset.tab = id;
   b.append(el("span","",label),el("span","tab-count"));
-  b.addEventListener("click",()=>{selected=id;page=1;refreshTabs();flushRender()});
+  b.addEventListener("click", () => selectType(id));
   $("tabs").append(b);
 }
-refreshTabs();
 const trackMenu = enhanceSelect("track"), sortMenu = enhanceSelect("sort");
+refreshTabs();
 for (const id of ["search","location-search"]) {
   $(id).addEventListener("input", event => { if (!event.isComposing) scheduleRender(); });
   $(id).addEventListener("compositionend", scheduleRender);
 }
 for (const id of ["track","sort"]) $(id).addEventListener("change",()=>{page=1;flushRender();});
-$("search-form").addEventListener("submit",event=>{event.preventDefault();page=1;flushRender();});
+function expandFilters(open) {
+  $("filters").setAttribute("aria-expanded", String(open));
+  if (!open) $("filters").focus({preventScroll: true});
+}
+$("filters").addEventListener("click", () => expandFilters($("filters").getAttribute("aria-expanded") !== "true"));
+$("search-form").addEventListener("submit", event => {
+  event.preventDefault();
+  if ($("filters").getAttribute("aria-expanded") === "true") expandFilters(false);
+  page = 1;
+  flushRender();
+});
 $("clear").addEventListener("click",()=>{
-  selected="all";page=1;$("search").value="";$("location-search").value="";$("track").value="";$("sort").value="latest";trackMenu.sync();sortMenu.sync();refreshTabs();flushRender();
+  $("search-form").reset();
+  trackMenu.sync();
+  selectType("all");
 });
 for (const [id,delta] of [["prev",-1],["next",1]]) $(id).addEventListener("click",()=>{
   page+=delta;flushRender();$("list").scrollIntoView({block:"start"});
@@ -340,10 +408,19 @@ fetch(local?"../data/opportunities.json":remoteFeed,{cache:"no-cache"})
     for(const track of [...new Set(rows.map(r=>r.track).filter(Boolean))].sort()){
       const o=el("option","",track);o.value=track;$("track").append(o);
     }
+    const params = new URLSearchParams(location.search);
+    const type = params.get("type");
+    if (rows.some(r => category(r) === type)) selected = type;
+    page = Math.max(1, parseInt(params.get("page"), 10) || 1);
+    for (const id of filterFields) {
+      if (params.has(id)) $(id).value = params.get(id);
+      if ($(id).selectedIndex === -1) $(id).selectedIndex = 0;
+    }
     trackMenu.refresh();
     for(const d of data.directories||[]) $("directory-links").append(link(d.title,d.website));
     $("directories").hidden=!(data.directories||[]).length;
-    refreshTabs();flushRender();
+    refreshTabs();
+    flushRender();
   })
   .catch(()=>{
     $("count").textContent="Listings unavailable";

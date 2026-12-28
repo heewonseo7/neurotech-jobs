@@ -112,7 +112,7 @@ class BoardUI(unittest.TestCase):
         search = page.locator("#search")
         location = page.locator("#location-search")
         track = page.get_by_role("button", name="Discipline: All disciplines")
-        sort = page.get_by_role("button", name="Sort by: Newest / nearest deadline")
+        sort = page.get_by_role("button", name="Sort by: Newest first")
         bounds = search.bounding_box()
         search.click()
         expect(search).to_be_focused()
@@ -163,6 +163,9 @@ class BoardUI(unittest.TestCase):
                 page.set_viewport_size({"width": width, "height": height})
                 page.evaluate("window.scrollTo(0,0)")
                 self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+                filters = page.locator("#filters")
+                if filters.is_visible() and filters.get_attribute("aria-expanded") == "false":
+                    filters.click()
                 for label in ("Discipline", "Sort by"):
                     trigger = page.get_by_role("button", name=re.compile("^" + re.escape(label) + ":"))
                     trigger.click()
@@ -175,17 +178,74 @@ class BoardUI(unittest.TestCase):
                     expect(menu).to_be_hidden()
                 self.assertTrue(page.locator(".filter-value").last.evaluate("(node) => node.scrollWidth <= node.clientWidth + 1"))
 
+    def test_shared_category_and_pagination(self):
+        page = self.page
+        if len(LISTINGS) > 30:
+            page.locator("#next").click()
+            expect(page).to_have_url(re.compile("page=2"))
+            page.reload()
+            expect(page.locator("#page-label")).to_have_text(re.compile("^31"))
+        tab = page.locator(".tab:visible").nth(1)
+        category = tab.get_attribute("data-tab")
+        tab.click()
+        expect(page).to_have_url(self.url + "?type=" + category)
+        page.set_viewport_size({"width": 390, "height": 844})
+        page.reload()
+        expect(page.locator("#mobile-type")).to_have_value(category)
+        page.locator("#mobile-type").select_option("all")
+        expect(page.locator("#count")).to_have_text(listing_count(len(LISTINGS)))
+        expect(page).to_have_url(self.url)
+
+    def test_row_links_and_date_labels(self):
+        page = self.page
+        entries = [
+            {"host": "Lab", "title": "Older job", "kind": "job", "level": "Intern",
+             "posted": "2025-09-16", "last_seen": "2026-12-27", "url": "https://example.org/job"},
+            {"host": "Lab", "title": "Undated job", "kind": "job", "level": "Mid",
+             "first_seen": "2026-12-26", "baseline": True, "last_seen": "2026-12-27",
+             "level_unspecified": True, "track": "Software", "url": "https://example.org/other"},
+            {"host": "Lab", "title": "Research", "kind": "program",
+             "deadline": "2027-01-01", "review_note": "Check", "url": "https://example.org/program"},
+            {"host": "Lab", "title": "Grant", "kind": "reu",
+             "award_end": "2027-12-31", "url": "https://example.org/award"},
+        ]
+        page.route("**/opportunities.json", lambda route: route.fulfill(
+            json={"updated": "2026-12-27", "listings": entries}))
+        page.reload()
+        expect(page.locator("#count")).to_have_text("4 listings")
+        rows = page.locator(".listing")
+        expect(rows.nth(0).locator(".date")).to_contain_text("Sep 16, 2025")
+        expect(rows.nth(0).locator(".date")).to_contain_text("Last seen Dec 27, 2026")
+        expect(rows.nth(1).locator(".date")).to_contain_text("Last seen")
+        expect(rows.nth(1)).not_to_contain_text("Mid-level")
+        expect(rows.nth(2)).to_contain_text("Verify deadline")
+        expect(rows.nth(3)).to_contain_text("Funding ends")
+        # The far edge of the row activates the same native link as the title.
+        page.route("https://example.org/job", lambda route: route.fulfill(body="Job"))
+        box = rows.first.bounding_box()
+        page.mouse.click(box["x"] + box["width"] - 8, box["y"] + 20)
+        expect(page).to_have_url("https://example.org/job")
+
     def test_touch_selection(self):
         context = self.browser.new_context(viewport={"width":390,"height":844}, is_mobile=True, has_touch=True)
         try:
             page = context.new_page()
             page.goto(self.url)
             expect(page.locator("#count")).to_have_text(listing_count(len(LISTINGS)))
+            expect(page.locator("#location-search")).to_be_hidden()
+            self.assertLess(page.locator(".listing h2").first.bounding_box()["y"], 330)
+            page.locator("#filters").tap()
             page.get_by_role("button", name="Discipline: All disciplines").tap()
             menu = page.get_by_role("listbox", name="Discipline")
             chosen = menu.get_by_role("option").nth(1).inner_text()
             menu.get_by_role("option").nth(1).tap()
             total = sum(row.get("track") == chosen for row in LISTINGS)
             expect(page.locator("#count")).to_have_text(listing_count(total))
+            page.locator("#show-results").tap()
+            expect(page.locator("#location-search")).to_be_hidden()
+            expect(page.locator("#filters")).to_be_focused()
+            page.reload()
+            expect(page.locator("#count")).to_have_text(listing_count(total))
+            expect(page.locator("#track")).to_have_value(chosen)
         finally:
             context.close()

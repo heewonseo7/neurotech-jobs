@@ -308,6 +308,11 @@ def catalog(root: Path) -> list[dict]:
     return rows
 
 
+def current_programs(root: Path, today: date) -> list[dict]:
+    return [p for p in catalog(root)
+            if reu.program_status(p, today) not in {"Deadline passed", "New cycle unverified"}]
+
+
 def review_queue(root: Path) -> list[dict]:
     data = load(root)
     known = {canonical_url(p["website"]) for p in catalog(root)}

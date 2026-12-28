@@ -14,29 +14,35 @@
 <body>
 <main class="wrap">
   <header class="header">
-    <div>
-      <h1>Neurotech jobs</h1>
-      <p class="intro">Jobs, internships and research programs in neurotechnology, updated daily.</p>
-    </div>
+    <h1>
+      <svg viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" aria-hidden="true">
+        <path d="M3 20v3m6-9v12m6-21v30m6-24v18m6-13v8m6-16v24m6-15v6"/>
+      </svg>
+      Neurotech jobs
+    </h1>
     <nav aria-label="Links">
       <a href="https://github.com/heewonseo7/neurotech-jobs">GitHub</a>
-      <a href="https://github.com/heewonseo7/neurotech-jobs/issues/new/choose">Submit a listing</a>
+      <a href="https://github.com/heewonseo7/neurotech-jobs/issues/new/choose" aria-label="Submit a listing">Submit<span> a listing</span></a>
     </nav>
   </header>
   <section aria-label="Opportunity listings">
     <div class="tabs" id="tabs" role="group" aria-label="Opportunity type"></div>
+    <select id="mobile-type" aria-label="Opportunity type"></select>
     <form class="search-form" id="search-form" role="search">
-      <div class="search-field"><label for="search">Keyword</label><input id="search" type="search" placeholder="Title, company or research topic" autocomplete="off"></div>
-      <div class="search-field"><label for="location-search">Location</label><input id="location-search" type="search" placeholder="City, country or remote" autocomplete="off"></div>
-      <div class="select-control"><label for="track">Discipline</label><select id="track"><option value="">All disciplines</option></select></div>
-      <div class="select-control"><label for="sort">Sort by</label><select id="sort"><option value="latest" data-short="Date / deadline">Newest / nearest deadline</option><option value="host">Organization A–Z</option></select></div>
-      <button type="submit" hidden>Search</button>
+      <div class="search-field"><label for="search">Keyword</label><input id="search" type="search" placeholder="Role, company or topic" autocomplete="off"></div>
+      <button class="mobile-control" id="filters" type="button" aria-expanded="false" aria-controls="extra-filters">Filters</button>
+      <div id="extra-filters">
+        <div class="search-field"><label for="location-search">Location</label><input id="location-search" type="search" placeholder="City, country or remote" autocomplete="off"></div>
+        <div class="select-control"><label for="track">Discipline</label><select id="track"><option value="">All disciplines</option></select></div>
+        <div class="select-control"><label for="sort">Sort by</label><select id="sort"><option value="latest">Newest first</option><option value="host">Organization A–Z</option></select></div>
+        <button class="mobile-control" id="show-results" type="submit">Show results</button>
+      </div>
     </form>
     <div class="toolbar">
       <div class="meta-left"><span id="count" role="status">Loading listings…</span><button type="button" class="clear" id="clear" hidden>Clear filters</button></div>
       <span id="updated"></span>
     </div>
-    <div class="columns" aria-hidden="true"><span>Role / organization</span><span>Location</span><span>Type / discipline</span><span>Posted / deadline</span></div>
+    <div class="columns" aria-hidden="true"><span>Role and organization</span><span>Location</span><span>Discipline</span><span id="date-heading">Date</span></div>
     <div id="list" class="list"><div class="empty">Loading listings…</div></div>
     <div class="pages" id="pages" hidden>
       <span class="page-label" id="page-label"></span>
@@ -45,7 +51,8 @@
   </section>
   <footer>
     <div class="footer-row">
-      <p class="note">Listings reflect the last source check. Verify application deadlines and availability on the official site. NSF REU records indicate funding, not an application deadline.</p>
+      <p class="note">Check each listing for availability and deadlines. NSF dates show funding periods.</p>
+      <a class="mobile-github" href="https://github.com/heewonseo7/neurotech-jobs">GitHub</a>
       <a href="https://raw.githubusercontent.com/heewonseo7/neurotech-jobs/main/data/opportunities.json">JSON data</a>
     </div>
     <section class="directories" id="directories" hidden><h2>Research directories</h2><span id="directory-links"></span></section>

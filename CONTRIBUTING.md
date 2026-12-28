@@ -27,7 +27,7 @@ To find the job board, click "Apply" on any of the company's postings and look a
 | `jobs.polymer.co/acme` | Polymer |
 | `acme.recruitee.com` | Recruitee |
 
-Only postings from the last 60 days appear in the lists (`MAX_AGE_DAYS` in `src/ntj/render.py`). That includes submitted jobs, and roles whose source gives no posting date appear only if they show up after the bot first reads that company.
+Confirmed jobs stay listed regardless of age. The 60-day threshold is for reporting. If a source fails, listings last seen more than seven days ago stay in the archive until verified again. An empty feed or a drop of at least half from five or more roles needs a matching result on a later day before missing jobs close.
 
 ## Report a problem
 

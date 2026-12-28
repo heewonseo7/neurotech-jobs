@@ -5,6 +5,7 @@ import pytest
 
 from ntj.cli import fixture_getter
 from ntj.fetchers import fetch_company, strip_html, to_iso_date
+from ntj.http import FetchError
 
 FIX = Path(__file__).parent / "fixtures"
 get = fixture_getter(FIX)
@@ -202,7 +203,30 @@ def test_jazzhr_on_saved_paradromics_pages():
                                       ("rippling", {"error": "unavailable"})])
 def test_malformed_board_is_not_an_empty_board(ats, data):
     from ntj.fetchers import ENDPOINTS
-    from ntj.http import FetchError
     board = ENDPOINTS[ats].format(slug="co")
     with pytest.raises(FetchError):
         fetch_company({"ats": ats, "name": "Co", "slug": "co"}, fake({board: data}))
+
+
+def test_neurable_direct_careers_page():
+    url = "https://www.neurable.com/careers"
+    row = """<div class="career3_title-heading">
+        <div class="title">Firmware Engineer</div><div>Boston, MA [On-Site / Hybrid]</div>
+        </div><a href="/career/firmware-engineer" class="button">Apply Now</a>"""
+    network = row.replace("firmware-engineer", "join-neurables-talent-network")
+    company = {"name": "Neurable", "ats": "neurable"}
+    jobs = fetch_company(company, fake({url: row + network}))
+    assert len(jobs) == 1
+    assert jobs[0].url == "https://www.neurable.com/career/firmware-engineer"
+    assert jobs[0].title == "Firmware Engineer"
+    assert jobs[0].location == "Boston, MA [On-Site / Hybrid]"
+    for broken in ("", row + network.replace('href="', 'href="https://other.example')):
+        with pytest.raises(FetchError, match="incomplete Neurable"):
+            fetch_company(company, fake({url: broken}))
+
+
+def test_ashby_hybrid_workplace_overrides_generic_remote_flag():
+    url = "https://api.ashbyhq.com/posting-api/job-board/co?includeCompensation=true"
+    posting = {"title": "Engineer", "jobUrl": "https://example.org/engineer",
+               "workplaceType": "Hybrid", "isRemote": True}
+    assert not one("ashby", {url: {"jobs": [posting]}}).remote

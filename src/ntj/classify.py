@@ -45,9 +45,10 @@ TRACK_RULES: list[tuple[str, re.Pattern]] = [
                      r"web", r"ios", r"android", r"cloud", r"infrastructure",
                      r"data platform", r"programmer", r"developer")),
     ("Hardware & Embedded", _rx(r"electrical", r"electronics?", r"firmware", r"embedded",
-                                r"asic", r"fpga", r"pcb", r"analog", r"mixed[- ]signal",
+                                r"ic (?:design|layout)", r"asic", r"fpga", r"pcb", r"analog", r"mixed[- ]signal",
                                 r"rf", r"hardware", r"circuit", r"silicon", r"soc",
                                 r"systems? engineer", r"test engineer", r"wireless")),
+    ("Neuroscience & Research", _rx(r"(?:research|lab(?:oratory)?) technician")),
     ("Mechanical & Manufacturing", _rx(r"mechanical", r"manufactur\w*", r"process engineer",
                                        r"microfab\w*", r"fabrication", r"materials?",
                                        r"robotics?", r"packaging", r"equipment engineer",
@@ -93,7 +94,11 @@ SENIOR_RX = re.compile(
     r"|\b(?:engineer|scientist)\s+(?:III|IV|V)\b|\bIC[4-9]\b",
     re.I,
 )
-YEARS_RX = re.compile(r"\b(\d{1,2})\s*\+?\s*(?:-\s*\d{1,2}\s*)?years?", re.I)
+YEARS_RX = re.compile(
+    r"\b(\d{1,2})\s*(\+)?\s*(?:(?:[-–]|to)\s*\d{1,2}\s*)?years?\b", re.I)
+EXPERIENCE_RX = re.compile(
+    r"^\s+(?:of\s+)?(?:[\w/-]+\s+){0,4}(?:experience|required|working|developing|building)\b", re.I)
+SPECIALIST_RX = _rx(r"neurosurgeon", r"veterinar(?:y|ian)", r"pathologist", r"physician")
 
 GENERAL_RX = re.compile(
     r"general application|expression of interest|talent (?:pool|community)|"
@@ -124,38 +129,47 @@ def classify_track(job: Job) -> str:
 
 
 def min_years_required(description: str) -> int | None:
-    """Smallest 'N years' figure in the description, ignoring silly values."""
-    vals = [int(m.group(1)) for m in YEARS_RX.finditer(description or "")]
-    vals = [v for v in vals if 0 <= v <= 20]
-    return min(vals) if vals else None
+    """Ignore unrelated durations such as vesting schedules and benefit periods."""
+    years = []
+    for match in YEARS_RX.finditer(description or ""):
+        value, plus = match.groups()
+        after = description[match.end():match.end() + 90]
+        standalone = plus and re.match(r"^\s*(?:[,;.]|$)", after)
+        if int(value) <= 20 and (standalone or EXPERIENCE_RX.match(after)):
+            years.append(int(value))
+    return min(years, default=None)
 
 
-def classify_level(job: Job) -> str:
+def classify_level(job: Job) -> str | None:
     t = job.title
     if POSTDOC_RX.search(t):
         return "Postdoc"
     if INTERN_RX.search(t):
         return "Intern"
-    if ENTRY_RX.search(t):
-        return "Entry"
     if SENIOR_RX.search(t):
         return "Senior"
+    if SPECIALIST_RX.search(t):
+        return None
+    if ENTRY_RX.search(t):
+        return "Entry"
     years = min_years_required(job.description)
     if years is not None:
         if years <= 1:
             return "Entry"
         if years >= 6:
             return "Senior"
+        return "Mid"
     if re.search(r"\b(?:new grad\w*|recent graduates?|entry[- ]level)\b",
                  job.description or "", re.I):
         return "Entry"
-    return "Mid"
+    return None
 
 
 def classify_flags(job: Job) -> list[str]:
     text = f"{job.title}\n{job.description}"
     flags = [name for name, rx in FLAG_RULES.items() if rx.search(text)]
-    if job.remote or re.search(r"\bremote\b", job.location or "", re.I):
+    location = job.location or ""
+    if re.search(r"\bremote\b", location, re.I) or (job.remote and not re.search(r"\bhybrid\b", location, re.I)):
         flags.append("remote")
     if GENERAL_RX.search(job.title):
         flags.append("general")
@@ -164,7 +178,10 @@ def classify_flags(job: Job) -> list[str]:
 
 def classify(job: Job) -> Job:
     job.track = classify_track(job)
-    job.level = classify_level(job)
+    level = classify_level(job)
+    # Preserve the existing feed buckets while distinguishing an unknown level.
+    job.level = level or "Mid"
+    job.level_unspecified = level is None
     job.flags = classify_flags(job)
     return job
 
