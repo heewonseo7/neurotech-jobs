@@ -81,6 +81,8 @@ def cmd_update(args) -> int:
     previous = state.load(JOBS)
     records = health.load(HEALTH)
     counts = health.active_counts(previous)
+    configured = {f"{c['name']}|{c.get('ats')}" for c in companies}
+    records = {key: rec for key, rec in records.items() if key in configured or key in counts}
     fetched: list[Job] = []
     ok: set[str] = {"manual"}
     report = []
@@ -92,17 +94,19 @@ def cmd_update(args) -> int:
             jobs = fetch_company(c, get)
         except Exception as e:  # one bad board must not stop the run
             health.record(records, key, today, None, counts.get(key, 0), str(e))
-            report.append((c["name"], c["ats"], None, str(e)))
+            since = records[key]["error_since"]
+            report.append((c["name"], c["ats"], None, f"Failing since {since} · {e}"))
             print(f"  ✗ {c['name']} ({c['ats']}): {e}", file=sys.stderr)
             continue
         for j in jobs:
             classify.classify(j)
         fetched.extend(jobs)
-        complete = health.record(records, key, today, len(jobs), counts.get(key, 0))
+        complete = health.record(records, key, today, len(jobs), counts.get(key, 0),
+                                 ids=[j.id for j in jobs])
         if complete:
             ok.add(key)
         report.append((c["name"], c["ats"], len(jobs),
-                       "" if complete else "Empty board; retaining previous jobs pending confirmation"))
+                       "" if complete else "Large drop, awaiting confirmation"))
         print(f"  ✓ {c['name']}: {len(jobs)} jobs")
 
     fetched.extend(manual_jobs(today))
@@ -257,10 +261,10 @@ def cmd_check(args) -> int:
             continue
         try:
             n = len(fetch_company(c, get_url))
-            print(f"  ✓ {c['name']} ({c['ats']}/{c['slug']}): {n} jobs")
+            print(f"  ✓ {c['name']} ({c['ats']}): {n} jobs")
         except Exception as e:
             bad += 1
-            print(f"  ✗ {c['name']} ({c['ats']}/{c.get('slug')}): {e}")
+            print(f"  ✗ {c['name']} ({c['ats']}): {e}")
     return 1 if bad else 0
 
 

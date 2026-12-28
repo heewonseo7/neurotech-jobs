@@ -1,12 +1,14 @@
-"""Persist source health and quarantine suspicious empty snapshots."""
+"""Persist source health and quarantine suspicious drops in job counts."""
 from __future__ import annotations
 
 import json
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from .models import Job
 from .state import source_key
+
+STALE_DAYS = 7
 
 
 def load(path: Path) -> dict:
@@ -24,30 +26,34 @@ def save(path: Path, records: dict, today: date) -> None:
 
 
 def record(records: dict, key: str, today: date, count: int | None,
-           previous_count: int, error: str = "") -> bool:
-    """True when a snapshot can close absent jobs.
-
-    One empty response from a previously populated feed is not evidence that
-    all jobs closed. Require a second successful empty snapshot on a later day.
-    Failures reset the confirmation; repeat runs on one day don't count.
-    """
+           previous_count: int, error: str = "", *, ids: list[str] | None = None) -> bool:
+    """Only a matching successful snapshot on a later day can confirm a large drop."""
     old = records.get(key, {})
     stamp = today.isoformat()
-    result = {"checked": stamp, "count": count,
-              "last_success": old.get("last_success")}
-    if count is None:
-        result.update(status="error", error=error[:300])
-        complete = False
-    elif count == 0 and previous_count > 0 and not (
-            old.get("status") == "empty_pending" and old.get("empty_since", stamp) < stamp):
-        result.update(status="empty_pending", empty_since=old.get("empty_since", stamp)
-                      if old.get("status") == "empty_pending" else stamp)
-        complete = False
-    else:
-        result.update(status="ok", last_success=stamp)
-        complete = True
+    result = {"checked": stamp, "count": count, "last_success": old.get("last_success")}
     records[key] = result
-    return complete
+    if count is None:
+        since = old.get("error_since", old.get("checked", stamp)) if old.get("status") == "error" else stamp
+        result.update(status="error", error=error[:300], error_since=since)
+        return False
+
+    if (count == 0 and previous_count) or (previous_count >= 5 and count * 2 <= previous_count):
+        status = "empty_pending" if count == 0 else "partial_pending"
+        snapshot = sorted(ids or [])
+        matches = (old.get("status") == status and old.get("count") == count
+                   and old.get("pending_ids", []) == snapshot)
+        if not matches or old["checked"] >= stamp:
+            result.update(status=status, pending_ids=snapshot)
+            return False
+    result.update(status="ok", last_success=stamp)
+    return True
+
+
+def is_stale(job: Job, record: dict, today: date) -> bool:
+    """Retain failed feeds in state so their jobs can reappear after recovery."""
+    return bool(job.active and job.last_seen and record.get("status") in
+                {"error", "empty_pending", "partial_pending"} and
+                job.last_seen < (today - timedelta(days=STALE_DAYS)).isoformat())
 
 
 def active_counts(jobs: dict[str, Job]) -> dict[str, int]:

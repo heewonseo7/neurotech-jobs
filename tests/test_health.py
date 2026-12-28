@@ -24,3 +24,29 @@ def test_program_deadline_is_not_rolled_forward():
     assert reu.program_status(program, date(2026, 12, 26)) == "Deadline listed"
     assert reu.program_status(program, date(2027, 2, 2)) == "Deadline passed"
     assert reu.program_status(program, date(2028, 1, 1)) == "New cycle unverified"
+
+
+def test_partial_drop_requires_same_jobs_on_a_later_day():
+    records = {}
+    key = "X|ats"
+    assert health.record(records, key, date(2026, 12, 23), 20, 20)
+    for _ in range(2):
+        assert not health.record(records, key, date(2026, 12, 24), 1, 20, ids=["A"])
+    assert records[key]["status"] == "partial_pending"
+    assert records[key]["last_success"] == "2026-12-23"
+    assert not health.record(records, key, date(2026, 12, 25), 1, 20, ids=["B"])
+    assert health.record(records, key, date(2026, 12, 26), 1, 20, ids=["B"])
+    assert records[key]["status"] == "ok"
+
+
+def test_partial_drop_resets_on_recovery_or_error():
+    records = {}
+    key = "X|ats"
+    assert not health.record(records, key, date(2026, 12, 21), 1, 20)
+    assert health.record(records, key, date(2026, 12, 22), 19, 20)
+    assert not health.record(records, key, date(2026, 12, 23), 1, 19)
+    assert not health.record(records, key, date(2026, 12, 24), None, 19, "timeout")
+    assert not health.record(records, key, date(2026, 12, 25), None, 19, "timeout")
+    assert records[key]["error_since"] == "2026-12-24"
+    assert not health.record(records, key, date(2026, 12, 26), 1, 19)
+    assert health.record(records, key, date(2026, 12, 27), 1, 2)

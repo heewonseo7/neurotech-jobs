@@ -5,7 +5,7 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import programs, reu, site
+from . import health, programs, reu, site, state
 from .classify import TRACKS, is_listed
 from .models import Job
 
@@ -237,6 +237,8 @@ def render_experienced(jobs: list[Job], today: date, companies: list[dict]) -> s
 
 
 def write_all(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> None:
+    sources = health.load(root / "data/source_health.json")
+    jobs = [j for j in jobs if not health.is_stale(j, sources.get(state.source_key(j), {}), today)]
     template = (root / "templates" / "README.template.md").read_text()
     (root / "README.md").write_text(
         render_readme(jobs, today, companies, template, research_block(root, today)))

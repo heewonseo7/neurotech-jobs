@@ -205,3 +205,24 @@ def test_site_feed_includes_older_active_jobs_and_curated(tmp_path):
     assert {x["title"] for x in data["listings"]} == {
         "Old Intern", "Undated Intern", "Summer Research"}
     assert next(x for x in data["listings"] if x["kind"] == "program")["deadline"] == "2027-02-01"
+
+
+def test_failed_source_ages_out_of_public_views_without_closing_job(tmp_path):
+    from ntj import health
+
+    (tmp_path / "templates").mkdir()
+    (tmp_path / "templates/README.template.md").write_text(TEMPLATE)
+    job = mk("Firmware Intern", last_seen="2026-12-17")
+    key = state.source_key(job)
+    path = tmp_path / "data/source_health.json"
+    for day, status, published in [(24, "error", True), (25, "error", False),
+                                   (26, "partial_pending", False), (27, "ok", True)]:
+        today = date(2026, 12, day)
+        if status == "ok":
+            job.last_seen = today.isoformat()
+        health.save(path, {key: {"status": status}}, today)
+        render.write_all(tmp_path, [job], today, [])
+        assert (job.title in (tmp_path / "README.md").read_text()) == published
+        feed = json.loads((tmp_path / "data/opportunities.json").read_text())
+        assert bool(feed["listings"]) == published
+        assert job.active

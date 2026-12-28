@@ -79,6 +79,8 @@ def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> 
         if not job.active or not classify.is_listed(job, job.company in include_all):
             continue
         record = sources.get(state.source_key(job), {})
+        if health.is_stale(job, record, today):
+            continue
         rows.append({
             "id": job.id, "title": job.title, "host": job.company, "url": job.url,
             "location": job.location, "kind": "job", "level": job.level,

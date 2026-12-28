@@ -268,8 +268,7 @@ companies:
     focus: Neuroscience research
 
   - name: Neurable
-    ats: jazzhr
-    slug: neurable
+    ats: neurable
     website: https://www.neurable.com/careers
     focus: EEG wearables
 
