@@ -38,7 +38,7 @@
     },
     "Beacon Biosignals|greenhouse": {
       "checked": "2026-12-28",
-      "count": 14,
+      "count": 15,
       "last_success": "2026-12-28",
       "status": "ok"
     },
@@ -62,7 +62,7 @@
     },
     "Cadwell|greenhouse": {
       "checked": "2026-12-28",
-      "count": 15,
+      "count": 14,
       "last_success": "2026-12-28",
       "status": "ok"
     },
@@ -74,7 +74,7 @@
     },
     "Ceribell|greenhouse": {
       "checked": "2026-12-28",
-      "count": 35,
+      "count": 37,
       "last_success": "2026-12-28",
       "status": "ok"
     },
@@ -206,7 +206,7 @@
     },
     "Precision Neuroscience|kula": {
       "checked": "2026-12-28",
-      "count": 11,
+      "count": 12,
       "last_success": "2026-12-28",
       "status": "ok"
     },
@@ -244,7 +244,7 @@
     },
     "Synchron|adp": {
       "checked": "2026-12-28",
-      "count": 3,
+      "count": 4,
       "last_success": "2026-12-28",
       "status": "ok"
     },

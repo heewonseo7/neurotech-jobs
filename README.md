@@ -1,13 +1,13 @@
 # Neurotech jobs
 
-**376 open roles across 35 companies** · Updated 2026-12-28
+**379 open roles across 35 companies** · Updated 2026-12-28
 
 [Browse the job board](https://heewonseo7.github.io/neurotech-jobs/) · [Submit a job](../../issues/new?template=new_job.yml) · [Suggest a company](../../issues/new?template=new_company.yml)
 
-- [Internships & Co-ops](#internships) (23)
+- [Internships & Co-ops](#internships) (22)
 - [New Grad & Entry-Level](#new-grad) (21)
 - [Postdoc & Academic](#postdoc) (0)
-- [Experienced roles](EXPERIENCED.md) (332)
+- [Experienced roles](EXPERIENCED.md) (336)
 - [Research Opportunities](#research) (42)
 
 <details>
@@ -45,9 +45,9 @@ The daily list includes older and undated openings. Blank ages indicate unknown 
 | ↳ | [Embedded Software Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003) | Software | Austin, TX +1 | 25mo |
 | ↳ | [Software Engineer Intern, Infrastructure](https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003) | Software | South San Francisco, CA | 30mo |
 | **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [ML Intern](https://careers.kula.ai/precision-neuroscience/69470) | ML & Data | New York, NY | 1mo |
-| ↳ | [Firmware Engineer Intern](https://careers.kula.ai/precision-neuroscience/64326) | Hardware & Embedded | New York, NY | 1mo |
 | **[Axoft](https://axoft.us/about#careers)** | [Medical Device Engineering Intern](https://jobs.polymer.co/axoft/41739) | Other | Cambridge, MA | 1mo |
 | ↳ | [Intern/ Co-op](https://jobs.polymer.co/axoft/26129) | Other | Cambridge, MA | 51mo |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | 🔒 ~~Firmware Engineer Intern~~ | Hardware & Embedded | New York, NY | 1mo |
 | **[Neuralink](https://neuralink.com/careers)** | 🔒 ~~Histopathology Intern~~ | Neuroscience & Research | Austin, TX | 2mo |
 
 <a id="new-grad"></a>

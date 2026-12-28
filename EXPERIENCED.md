@@ -4,12 +4,12 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 
 - [Software](#software) (47)
 - [ML & Data](#ml-data) (27)
-- [Hardware & Embedded](#hardware-embedded) (37)
-- [Mechanical & Manufacturing](#mechanical-manufacturing) (53)
+- [Hardware & Embedded](#hardware-embedded) (36)
+- [Mechanical & Manufacturing](#mechanical-manufacturing) (55)
 - [Neuroscience & Research](#neuroscience-research) (46)
-- [Clinical & Regulatory](#clinical-regulatory) (76)
+- [Clinical & Regulatory](#clinical-regulatory) (77)
 - [Product & Design](#product-design) (19)
-- [Other](#other) (27)
+- [Other](#other) (29)
 
 <a id="software"></a>
 
@@ -119,7 +119,6 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 | **[Science Corp](https://science.xyz/careers/open-positions/)** | [Mixed-Signal IC Designer](https://science.xyz/careers/mixedsignal-ic-designer-6) | Hardware & Embedded | Alameda, CA | 13d |
 | ↳ | [Digital IC Design Engineer](https://science.xyz/careers/digital-ic-design-engineer-25) | Hardware & Embedded | Alameda, CA | 13d |
 | ↳ | [Electrical Engineer](https://science.xyz/careers/electrical-engineer-29) | Hardware & Embedded | Alameda, CA |  |
-| **[Paradromics](https://paradromics.com/careers)** | [Systems Engineer, Networking & Automation](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Systems-Engineer-Networking-Automation) | Hardware & Embedded | Austin, TX | 24d |
 | **[Neuralink](https://neuralink.com/careers)** | [Technical Project Lead, Silicon Engineering](https://boards.greenhouse.io/neuralink/jobs/8215682003?gh_jid=8215682003) | Hardware & Embedded | Austin, TX +1 | 27d |
 | ↳ | [Systems Engineer - Compute](https://boards.greenhouse.io/neuralink/jobs/8027961003?gh_jid=8027961003) | Hardware & Embedded | Austin, TX +1 | 2mo |
 | ↳ | [Electrical Engineer, Robotics](https://boards.greenhouse.io/neuralink/jobs/7813024003?gh_jid=7813024003) | Hardware & Embedded | Austin, TX +1 | 5mo |
@@ -153,6 +152,13 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Synchron](https://synchron.com/careers)** | 🔥 [Principal Mechanical Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201671573778_1) | Mechanical & Manufacturing | San Diego, CA | 0d |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | 🔥 [Principal Process Engineer](https://careers.kula.ai/precision-neuroscience/71798) | Mechanical & Manufacturing | Addison, TX | 0d |
+| ↳ | [Principal Assembly & Packaging Engineer](https://careers.kula.ai/precision-neuroscience/71202) | Mechanical & Manufacturing | Addison, TX | 8d |
+| ↳ | [Assembly Process Technician](https://careers.kula.ai/precision-neuroscience/70862) | Mechanical & Manufacturing | Addison, TX | 14d |
+| ↳ | [Director, Test Engineering](https://careers.kula.ai/precision-neuroscience/70312) | Mechanical & Manufacturing | Addison, TX | 20d |
+| ↳ | [Senior Director, Mechanical Engineering](https://careers.kula.ai/precision-neuroscience/60122) | Mechanical & Manufacturing | New York, NY +1 | 2mo |
+| ↳ | [Senior Mechanical Engineer](https://careers.kula.ai/precision-neuroscience/29337) | Mechanical & Manufacturing | New York, NY +1 | 9mo |
 | **[Neuralink](https://neuralink.com/careers)** | 🔥 [Mechanical Engineer, Pathfinding](https://boards.greenhouse.io/neuralink/jobs/8242806003?gh_jid=8242806003) | Mechanical & Manufacturing | South San Francisco, CA | 5d |
 | ↳ | [Manufacturing Process Engineer](https://boards.greenhouse.io/neuralink/jobs/8231802003?gh_jid=8231802003) | Mechanical & Manufacturing | Austin, TX | 17d |
 | ↳ | [Facilities Technician](https://boards.greenhouse.io/neuralink/jobs/8223309003?gh_jid=8223309003) | Mechanical & Manufacturing | South San Francisco, CA | 25d |
@@ -178,11 +184,6 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 | ↳ | [Microfabrication Process Engineer](https://science.xyz/careers/microfabrication-process-engineer-43) | Mechanical & Manufacturing | Durham, NC +1 | 23d |
 | ↳ | [Mechanical Engineer](https://science.xyz/careers/mechanical-engineer-7) | Mechanical & Manufacturing | Alameda, CA |  |
 | ↳ | [Mechanical Assembly Technician](https://science.xyz/careers/mechanical-assembly-technician-165) | Mechanical & Manufacturing | Alameda, CA |  |
-| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [Principal Assembly & Packaging Engineer](https://careers.kula.ai/precision-neuroscience/71202) | Mechanical & Manufacturing | Addison, TX | 8d |
-| ↳ | [Assembly Process Technician](https://careers.kula.ai/precision-neuroscience/70862) | Mechanical & Manufacturing | Addison, TX | 14d |
-| ↳ | [Director, Test Engineering](https://careers.kula.ai/precision-neuroscience/70312) | Mechanical & Manufacturing | Addison, TX | 20d |
-| ↳ | [Senior Director, Mechanical Engineering](https://careers.kula.ai/precision-neuroscience/60122) | Mechanical & Manufacturing | New York, NY +1 | 2mo |
-| ↳ | [Senior Mechanical Engineer](https://careers.kula.ai/precision-neuroscience/29337) | Mechanical & Manufacturing | New York, NY +1 | 9mo |
 | **[Paradromics](https://paradromics.com/careers)** | [Head of Manufacturing](https://paradromicsinc.applytojob.com/apply/1IlxOpXHn8/Head-Of-Manufacturing) | Mechanical & Manufacturing | Austin, TX | 10d |
 | ↳ | [Equipment Engineer](https://paradromicsinc.applytojob.com/apply/Wt272nJ1yy/Equipment-Engineer) | Mechanical & Manufacturing | Austin, TX | 2mo |
 | ↳ | [Manufacturing Operator](https://paradromicsinc.applytojob.com/apply/uvtrH39JlS/Manufacturing-Operator) | Mechanical & Manufacturing | Austin, TX | 3mo |
@@ -271,6 +272,8 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | 🔥 [Preclinical Study Coordinator](https://careers.kula.ai/precision-neuroscience/71796) | Clinical & Regulatory | Framingham, MA | 0d |
+| ↳ | [Senior Quality Reliability Engineer](https://careers.kula.ai/precision-neuroscience/37910) | Clinical & Regulatory | Addison, TX | 6mo |
 | **[Saluda Medical](https://saludamedical.bamboohr.com/careers)** | 🔥 [Clinical Specialist - Miami, FL](https://saludamedical.bamboohr.com/careers/966) | Clinical & Regulatory | Miami, FL | 5d |
 | ↳ | [Patient Access Specialist](https://saludamedical.bamboohr.com/careers/965) | Clinical & Regulatory | USA | 18d |
 | ↳ | [Manager Clinical Affairs](https://saludamedical.bamboohr.com/careers/961) | Clinical & Regulatory | USA | 1mo |
@@ -340,7 +343,6 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 | **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Senior Quality Engineer (Production)](https://inbrain-neuroelectronics.jobs.personio.com/job/2739240) | Clinical & Regulatory | Barcelona | 4mo |
 | **[Synchron](https://synchron.com/careers)** | [Senior Quality Engineer-New Product Dev- CA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201609769879_1) | Clinical & Regulatory | San Diego, CA | 5mo |
 | ↳ | [Senior Director, Regulatory Affairs-CA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d290c04e-0230-4cd9-8bf0-f116bfab1405&ccId=19000101_000003&lang=en_US&jobId=9201592489640_1) | Clinical & Regulatory | San Diego, CA | 6mo |
-| **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | [Senior Quality Reliability Engineer](https://careers.kula.ai/precision-neuroscience/37910) | Clinical & Regulatory | Addison, TX | 6mo |
 | **[Alljoined](https://jobs.ashbyhq.com/alljoined)** | [Study Participant](https://jobs.ashbyhq.com/alljoined/78aa15f2-44df-46f6-96df-5c0305a095ef) | Clinical & Regulatory | San Francisco | 6mo |
 | **[Science Corp](https://science.xyz/careers/open-positions/)** | [Regulatory Specialist](https://science.xyz/careers/regulatory-specialist-22) | Clinical & Regulatory | Alameda, CA |  |
 | ↳ | [Quality and Regulatory Engineer](https://science.xyz/careers/quality-and-regulatory-engineer-19) | Clinical & Regulatory | Durham, NC +2 |  |
@@ -382,6 +384,8 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
+| **[Ceribell](https://job-boards.greenhouse.io/ceribell)** | 🔥 [Regional Account Director – West Coast](https://job-boards.greenhouse.io/ceribell/jobs/6299526004) | Other | Central, West Coast | 0d |
+| ↳ | [Solutions Engineer](https://job-boards.greenhouse.io/ceribell/jobs/6268748004) 🏠 | Other | Remote | 28d |
 | **[Neuralink](https://neuralink.com/careers)** | 🔥 [Field Engineer](https://boards.greenhouse.io/neuralink/jobs/8240989003?gh_jid=8240989003) | Other | Austin, TX +1 | 7d |
 | ↳ | [MRI Technologist](https://boards.greenhouse.io/neuralink/jobs/8205801003?gh_jid=8205801003) | Other | Austin, TX | 1mo |
 | **[Artinis (NIRx, TMSi)](https://nirx.jobs.personio.com)** | [Commercial VP, North America](https://nirx.jobs.personio.com/job/2943254) | Other | NIRx Medical Technologies LLC Orlando | 10d |
@@ -392,11 +396,11 @@ Mid-level, senior and unspecified roles by discipline. Updated 2026-12-28. Inter
 | ↳ | [Events & Client Onboarding Coordinator](https://ats.rippling.com/ampa/jobs/70c2c7b9-d2d6-416b-bb6c-d3a7f00aa92f) 🏠 | Other | Remote (United States) | 1mo |
 | ↳ | [Sr. Prototype Engineer](https://ats.rippling.com/ampa/jobs/9393ca26-ac8d-4d83-8b6e-715ac4a23fe0) | Other | San Diego, CA | 5mo |
 | **[Paradromics](https://paradromics.com/careers)** | [Director of Information Technology](https://paradromicsinc.applytojob.com/apply/PQATElUAvc/Director-Of-Information-Technology) | Other | Austin, TX | 21d |
+| ↳ | [Network Engineer](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Network-Engineer) | Other | Austin, TX | 24d |
 | ↳ | [Field Application Engineer](https://paradromicsinc.applytojob.com/apply/JxRYpVwKEH/Field-Application-Engineer) | Other | Oakland, CA | 2mo |
 | **[Science Corp](https://science.xyz/careers/open-positions/)** | [Optical Engineer](https://science.xyz/careers/optical-engineer-123) | Other | Alameda, CA | 23d |
 | **[Alto Neuroscience](https://altoneuroscience.com/careers/)** | [(Senior) Director, FP&A](https://ats.rippling.com/alto-neuroscience-inc/jobs/4c863ae9-a92a-4209-b495-55d42db665a1) | Other | Mountain View, CA | 25d |
 | ↳ | [VP, Commercial Planning](https://ats.rippling.com/alto-neuroscience-inc/jobs/bf437149-eafb-4d17-9aef-434f48b67f88) | Other | Mountain View, CA | 2mo |
-| **[Ceribell](https://job-boards.greenhouse.io/ceribell)** | [Solutions Engineer](https://job-boards.greenhouse.io/ceribell/jobs/6268748004) 🏠 | Other | Remote | 28d |
 | **[INBRAIN Neuroelectronics](https://inbrain-neuroelectronics.jobs.personio.com)** | [Test Automation Engineer](https://inbrain-neuroelectronics.jobs.personio.com/job/2898694) | Other | Barcelona | 1mo |
 | ↳ | [Principal MLOps Architect](https://inbrain-neuroelectronics.jobs.personio.com/job/2749890) | Other | Barcelona | 4mo |
 | **[Merge Labs](https://www.merge.io/careers)** | [Automation and Agentic Science Engineer](https://jobs.ashbyhq.com/Merge%20Labs/da9a8fb2-2986-4013-8b96-9b51691c472b) | Other | Brisbane, CA | 1mo |
