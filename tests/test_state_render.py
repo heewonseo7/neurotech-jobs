@@ -226,3 +226,15 @@ def test_failed_source_ages_out_of_public_views_without_closing_job(tmp_path):
         feed = json.loads((tmp_path / "data/opportunities.json").read_text())
         assert bool(feed["listings"]) == published
         assert job.active
+
+
+def test_display_location_keeps_all_locations_and_full_search_text(tmp_path):
+    from ntj.site import payload
+
+    locations = "Fremont, California, United States; Austin, Texas, United States"
+    job = mk("Firmware Intern", location=locations)
+    row = payload(tmp_path, [job], date(2026, 12, 27), [])["listings"][0]
+    assert row["location"] == locations
+    assert row["location_short"] == "Fremont, CA · Austin, TX"
+    assert render.short_location("Boston, MA [On-Site / Hybrid]") == "Boston, MA (Hybrid)"
+    assert render.short_location("Columbus") == "Columbus"

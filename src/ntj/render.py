@@ -7,6 +7,7 @@ from pathlib import Path
 
 from . import health, programs, reu, site, state
 from .classify import TRACKS, is_listed
+from .locations import compact_locations
 from .models import Job
 
 # Reporting threshold only. A confirmed opening stays visible regardless of age.
@@ -21,42 +22,11 @@ FLAG_EMOJI = {
     "phd": "🎓",
 }
 
-US_STATES = {
-    "alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR",
-    "california": "CA", "colorado": "CO", "connecticut": "CT", "delaware": "DE",
-    "florida": "FL", "georgia": "GA", "hawaii": "HI", "idaho": "ID",
-    "illinois": "IL", "indiana": "IN", "iowa": "IA", "kansas": "KS",
-    "kentucky": "KY", "louisiana": "LA", "maine": "ME", "maryland": "MD",
-    "massachusetts": "MA", "michigan": "MI", "minnesota": "MN", "mississippi": "MS",
-    "missouri": "MO", "montana": "MT", "nebraska": "NE", "nevada": "NV",
-    "new hampshire": "NH", "new jersey": "NJ", "new mexico": "NM", "new york": "NY",
-    "north carolina": "NC", "north dakota": "ND", "ohio": "OH", "oklahoma": "OK",
-    "oregon": "OR", "pennsylvania": "PA", "rhode island": "RI",
-    "south carolina": "SC", "south dakota": "SD", "tennessee": "TN", "texas": "TX",
-    "utah": "UT", "vermont": "VT", "virginia": "VA", "washington": "WA",
-    "west virginia": "WV", "wisconsin": "WI", "wyoming": "WY",
-    "district of columbia": "DC",
-}
-_COUNTRY_SUFFIX = re.compile(r",?\s*(?:united states(?: of america)?|usa|us)\s*$", re.I)
-
-
 def short_location(loc: str) -> str:
-    """'Fremont, California, United States / Austin, Texas' -> 'Fremont, CA +1'."""
-    if not loc:
+    places = compact_locations(loc)
+    if not places:
         return ""
-    parts = [p.strip() for p in re.split(r"\s*(?:/|;|\|)\s*", loc) if p.strip()]
-    cleaned = []
-    for p in parts:
-        p = _COUNTRY_SUFFIX.sub("", p).strip(", ")
-        bits = [b.strip() for b in p.split(",")]
-        # abbreviate states but never the city ("New York, New York" -> "New York, NY")
-        bits = bits[:1] + [US_STATES.get(b.lower(), b) for b in bits[1:]]
-        s = ", ".join(b for b in bits if b)
-        if s and s not in cleaned:
-            cleaned.append(s)
-    if not cleaned:
-        return "USA" if loc else ""
-    return cleaned[0] + (f" +{len(cleaned) - 1}" if len(cleaned) > 1 else "")
+    return places[0] + (f" +{len(places) - 1}" if len(places) > 1 else "")
 
 
 def job_date(job: Job) -> str:

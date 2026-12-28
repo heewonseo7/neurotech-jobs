@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from . import classify, health, logos, programs, reu, state
+from .locations import compact_locations
 from .models import Job
 
 
@@ -81,10 +82,13 @@ def payload(root: Path, jobs: list[Job], today: date, companies: list[dict]) -> 
         record = sources.get(state.source_key(job), {})
         if health.is_stale(job, record, today):
             continue
+        short = " · ".join(compact_locations(job.location))
         rows.append({
             "id": job.id, "title": job.title, "host": job.company, "url": job.url,
             "location": job.location, "kind": "job", "level": job.level,
-            "level_unspecified": job.level_unspecified, "baseline": job.baseline,
+            **({"location_short": short} if short != job.location else {}),
+            **({"level_unspecified": True} if job.level_unspecified else {}),
+            **({"baseline": True} if job.baseline and not job.posted_at else {}),
             "track": job.track, "flags": job.flags, "posted": job.posted_at,
             "first_seen": job.first_seen, "last_seen": job.last_seen,
             "source_status": record.get("status", "unreported"),
