@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "count_open": 524,
+ "updated": "2026-12-30",
+ "count_open": 527,
  "jobs": [
   {
    "company": "Alljoined",
@@ -17,7 +17,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9ecf0a8cd930"
@@ -37,7 +37,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b7dd50e871a9"
@@ -58,7 +58,7 @@
     "remote"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "61d4e5e49459"
@@ -77,7 +77,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ee68f14e7d1f"
@@ -96,7 +96,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "aed1ca692506"
@@ -117,7 +117,7 @@
     "remote"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "bd32cff8e785"
@@ -137,7 +137,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "973dcf5a5fe2"
@@ -156,7 +156,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1197ff5282e7"
@@ -176,7 +176,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "cc0c51e514fc"
@@ -195,7 +195,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "473cc2775629"
@@ -214,7 +214,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "6e10620c5f13"
@@ -233,7 +233,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "950fce2bebba"
@@ -252,7 +252,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "aed2c2e18b08"
@@ -273,7 +273,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "18498cd88009"
@@ -311,7 +311,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ca9718049536"
@@ -330,7 +330,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "66a53cb2a709"
@@ -351,7 +351,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "edc294e2cee6"
@@ -370,7 +370,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "09941a4ab7ea"
@@ -389,7 +389,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d212f70cb3e4"
@@ -408,7 +408,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7ed039cfdcb4"
@@ -427,7 +427,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "47ced9ebf387"
@@ -446,7 +446,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d4d75bf0288d"
@@ -467,7 +467,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "227e9cc5d29f"
@@ -486,7 +486,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "57a94ffe2b48"
@@ -507,7 +507,7 @@
     "remote"
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f71c08b4f16f"
@@ -527,7 +527,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "05d14e707dd9"
@@ -549,7 +549,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c3961848f028"
@@ -571,7 +571,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9bd648d3642c"
@@ -591,7 +591,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fde293bed165"
@@ -613,7 +613,7 @@
     "remote"
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "24831032b9fe"
@@ -653,7 +653,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7fc34d4993c7"
@@ -672,7 +672,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "22e6736cd284"
@@ -711,7 +711,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2900a0a35041"
@@ -731,7 +731,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d8c860b890da"
@@ -751,7 +751,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "93b2df6837db"
@@ -771,7 +771,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "72e9134a735a"
@@ -791,7 +791,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "97d81898dc2d"
@@ -810,7 +810,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4508f484a393"
@@ -833,7 +833,7 @@
    ],
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-29",
-   "closed_at": null,
+   "closed_at": "2026-12-30",
    "baseline": true,
    "id": "0ab1520bb7c0"
   },
@@ -851,7 +851,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8711390acf4f"
@@ -890,7 +890,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "947cdfec5a48"
@@ -949,7 +949,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a40d299b0810"
@@ -971,7 +971,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "247ba54c7f09"
@@ -990,7 +990,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "809bad8c8879"
@@ -1028,7 +1028,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "4c0da3ef9d12"
@@ -1066,7 +1066,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b5dc26c5f031"
@@ -1087,7 +1087,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8617202e93e8"
@@ -1109,7 +1109,7 @@
     "remote"
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "7a9584c18818"
@@ -1130,7 +1130,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dea5ff1e172a"
@@ -1214,7 +1214,7 @@
     "remote"
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "0627ed2ad1ca"
@@ -1277,7 +1277,7 @@
     "remote"
    ],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "bf1bcfbd4eb5"
@@ -1299,7 +1299,7 @@
     "remote"
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "8d4383fb8eb6"
@@ -1320,7 +1320,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3ab3b7e53bed"
@@ -1400,7 +1400,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5e792d3b271e"
@@ -1421,7 +1421,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e6d01b1c33d0"
@@ -1463,7 +1463,7 @@
     "remote"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "dc76e3efeccf"
@@ -1485,7 +1485,7 @@
     "remote"
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d7ef6358f7e2"
@@ -1527,7 +1527,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "db5b5c0d5a3f"
@@ -1674,7 +1674,7 @@
     "remote"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ed0fab522637"
@@ -1695,7 +1695,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bffbef137553"
@@ -1737,7 +1737,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c72b7e96e7f8"
@@ -1756,7 +1756,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "575fde674f53"
@@ -1775,7 +1775,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7f56a38d35ce"
@@ -1794,7 +1794,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "86767c12a22d"
@@ -1813,7 +1813,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "a17584522f5d"
@@ -1832,7 +1832,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5f9dfc9f5c93"
@@ -1908,7 +1908,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c2415edcfeb2"
@@ -1946,7 +1946,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5033acb09887"
@@ -1967,7 +1967,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cfff712deb62"
@@ -2049,7 +2049,7 @@
     "remote"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "98682f49165a"
@@ -2088,7 +2088,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b19fa93012f2"
@@ -2109,7 +2109,7 @@
     "remote"
    ],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "25b3cfc52f5e"
@@ -2130,7 +2130,7 @@
     "remote"
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "3ffac3c88fbd"
@@ -2170,7 +2170,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ebd283737f65"
@@ -2189,7 +2189,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d70fcb9cc28b"
@@ -2208,7 +2208,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1123d48de3ae"
@@ -2227,7 +2227,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "14e828126b9c"
@@ -2247,7 +2247,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2c49d057238d"
@@ -2267,7 +2267,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d6753068f158"
@@ -2287,7 +2287,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f230cb03590c"
@@ -2327,7 +2327,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cae54133a299"
@@ -2407,7 +2407,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e2459cdd0b95"
@@ -2427,7 +2427,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "40eeb40d2daf"
@@ -2446,7 +2446,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c4402dc2421d"
@@ -2465,7 +2465,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1653ee4980fe"
@@ -2503,7 +2503,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d508dbfd4be6"
@@ -2522,7 +2522,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2f021cfeefdd"
@@ -2561,7 +2561,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "721fdd109123"
@@ -2582,7 +2582,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "214dcba30997"
@@ -2603,7 +2603,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c29aa668d586"
@@ -2622,7 +2622,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2f0d3b6fa316"
@@ -2660,7 +2660,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "209a2fea661e"
@@ -2679,7 +2679,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "e7ad46d7c00d"
@@ -2698,7 +2698,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e72f67b22739"
@@ -2717,7 +2717,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "919a6503c3ca"
@@ -2736,7 +2736,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a5ab2fca4d2c"
@@ -2755,7 +2755,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6be4c809a6b2"
@@ -2781,6 +2781,25 @@
   },
   {
    "company": "Ceribell",
+   "title": "Clinical Account Manager - Philadelphia & Surrounding",
+   "url": "https://job-boards.greenhouse.io/ceribell/jobs/6306866004",
+   "location": "Philadelphia, PA",
+   "department": "Account Management",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "source": "greenhouse",
+   "source_id": "6306866004",
+   "track": "Business & Ops",
+   "level": "Senior",
+   "flags": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "c9457d266abd"
+  },
+  {
+   "company": "Ceribell",
    "title": "Clinical Account Manager - SE Pennsylvania",
    "url": "https://job-boards.greenhouse.io/ceribell/jobs/6306819004",
    "location": "Allentown, PA",
@@ -2793,7 +2812,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "400a63654496"
@@ -2812,7 +2831,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fa891b85da1f"
@@ -2831,7 +2850,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fd152986e725"
@@ -2850,7 +2869,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "81a66e1b88a1"
@@ -2907,7 +2926,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f1c9ff11e51f"
@@ -2926,7 +2945,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "1dfec2bdfd1a"
@@ -2945,7 +2964,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d49c1e27af49"
@@ -2964,7 +2983,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7523b79136f5"
@@ -2983,7 +3002,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "903eb2d2dd9e"
@@ -3004,7 +3023,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a02255c7a73f"
@@ -3023,7 +3042,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "e73e13c2920c"
@@ -3042,7 +3061,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2d2bb8ecce10"
@@ -3063,7 +3082,7 @@
     "phd"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f7b2fbc58313"
@@ -3101,7 +3120,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4bfa00101bb4"
@@ -3120,7 +3139,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ed568afa0488"
@@ -3158,7 +3177,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6614ef57662c"
@@ -3177,7 +3196,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "76ab97253e24"
@@ -3198,7 +3217,7 @@
     "remote"
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "5199d8a59a17"
@@ -3217,7 +3236,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "efbef25ca3a6"
@@ -3236,7 +3255,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6121a2e206ed"
@@ -3255,7 +3274,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a0f98f3ea17e"
@@ -3274,7 +3293,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "454c9290fb62"
@@ -3293,7 +3312,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "634d741d8bc7"
@@ -3312,7 +3331,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "991109993407"
@@ -3331,7 +3350,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3c43effacee7"
@@ -3350,7 +3369,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b95ff187eff0"
@@ -3369,7 +3388,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7c82f7ce7500"
@@ -3388,7 +3407,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e27fc48dcc73"
@@ -3407,7 +3426,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1d3cac37c0c4"
@@ -3426,7 +3445,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "9e0185222755"
@@ -3464,7 +3483,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9858f444ff13"
@@ -3483,7 +3502,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ec36fb133dff"
@@ -3504,7 +3523,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "30cca9da6a04"
@@ -3523,7 +3542,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "69062853680b"
@@ -3544,7 +3563,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0f0d6d6a67a8"
@@ -3586,7 +3605,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "98370ce31f87"
@@ -3607,7 +3626,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "629991693857"
@@ -3626,7 +3645,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dad6a55bae78"
@@ -3645,7 +3664,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a624dcba5a34"
@@ -3664,7 +3683,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9ff2a1fe3937"
@@ -3706,7 +3725,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6c84280b1255"
@@ -3727,7 +3746,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b475b869ce38"
@@ -3748,7 +3767,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1b55ab5dda38"
@@ -3769,7 +3788,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "877e598bb4f8"
@@ -3790,7 +3809,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1f47bda105d7"
@@ -3853,7 +3872,7 @@
     "remote"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b4e09fe84ca6"
@@ -3874,7 +3893,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8d90a4d8e4fe"
@@ -3895,7 +3914,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "21c4d7eda67e"
@@ -3914,7 +3933,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "4716f0e2cc1c"
@@ -3935,7 +3954,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b133b38cf66f"
@@ -3954,7 +3973,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bc17eba31b5e"
@@ -3973,7 +3992,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a7872383093b"
@@ -3992,7 +4011,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ed3859887b02"
@@ -4011,7 +4030,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d4b26f2f8345"
@@ -4030,7 +4049,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f9c30582d5e9"
@@ -4050,7 +4069,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "94cd8be51cb1"
@@ -4071,7 +4090,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8552f8e41427"
@@ -4091,7 +4110,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "47e626944fd7"
@@ -4110,7 +4129,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "94de4540f2c4"
@@ -4129,7 +4148,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "307b560bc2ed"
@@ -4148,7 +4167,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "6dbf2ada9644"
@@ -4168,7 +4187,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "25dcd5138d16"
@@ -4209,7 +4228,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b555be08c32c"
@@ -4228,7 +4247,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "22b1e3df18b3"
@@ -4247,7 +4266,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "99667f8a7798"
@@ -4266,7 +4285,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "006bc6e2a084"
@@ -4304,7 +4323,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "3114cf3f3cb6"
@@ -4323,7 +4342,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ce5f95babf15"
@@ -4363,7 +4382,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "70afa4c756ff"
@@ -4382,7 +4401,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "de0c666e76d0"
@@ -4402,7 +4421,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4b4e25cb25c1"
@@ -4422,7 +4441,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "fafe055a8e0a"
@@ -4498,7 +4517,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "8af199ce0874"
@@ -4520,7 +4539,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fc29987fbc3c"
@@ -4539,7 +4558,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a36fbdb411af"
@@ -4558,7 +4577,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "926beb15563f"
@@ -4578,7 +4597,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "36f5304f05d9"
@@ -4597,7 +4616,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "368a9a93a153"
@@ -4616,7 +4635,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "1e6002b4cb65"
@@ -4635,7 +4654,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6b9f89ec25cc"
@@ -4673,7 +4692,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f8effb982b81"
@@ -4692,7 +4711,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "bdab926add52"
@@ -4711,7 +4730,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "afdf9b706c3a"
@@ -4730,7 +4749,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9101d38bc3a8"
@@ -4749,7 +4768,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e32f34bc8fee"
@@ -4768,7 +4787,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a00bfde8d6ff"
@@ -4806,7 +4825,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "06a7153713e9"
@@ -4832,6 +4851,27 @@
   },
   {
    "company": "Kandu (Neurolutions)",
+   "title": "Clinical Certified Occupational Therapy Assistant (COTA) (1099 Contractor)",
+   "url": "https://kandu.com/listing/?gh_jid=4573038009",
+   "location": "Remote",
+   "department": ".1099 Contractor",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "source": "greenhouse",
+   "source_id": "4573038009",
+   "track": "Clinical & Regulatory",
+   "level": "Mid",
+   "flags": [
+    "remote"
+   ],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "283a0ededdcc"
+  },
+  {
+   "company": "Kandu (Neurolutions)",
    "title": "Field Clinical Specialist PT  Los Angeles, CA (Client Success)",
    "url": "https://kandu.com/listing/?gh_jid=4470733009",
    "location": "Remote",
@@ -4846,7 +4886,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ecd8971e977b"
@@ -4888,7 +4928,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9eebad8cfff0"
@@ -4930,7 +4970,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1d8f36790e64"
@@ -4951,7 +4991,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9ba6af71e766"
@@ -4972,7 +5012,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ee18931cc0a0"
@@ -5012,7 +5052,7 @@
     "remote"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "0ad6f60257d6"
@@ -5052,7 +5092,7 @@
     "remote"
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f6998b6533d3"
@@ -5073,7 +5113,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f4d0fb0ac8ab"
@@ -5094,7 +5134,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "756f8814b2f1"
@@ -5115,7 +5155,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c676d380ce4f"
@@ -5136,7 +5176,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "64b6f9dcd6ec"
@@ -5178,7 +5218,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d255b4714ea9"
@@ -5199,7 +5239,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a92a3b4710b6"
@@ -5220,7 +5260,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "adfce93b460e"
@@ -5241,7 +5281,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b4888b8e2814"
@@ -5283,7 +5323,7 @@
     "remote"
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ba1c0261cac0"
@@ -5304,7 +5344,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5ad825bea6a5"
@@ -5326,7 +5366,7 @@
    ],
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-29",
-   "closed_at": null,
+   "closed_at": "2026-12-30",
    "baseline": true,
    "id": "cc4b06760c72"
   },
@@ -5346,7 +5386,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3d7cc50019b7"
@@ -5366,7 +5406,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "66a41576e06d"
@@ -5386,7 +5426,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7586b829a166"
@@ -5405,7 +5445,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "3d7d03c6fac5"
@@ -5425,7 +5465,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ed99356b46db"
@@ -5444,7 +5484,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "8c584e2f9f92"
@@ -5463,7 +5503,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "01f5f4e63e9e"
@@ -5482,7 +5522,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "50ed289dd410"
@@ -5501,7 +5541,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b0ba6ded3799"
@@ -5520,7 +5560,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ca4f52a88dc9"
@@ -5539,7 +5579,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a9a1689d210c"
@@ -5577,7 +5617,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "08c499e23542"
@@ -5599,7 +5639,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "87cb023ee526"
@@ -5619,7 +5659,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b5f8e5cc3f26"
@@ -5638,7 +5678,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "57160e70bb59"
@@ -5657,7 +5697,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6a960f25e940"
@@ -5676,7 +5716,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7d3ea07f2ad9"
@@ -5695,7 +5735,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fbdb41ecbff5"
@@ -5714,7 +5754,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "610ef4cd1de0"
@@ -5733,7 +5773,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "170879bb62c1"
@@ -5752,7 +5792,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8327452e759e"
@@ -5790,7 +5830,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "48b0fd18ea53"
@@ -5809,7 +5849,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b4321e6ba97e"
@@ -5828,7 +5868,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1c892f0a5646"
@@ -5847,7 +5887,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "5fb7d0589f36"
@@ -5866,7 +5906,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dba7a3b7c9b1"
@@ -5904,7 +5944,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "2f39ea06ee04"
@@ -5923,7 +5963,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1f039dec8a31"
@@ -5942,7 +5982,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ab3b684c0380"
@@ -5961,7 +6001,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "641fa58bb759"
@@ -5980,7 +6020,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2fcf487ce31a"
@@ -6037,7 +6077,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b5b4c25f28fe"
@@ -6056,7 +6096,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dee8e948d890"
@@ -6076,7 +6116,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "527dfa58ec79"
@@ -6095,7 +6135,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d546348f2255"
@@ -6133,7 +6173,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4517008dd07f"
@@ -6172,7 +6212,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5d2b313ee735"
@@ -6211,7 +6251,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7afa3fb6e10f"
@@ -6231,7 +6271,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "50bc0d97d1ec"
@@ -6251,7 +6291,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "221aa2119322"
@@ -6271,7 +6311,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "df80e34897e6"
@@ -6290,7 +6330,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7d9db0d501e8"
@@ -6329,7 +6369,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "da138b314bf5"
@@ -6349,7 +6389,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "de2db6bcdef4"
@@ -6388,7 +6428,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d1df7be56bd6"
@@ -6408,7 +6448,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cc8938dde717"
@@ -6428,7 +6468,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ead198236c74"
@@ -6448,7 +6488,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1046b0015c1d"
@@ -6468,7 +6508,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "66f7bf295e0a"
@@ -6507,7 +6547,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f4cac32ac672"
@@ -6546,7 +6586,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dc492a6515af"
@@ -6566,7 +6606,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6891e588fe04"
@@ -6605,7 +6645,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "9ea8149ce8f2"
@@ -6624,7 +6664,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3e50e6122c73"
@@ -6644,7 +6684,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5c4484fca791"
@@ -6664,7 +6704,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5465f9bb36c1"
@@ -6684,7 +6724,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "54d717336126"
@@ -6704,7 +6744,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "32565e668391"
@@ -6724,7 +6764,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "984b66e9ddac"
@@ -6744,7 +6784,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0d126b823c94"
@@ -6764,7 +6804,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "756798db9ac5"
@@ -6784,7 +6824,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "2aae7a817bf1"
@@ -6804,7 +6844,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "56a17595b0d7"
@@ -6823,7 +6863,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1a6dac84ff1f"
@@ -6842,7 +6882,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0e3bebcc18cd"
@@ -6861,7 +6901,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "17274535c859"
@@ -6881,7 +6921,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b7bf827d8515"
@@ -6920,7 +6960,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a20507c38a67"
@@ -6940,7 +6980,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e78972d44313"
@@ -6959,7 +6999,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0d98559b7c5b"
@@ -6979,7 +7019,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6fdc568567d1"
@@ -6999,7 +7039,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c0b56208aa71"
@@ -7019,7 +7059,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f316b81f7011"
@@ -7039,7 +7079,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "27c71a664604"
@@ -7058,7 +7098,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "516115c45673"
@@ -7097,7 +7137,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "431fa21c7894"
@@ -7116,7 +7156,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bb0976eadca1"
@@ -7135,7 +7175,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1c83d16fa3ba"
@@ -7154,7 +7194,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9392a5462bee"
@@ -7174,7 +7214,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "beaced45af48"
@@ -7194,7 +7234,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a33514897641"
@@ -7214,10 +7254,29 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ba2a9d15c283"
+  },
+  {
+   "company": "Mobia Medical",
+   "title": "Director, Manufacturing",
+   "url": "https://ats.rippling.com/mobiamedical/jobs/1464752e-53ce-483f-9ecf-43af4365876c",
+   "location": "Fridley, MN",
+   "department": "R&D LE",
+   "posted_at": "2026-12-22",
+   "remote": false,
+   "source": "rippling",
+   "source_id": "1464752e-53ce-483f-9ecf-43af4365876c",
+   "track": "Mechanical & Manufacturing",
+   "level": "Senior",
+   "flags": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "5a11410cb7f3"
   },
   {
    "company": "Mobia Medical",
@@ -7233,7 +7292,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b33fbc6f7868"
@@ -7242,7 +7301,7 @@
    "company": "Mobia Medical",
    "title": "Regional Director (Florida/Georgia)",
    "url": "https://ats.rippling.com/mobiamedical/jobs/ca5920f6-daae-4313-8858-fcda1f60fc55",
-   "location": "Miami, FL / Remote (Atlanta, Georgia, US)",
+   "location": "Remote (Atlanta, Georgia, US) / Miami, FL",
    "department": "Sales",
    "posted_at": "2026-10-19",
    "remote": false,
@@ -7254,7 +7313,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "96c7be9e6b01"
@@ -7273,7 +7332,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f69fce114801"
@@ -7292,7 +7351,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6bc06a4701d8"
@@ -7311,7 +7370,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1b4c989c5730"
@@ -7330,7 +7389,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "098e406fbc47"
@@ -7339,7 +7398,7 @@
    "company": "Mobia Medical",
    "title": "Territory Manager (Greenville/Ashville)",
    "url": "https://ats.rippling.com/mobiamedical/jobs/fdd929c0-34b7-4d12-927c-277a1575b02d",
-   "location": "Asheville, NC / Greenville, SC",
+   "location": "Greenville, SC / Asheville, NC",
    "department": "Sales",
    "posted_at": "2026-10-19",
    "remote": false,
@@ -7349,7 +7408,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "867b62411749"
@@ -7368,7 +7427,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "fc84b66b19e4"
@@ -7426,7 +7485,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bc8e91baec5b"
@@ -7484,7 +7543,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "69753ad86547"
@@ -7504,7 +7563,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9eeae71bde51"
@@ -7524,7 +7583,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ae8b471cc28f"
@@ -7583,7 +7642,7 @@
     "remote"
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5e5c24f74cfa"
@@ -7603,7 +7662,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7d1155da74d9"
@@ -7622,7 +7681,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "008e02f2baff"
@@ -7641,7 +7700,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "202f8d9ba6f1"
@@ -7679,7 +7738,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "03bf8f70d71a"
@@ -7699,7 +7758,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "32ec4767a1d4"
@@ -7718,7 +7777,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9d8aedf8e693"
@@ -7757,7 +7816,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "286d768c7da7"
@@ -7776,7 +7835,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b68d93ed1ab6"
@@ -7795,7 +7854,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a270ae77a288"
@@ -7815,7 +7874,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d724afc354f4"
@@ -7834,7 +7893,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9ef96c8e6988"
@@ -7853,7 +7912,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "56d7bf205693"
@@ -7873,7 +7932,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "02b218884160"
@@ -7894,7 +7953,7 @@
    "flags": [],
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-29",
-   "closed_at": null,
+   "closed_at": "2026-12-30",
    "baseline": true,
    "id": "6f1abc76fd1a"
   },
@@ -7912,7 +7971,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "07282161563e"
@@ -7931,7 +7990,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9af268665176"
@@ -7950,7 +8009,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a5d3a33f9dce"
@@ -7970,7 +8029,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1be858eecf6f"
@@ -8008,7 +8067,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "126295b5332a"
@@ -8027,7 +8086,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9542436b4d97"
@@ -8046,7 +8105,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "e7ea87fed575"
@@ -8065,7 +8124,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d9a99514393c"
@@ -8085,7 +8144,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d9af2e6b2768"
@@ -8123,7 +8182,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "7e3a2f3947f9"
@@ -8162,7 +8221,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "c853fb332ff4"
@@ -8181,7 +8240,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "89d35c0e3468"
@@ -8200,7 +8259,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b1b529e45c9c"
@@ -8219,7 +8278,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "85b1d3d16051"
@@ -8258,7 +8317,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2cea892cf220"
@@ -8277,7 +8336,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e950132b42db"
@@ -8296,7 +8355,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "32c3b938a112"
@@ -8316,7 +8375,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f0d444da7071"
@@ -8335,7 +8394,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3264544c3cd9"
@@ -8354,7 +8413,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "73f52691b8d9"
@@ -8373,7 +8432,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7fc7027d7c20"
@@ -8392,7 +8451,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "11781c3005e7"
@@ -8411,7 +8470,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "116b9235c1a1"
@@ -8431,7 +8490,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "323677206422"
@@ -8450,7 +8509,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2c3086226192"
@@ -8488,7 +8547,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "55ad297d9f52"
@@ -8507,7 +8566,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "bf56f3d8cfe8"
@@ -8526,7 +8585,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "411602180789"
@@ -8545,7 +8604,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "299d66641fb8"
@@ -8564,7 +8623,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0786120c05cf"
@@ -8583,7 +8642,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8a977b2fff09"
@@ -8602,7 +8661,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b21f575e5ae8"
@@ -8621,7 +8680,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3b1d0fb22888"
@@ -8640,7 +8699,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0eab4ce4c34d"
@@ -8660,7 +8719,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a16d78230d1b"
@@ -8679,7 +8738,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6d3a1f53d1e9"
@@ -8698,7 +8757,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6176ce8e5e3c"
@@ -8718,7 +8777,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "de3fe6b1b5e8"
@@ -8737,7 +8796,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cb48c02e081c"
@@ -8775,7 +8834,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9fdbe824e125"
@@ -8795,7 +8854,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f126c30d4358"
@@ -8814,7 +8873,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f10b13560594"
@@ -8852,7 +8911,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "9b19a37cbf39"
@@ -8871,7 +8930,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "be93a6582029"
@@ -8891,7 +8950,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "19726a5a318e"
@@ -8929,7 +8988,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fb4a56a7217a"
@@ -8948,7 +9007,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0d540bb1aa4c"
@@ -9005,7 +9064,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "365ddae9b2d1"
@@ -9043,7 +9102,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "eddf935a2813"
@@ -9062,7 +9121,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7ec07c27a97b"
@@ -9081,7 +9140,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7a8d7bc6416f"
@@ -9100,7 +9159,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "999f25bfe9b8"
@@ -9119,7 +9178,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bb36c26c6fde"
@@ -9139,7 +9198,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "95c48dc947fe"
@@ -9158,7 +9217,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "1a55381ee6c9"
@@ -9178,7 +9237,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "054504b844df"
@@ -9198,7 +9257,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "67e82f5bec0b"
@@ -9218,7 +9277,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5d1d885e6bf2"
@@ -9237,7 +9296,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1846396ce414"
@@ -9257,7 +9316,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c2bcd02bf9a4"
@@ -9276,7 +9335,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "05f7193eac80"
@@ -9295,7 +9354,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1645125b35fc"
@@ -9315,7 +9374,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1654c2d37e50"
@@ -9335,7 +9394,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b204182e28ca"
@@ -9357,7 +9416,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "56a7ad0fb001"
@@ -9379,7 +9438,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "1f5ead0038be"
@@ -9398,7 +9457,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e1bf9a1c505e"
@@ -9418,7 +9477,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a3d2650c8cc3"
@@ -9438,7 +9497,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "08041be3e13d"
@@ -9477,7 +9536,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "89a9eec6471a"
@@ -9497,7 +9556,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "312b4d46937c"
@@ -9517,7 +9576,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d7ace98cfb00"
@@ -9537,7 +9596,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f544a1024d58"
@@ -9557,7 +9616,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "75085835b6cc"
@@ -9596,7 +9655,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d71c520802a3"
@@ -9616,7 +9675,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e8b9356571ca"
@@ -9636,10 +9695,29 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b9b7fa9e4670"
+  },
+  {
+   "company": "NeuroPace",
+   "title": "Regional Sales Manager - Central North",
+   "url": "https://www.neuropace.com/about-neuropace/neuropace-careers/?gh_jid=6307294004",
+   "location": "Salt Lake City, UT",
+   "department": "Sales",
+   "posted_at": "2026-12-29",
+   "remote": false,
+   "source": "greenhouse",
+   "source_id": "6307294004",
+   "track": "Business & Ops",
+   "level": "Senior",
+   "flags": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "0b0314329400"
   },
   {
    "company": "NeuroPace",
@@ -9693,7 +9771,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b149732c79ec"
@@ -9713,7 +9791,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f7646e810f39"
@@ -9733,7 +9811,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "060909c6768c"
@@ -9753,7 +9831,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "4238ecb9371e"
@@ -9773,7 +9851,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2f1f3d57127b"
@@ -9792,7 +9870,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5f1d5a6db944"
@@ -9811,7 +9889,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5bc5cbeb9a7d"
@@ -9830,7 +9908,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "8e5664ce047c"
@@ -9849,7 +9927,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c9e56e04cd04"
@@ -9887,7 +9965,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a548693ed21d"
@@ -9909,7 +9987,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "4f52d2d693ce"
@@ -9928,7 +10006,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d6b5cdedcdea"
@@ -9948,7 +10026,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "05417c677403"
@@ -9986,7 +10064,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f7f25c047b93"
@@ -10006,7 +10084,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3fd093fa3800"
@@ -10025,7 +10103,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "76d85356b1a9"
@@ -10044,7 +10122,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9e77d31da94d"
@@ -10063,7 +10141,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b7d45da50c81"
@@ -10082,7 +10160,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "aa5f146219d2"
@@ -10101,7 +10179,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cbb7e3331617"
@@ -10120,7 +10198,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "82c9e9864df8"
@@ -10139,7 +10217,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "359a1ef7c37c"
@@ -10178,7 +10256,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "58e719951ba4"
@@ -10197,7 +10275,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c7da8c9ba13a"
@@ -10217,7 +10295,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "61c94bef4358"
@@ -10295,7 +10373,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "93b2a76b3810"
@@ -10314,7 +10392,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "acc0dd532620"
@@ -10333,7 +10411,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3d60403e07b5"
@@ -10352,7 +10430,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "205f70c04ada"
@@ -10371,7 +10449,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "82d65da94312"
@@ -10390,7 +10468,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a73421c85ecf"
@@ -10409,7 +10487,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b18ddab12d02"
@@ -10448,7 +10526,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "555a78f36100"
@@ -10468,7 +10546,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5045eb7107af"
@@ -10487,7 +10565,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "0863ae9d3f81"
@@ -10526,7 +10604,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6164d9178e85"
@@ -10583,7 +10661,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "e67cc1fa7a21"
@@ -10603,7 +10681,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "27138d52d977"
@@ -10622,7 +10700,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5e5c369358f4"
@@ -10660,7 +10738,7 @@
    "level": "Entry",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "dfae35fc591a"
@@ -10680,7 +10758,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3af8d5139f14"
@@ -10699,7 +10777,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "7d66b77554bf"
@@ -10718,7 +10796,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "223b786dff41"
@@ -10737,7 +10815,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0c3f3bed5186"
@@ -10756,7 +10834,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b9b375092ac2"
@@ -10775,7 +10853,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "efc6d8d589d3"
@@ -10813,7 +10891,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "82ca2f0dc3b5"
@@ -10833,7 +10911,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "5a7679c500a4"
@@ -10852,7 +10930,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "de468af0ff16"
@@ -10871,7 +10949,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "8eae5f65abea"
@@ -10916,6 +10994,26 @@
   },
   {
    "company": "Precision Neuroscience",
+   "title": "Manufacturing Process Engineer",
+   "url": "https://careers.kula.ai/precision-neuroscience/71905",
+   "location": "Addison, Texas, United States",
+   "department": "Process Engineering",
+   "posted_at": "2026-12-30",
+   "remote": false,
+   "source": "kula",
+   "source_id": "71905",
+   "track": "Mechanical & Manufacturing",
+   "level": "Mid",
+   "level_unspecified": true,
+   "flags": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "0e3628942496"
+  },
+  {
+   "company": "Precision Neuroscience",
    "title": "ML Intern",
    "url": "https://careers.kula.ai/precision-neuroscience/69470",
    "location": "New York, New York, United States",
@@ -10928,7 +11026,7 @@
    "level": "Intern",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a082b9984387"
@@ -10948,7 +11046,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d3d925807df5"
@@ -10967,7 +11065,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "fe9eaa1e15c0"
@@ -10986,7 +11084,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "7c13737f8337"
@@ -11024,7 +11122,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e54844ac229e"
@@ -11043,7 +11141,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "0b358fb45bc5"
@@ -11119,7 +11217,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2e6cc6ee16f1"
@@ -11138,7 +11236,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "798222e0f27a"
@@ -11157,7 +11255,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3ac0bf4108e1"
@@ -11365,7 +11463,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d5f4cf394931"
@@ -11384,7 +11482,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fc76271ec9bf"
@@ -11403,7 +11501,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "2376dc08a161"
@@ -11422,7 +11520,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "a47f14dd92c9"
@@ -11441,7 +11539,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ed2f617aa91c"
@@ -11460,7 +11558,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f7650bc49d9e"
@@ -11479,7 +11577,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "891aac13e0af"
@@ -11498,7 +11596,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "7b5cc4990d49"
@@ -11517,7 +11615,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "fb3551e2a145"
@@ -11537,7 +11635,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "86d762f6c84f"
@@ -11556,7 +11654,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "865bae9d5e65"
@@ -11575,7 +11673,7 @@
    "level": "Mid",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a827c7554c04"
@@ -11594,7 +11692,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "cf3d9866313f"
@@ -11614,7 +11712,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4c2818310488"
@@ -11652,7 +11750,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ae06a0fc85bc"
@@ -11690,7 +11788,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "d788e84fa431"
@@ -11709,7 +11807,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9f4f379461bd"
@@ -11728,7 +11826,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "a60db6dcc367"
@@ -11766,7 +11864,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "31dad24dd58b"
@@ -11804,7 +11902,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "4f4b32272788"
@@ -11823,10 +11921,30 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "e4dc5df05df5"
+  },
+  {
+   "company": "Science Corp",
+   "title": "Clinical Operations Finance Partner",
+   "url": "https://science.xyz/careers/clinical-operations-finance-partner-91",
+   "location": "Alameda, CA, United States",
+   "department": "Clinical",
+   "posted_at": null,
+   "remote": false,
+   "source": "science",
+   "source_id": "clinical-operations-finance-partner-91",
+   "track": "Clinical & Regulatory",
+   "level": "Mid",
+   "level_unspecified": true,
+   "flags": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "closed_at": null,
+   "baseline": false,
+   "id": "ef2acc511c10"
   },
   {
    "company": "Science Corp",
@@ -11843,7 +11961,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "4796a016d7ab"
@@ -11863,7 +11981,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "3cf7573725d6"
@@ -11883,7 +12001,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "83095f864a1e"
@@ -11902,7 +12020,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c74fb8e9357e"
@@ -11922,7 +12040,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "32da8d5eec0f"
@@ -11941,7 +12059,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5feb71ed9006"
@@ -11961,7 +12079,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "dc950a48d822"
@@ -11981,7 +12099,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f65eab12102d"
@@ -12001,7 +12119,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f854603c2e08"
@@ -12058,7 +12176,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "caca42f5a85c"
@@ -12097,7 +12215,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f7c701162e41"
@@ -12117,7 +12235,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "9e9c99b823a8"
@@ -12138,7 +12256,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6c057dee4cc2"
@@ -12158,7 +12276,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "f49b751ccc0a"
@@ -12178,7 +12296,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6c698378e2be"
@@ -12236,7 +12354,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "6366b913afb4"
@@ -12256,7 +12374,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "d1db8fc9f987"
@@ -12276,7 +12394,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "fbc507c01ece"
@@ -12296,7 +12414,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "1b2c7c6dd40f"
@@ -12316,7 +12434,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "ddcd4cbfdc77"
@@ -12336,7 +12454,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "432e0f1dce0d"
@@ -12356,7 +12474,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "3c86f2205355"
@@ -12394,7 +12512,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "b5bb4b8c6a97"
@@ -12414,7 +12532,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "6c7511ea04b5"
@@ -12453,7 +12571,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "ae1f6c220986"
@@ -12475,7 +12593,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "32542414ba5a"
@@ -12497,7 +12615,7 @@
     "remote"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "c80062f95e52"
@@ -12536,7 +12654,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "71fbd55e53c2"
@@ -12555,7 +12673,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "a2a0097ff03e"
@@ -12577,7 +12695,7 @@
     "general"
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "494f90de077f"
@@ -12615,7 +12733,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "f6cd255fcfe2"
@@ -12634,7 +12752,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "e3e929c49597"
@@ -12654,7 +12772,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "2572ee14fb44"
@@ -12674,7 +12792,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "026390e312b8"
@@ -12694,7 +12812,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "b5d6a232439f"
@@ -12714,7 +12832,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "870ccd5e2795"
@@ -12733,7 +12851,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "faea8fecc118"
@@ -12753,7 +12871,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "7f417a8b06c6"
@@ -12773,7 +12891,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "9dacc0bf971f"
@@ -12812,7 +12930,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "bd60ced10e09"
@@ -12831,7 +12949,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "59374a35532b"
@@ -12851,7 +12969,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "923dffdb2139"
@@ -12870,7 +12988,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "5e764d586b38"
@@ -12984,7 +13102,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "65dc86b808de"
@@ -13022,7 +13140,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "bc53f2bba266"
@@ -13041,7 +13159,7 @@
    "level": "Senior",
    "flags": [],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": true,
    "id": "67e714b56019"
@@ -13118,7 +13236,7 @@
    "level_unspecified": true,
    "flags": [],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed_at": null,
    "baseline": false,
    "id": "c580fabc7bfa"
