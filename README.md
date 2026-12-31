@@ -1,13 +1,13 @@
 # Neurotech jobs
 
-**382 open roles across 35 companies** · Updated 2026-12-30
+**383 open roles across 35 companies** · Updated 2026-12-31
 
 [Browse the job board](https://heewonseo7.github.io/neurotech-jobs/) · [Submit a job](../../issues/new?template=new_job.yml) · [Suggest a company](../../issues/new?template=new_company.yml)
 
 - [Internships & Co-ops](#internships) (22)
 - [New Grad & Entry-Level](#new-grad) (20)
 - [Postdoc & Academic](#postdoc) (0)
-- [Experienced roles](EXPERIENCED.md) (340)
+- [Experienced roles](EXPERIENCED.md) (341)
 - [Research Opportunities](#research) (42)
 
 <details>
@@ -25,7 +25,7 @@ The daily list includes older and undated openings. Blank ages indicate unknown 
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Kaon](https://job-boards.greenhouse.io/echo)** | [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | ML & Data | San Francisco, CA | 9d |
+| **[Kaon](https://job-boards.greenhouse.io/echo)** | [ML Intern](https://job-boards.greenhouse.io/echo/jobs/4552580009) | ML & Data | San Francisco, CA | 10d |
 | **[Neuralink](https://neuralink.com/careers)** | [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | Hardware & Embedded | South San Francisco, CA | 1mo |
 | ↳ | [Electrical Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003) | Hardware & Embedded | Austin, TX +1 | 8mo |
 | ↳ | [Manufacturing Intern, Surgery & Robot Hardware](https://boards.greenhouse.io/neuralink/jobs/7666761003?gh_jid=7666761003) | Hardware & Embedded | South San Francisco, CA | 9mo |
@@ -48,7 +48,6 @@ The daily list includes older and undated openings. Blank ages indicate unknown 
 | **[Axoft](https://axoft.us/about#careers)** | [Medical Device Engineering Intern](https://jobs.polymer.co/axoft/41739) | Other | Cambridge, MA | 1mo |
 | ↳ | [Intern/ Co-op](https://jobs.polymer.co/axoft/26129) | Other | Cambridge, MA | 51mo |
 | **[Precision Neuroscience](https://www.precisionneuro.io/careers)** | 🔒 ~~Firmware Engineer Intern~~ | Hardware & Embedded | New York, NY | 2mo |
-| **[Neuralink](https://neuralink.com/careers)** | 🔒 ~~Histopathology Intern~~ | Neuroscience & Research | Austin, TX | 2mo |
 
 <a id="new-grad"></a>
 
@@ -56,8 +55,8 @@ The daily list includes older and undated openings. Blank ages indicate unknown 
 
 | Company | Role | Track | Location | Age |
 | --- | --- | --- | --- | --- |
-| **[Kaon](https://job-boards.greenhouse.io/echo)** | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 9d |
-| **[Neuralink](https://neuralink.com/careers)** | [Quality Assurance Specialist](https://boards.greenhouse.io/neuralink/jobs/8235896003?gh_jid=8235896003) | Clinical & Regulatory | Austin, TX | 15d |
+| **[Kaon](https://job-boards.greenhouse.io/echo)** | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | ML & Data | San Francisco, CA | 10d |
+| **[Neuralink](https://neuralink.com/careers)** | [Quality Assurance Specialist](https://boards.greenhouse.io/neuralink/jobs/8235896003?gh_jid=8235896003) | Clinical & Regulatory | Austin, TX | 16d |
 | ↳ | [Manufacturing Technician, Surgery Consumables](https://boards.greenhouse.io/neuralink/jobs/8214394003?gh_jid=8214394003) | Mechanical & Manufacturing | Austin, TX | 1mo |
 | ↳ | [Regulatory Engineer](https://boards.greenhouse.io/neuralink/jobs/7741688003?gh_jid=7741688003) | Clinical & Regulatory | Austin, TX | 7mo |
 | ↳ | [Analog IC Layout Engineer](https://boards.greenhouse.io/neuralink/jobs/7718856003?gh_jid=7718856003) | Hardware & Embedded | South San Francisco, CA | 8mo |
@@ -76,7 +75,7 @@ The daily list includes older and undated openings. Blank ages indicate unknown 
 | ↳ | [AI/ML Training Performance Engineer](https://ats.rippling.com/blackrockneurotech/jobs/25f3fc2a-b77e-430b-9144-8cc3bb1531c9) | ML & Data | Salt Lake City, UT | 3mo |
 | ↳ | [Electrode Manufacturing Technician](https://ats.rippling.com/blackrockneurotech/jobs/fafa2228-727f-4f6c-ba24-bd4c4706239e) | Mechanical & Manufacturing | Salt Lake City, UT | 10mo |
 | **[Nudge](https://jobs.ashbyhq.com/nudge)** | [Session Operator](https://jobs.ashbyhq.com/nudge/d3a06ca8-62f5-4996-9cd2-7b80a78da043) | Neuroscience & Research | San Francisco | 5mo |
-| **[Cadwell](https://www.cadwell.com/careers/)** | 🔒 ~~Implementation Technician I~~ | Mechanical & Manufacturing | Remote | 13d |
+| **[Cadwell](https://www.cadwell.com/careers/)** | 🔒 ~~Implementation Technician I~~ | Mechanical & Manufacturing | Remote | 14d |
 
 <a id="postdoc"></a>
 
