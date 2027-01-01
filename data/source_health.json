@@ -1,217 +1,217 @@
 {
   "sources": {
     "Alljoined|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 10,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Alto Neuroscience|rippling": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 12,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Ampa Health|rippling": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 9,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Arbor Neuroscience|lever": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 4,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Artinis (NIRx, TMSi)|personio": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 5,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Axoft|polymer": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 5,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Beacon Biosignals|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 15,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Blackrock Neurotech|rippling": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 6,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "BlueWind Medical|adp": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 0,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Brain Products|personio": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 1,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Cadwell|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 13,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Cala Health|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 9,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Ceribell|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 40,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "CoMind|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 5,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Cognito Therapeutics|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 19,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "E11 Bio|lever": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 7,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Epia Neuro|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 8,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "INBRAIN Neuroelectronics|personio": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 17,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Interaxon (Muse)|bamboohr": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 0,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Kandu (Neurolutions)|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 19,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Kaon|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 35,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Merge Labs|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 31,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Mindspan Institute|rippling": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 15,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Mobia Medical|rippling": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 14,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Motif Neurotech|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 1,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Neurable|neurable": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 2,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Neuralink|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 75,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "NeuroPace|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 17,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Neuroelectrics|personio": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 2,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Nudge|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 20,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Orbit|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 5,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Paradromics|jazzhr": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 12,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Phagenesis|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 3,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Piramidal|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 2,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Precision Neuroscience|kula": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 13,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Sabi|ashby": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": null,
       "error": "404 Not Found: https://api.ashbyhq.com/posting-api/job-board/sabi?includeCompensation=true",
       "error_since": "2026-12-27",
@@ -219,41 +219,41 @@
       "status": "error"
     },
     "Saluda Medical|bamboohr": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 19,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Science Corp|science": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 28,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Starfish Neuroscience|greenhouse": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 1,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Subsense|lever": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 16,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Synchron|adp": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 4,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     },
     "Zander Labs|recruitee": {
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "count": 1,
-      "last_success": "2026-12-31",
+      "last_success": "2027-01-01",
       "status": "ok"
     }
   },
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
