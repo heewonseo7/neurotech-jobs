@@ -219,8 +219,8 @@
       ],
       "digest": "9ac2b71241a6c8945d24d239eeade99128730bf77c6a58a82170b72a4194acc1",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -230,8 +230,8 @@
       ],
       "digest": "992f156832097938862e97d16f0bb2af8252e0fbbda611ce80175d6ab7203101",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -239,8 +239,8 @@
       "deadlines": [],
       "digest": "1aa9433b2149fd26c6efe77f9a799b656582fc6bd20641061e961af4ecce88e0",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
@@ -248,8 +248,8 @@
       "deadlines": [],
       "digest": "56e9a19d72648fb859f6dc11e6056517f38cd9fc29e1c2b214b509d79512ac90",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
@@ -259,8 +259,8 @@
       ],
       "digest": "96c0d12dc493b9c5d941c3d642e80fe70299e07f0f2475a9d879685a0cac634a",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -270,24 +270,24 @@
       ],
       "digest": "d2c6fd878fb26e8b901eae63f84ece5cc5fa37086ccdfc8807de5075c2429eed",
       "last_changed": "2027-01-01",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
     "https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program": {
       "error": "failed after 1 tries: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/nuro-program (HTTP Error 403: Forbidden)",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error"
     },
     "https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program": {
       "error": "failed after 1 tries: https://medschool.umich.edu/interdisciplinary-programs/neuroscience-graduate-program/summer-research-opportunities/siren-program (HTTP Error 403: Forbidden)",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error"
     },
     "https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates": {
       "error": "failed after 1 tries: https://neighbors.columbia.edu/content/summer-translational-aging-research-undergraduates (HTTP Error 403: Forbidden)",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error"
     },
     "https://neuroscience.uchicago.edu/DARN-DENDRITES": {
@@ -296,8 +296,8 @@
       ],
       "digest": "ce61bc0a5be842d065e91d05b73fb2f080a5707857ff2f26233f12ca448fb40a",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -305,36 +305,36 @@
       "deadlines": [],
       "digest": "53cf9ffc7e2b7b99567da07ee9497a1ed0db6c2a0138b133abe3b0d73dca5b9b",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
     "https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process": {
       "error": "failed after 1 tries: https://pni.princeton.edu/apply/undergraduate-summer-research-programs/application-process (HTTP Error 403: Forbidden)",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error"
     },
     "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information": {
       "deadlines": [],
       "digest": "c76e6dcc55b98a071041d3ba0258424ea83ec52d83568da104eb1a2d4184b4a2",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
     "https://shurp.hms.harvard.edu/": {
       "error": "failed after 1 tries: https://shurp.hms.harvard.edu/ (HTTP Error 403: Forbidden)",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "status": "error"
     },
     "https://theleadershipalliance.org/dana-foundation-neuroscience-and-society-scholars-dnss": {
       "deadlines": [],
       "digest": "607116d161994b7bf1b38969191b04b71e3e3659d7a9e307d0815cef8d83a323",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -342,8 +342,8 @@
       "deadlines": [],
       "digest": "fc52511fd292787ce6eb9a228a148e6662bb104de120cfb8d3403754bf713f80",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -353,8 +353,8 @@
       ],
       "digest": "15614a878145edda89ec89a2148964351d7b3768a7813abd6e1b15b0a13bdac1",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -364,8 +364,8 @@
       ],
       "digest": "6c28340466dd379d5b3e8e018e8c899bed6e0fb767dec2ca649b4e5265028d3d",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -373,8 +373,8 @@
       "deadlines": [],
       "digest": "b50f839364de038e913cec6699aa3105577a4f78799a6bf8c80876b0f6fab4e3",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
@@ -382,8 +382,8 @@
       "deadlines": [],
       "digest": "6392fb47f704dc8d9db6bcaa7676dc7de1454d56b6acd6a19602510df6e29cfd",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "Could not confirm published deadline; check site",
       "status": "ok"
     },
@@ -393,8 +393,8 @@
       ],
       "digest": "f560ff719dcefae6fde69d94742a7ad74cfacd58b6fb0e0b741ab858ef723024",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     },
@@ -404,8 +404,8 @@
       ],
       "digest": "d88bea87347b69a08bbb4329178a6913a24c3eda7c349890ef41af8d8fe20467",
       "last_changed": "2026-12-27",
-      "last_checked": "2027-01-01",
-      "last_success": "2027-01-01",
+      "last_checked": "2027-01-02",
+      "last_success": "2027-01-02",
       "review": "",
       "status": "ok"
     }
